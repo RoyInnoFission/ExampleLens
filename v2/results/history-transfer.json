@@ -1,0 +1,281 @@
+[
+  {
+    "issue": "55113",
+    "rule": "ties",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 0.0,
+      "random": 0.8666666666666667
+    },
+    "input": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "any_difference": true,
+    "witness": [
+      3.0,
+      2.0,
+      3.0
+    ],
+    "old": {
+      "ok": true,
+      "v": [
+        3.0,
+        2.0,
+        3.0
+      ]
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        3.0,
+        2.0
+      ]
+    }
+  },
+  {
+    "issue": "55755",
+    "rule": "missing",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 0.0,
+      "random": 0.16666666666666666
+    },
+    "input": [
+      1.0,
+      2.0,
+      2.0
+    ],
+    "any_difference": true,
+    "witness": [
+      null,
+      2.0,
+      2.0
+    ],
+    "old": {
+      "ok": true,
+      "v": true
+    },
+    "fixed": {
+      "ok": true,
+      "v": false
+    }
+  },
+  {
+    "issue": "56427",
+    "rule": "missing",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 1.0,
+      "random": 0.7333333333333333
+    },
+    "input": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "any_difference": true,
+    "witness": [
+      null,
+      2.0,
+      3.0
+    ],
+    "old": {
+      "ok": true,
+      "v": [
+        false,
+        false,
+        false
+      ]
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "issue": "56573",
+    "rule": "missing",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 1.0,
+      "random": 0.7333333333333333
+    },
+    "input": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "any_difference": true,
+    "witness": [
+      null,
+      2.0,
+      3.0
+    ],
+    "old": {
+      "ok": true,
+      "v": 2
+    },
+    "fixed": {
+      "ok": true,
+      "v": 1
+    }
+  },
+  {
+    "issue": "20712",
+    "rule": "ties",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 1.0,
+      "random": 0.9
+    },
+    "input": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "any_difference": true,
+    "witness": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "old": {
+      "ok": true,
+      "v": [
+        -1.0,
+        1.0,
+        3.0
+      ]
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        -1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "issue": "54620",
+    "rule": "boundary",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 1.0,
+      "random": 1.0
+    },
+    "input": [
+      2000.0,
+      2001.0,
+      2261.0
+    ],
+    "any_difference": true,
+    "witness": [
+      2263.0,
+      2001.0,
+      2261.0
+    ],
+    "old": {
+      "ok": false,
+      "v": "OutOfBoundsDatetime"
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        2263,
+        2001,
+        2261
+      ]
+    }
+  },
+  {
+    "issue": "55756",
+    "rule": "boundary",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 1.0,
+      "random": 1.0
+    },
+    "input": [
+      2000.0,
+      2001.0,
+      2261.0
+    ],
+    "any_difference": true,
+    "witness": [
+      2263.0,
+      2001.0,
+      2261.0
+    ],
+    "old": {
+      "ok": false,
+      "v": "OutOfBoundsDatetime"
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        2263,
+        2001,
+        2261
+      ]
+    }
+  },
+  {
+    "issue": "51929",
+    "rule": "axis",
+    "baseline": false,
+    "eligible": true,
+    "hits": {
+      "lens": 1.0,
+      "lexical": 0.0,
+      "random": 0.9
+    },
+    "input": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "any_difference": true,
+    "witness": [
+      -3.0,
+      0.0,
+      -1.0
+    ],
+    "old": {
+      "ok": true,
+      "v": [
+        "x",
+        "k",
+        "y"
+      ]
+    },
+    "fixed": {
+      "ok": true,
+      "v": [
+        "k",
+        "x",
+        "y"
+      ]
+    }
+  }
+]

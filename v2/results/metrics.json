@@ -1,0 +1,1305 @@
+{
+  "baseline": {
+    "same": 920,
+    "finite": 529,
+    "shape": 10,
+    "special": 21
+  },
+  "primary": {
+    "n": 920,
+    "feasible": 864,
+    "methods": {
+      "lens": {
+        "curve": [
+          807.0,
+          811.0,
+          842.0,
+          842.0
+        ],
+        "success_pct": 91.522,
+        "optimal": 842.0,
+        "span": [
+          842,
+          842
+        ],
+        "charged": 1220.0
+      },
+      "no_semantics": {
+        "curve": [
+          543.0,
+          544.0,
+          628.0,
+          629.0
+        ],
+        "success_pct": 68.37,
+        "optimal": 629.0,
+        "span": [
+          629,
+          629
+        ],
+        "charged": 1965.0
+      },
+      "no_layers": {
+        "curve": [
+          807.0,
+          815.0,
+          844.0,
+          844.0
+        ],
+        "success_pct": 91.739,
+        "optimal": 809.0,
+        "span": [
+          844,
+          844
+        ],
+        "charged": 1214.0
+      },
+      "lexical": {
+        "curve": [
+          540.0,
+          623.0,
+          660.0,
+          818.0
+        ],
+        "success_pct": 88.913,
+        "optimal": 818.0,
+        "span": [
+          818,
+          818
+        ],
+        "charged": 1857.0
+      },
+      "random": {
+        "curve": [
+          530.067,
+          677.1,
+          748.933,
+          793.1
+        ],
+        "success_pct": 86.207,
+        "optimal": 221.2,
+        "span": [
+          703,
+          850
+        ],
+        "charged": 1723.9
+      },
+      "cost_random": {
+        "curve": [
+          542.433,
+          626.733,
+          690.933,
+          739.467
+        ],
+        "success_pct": 80.377,
+        "optimal": 739.47,
+        "span": [
+          642,
+          826
+        ],
+        "charged": 1819.9
+      },
+      "variable": {
+        "curve": [
+          552.1,
+          664.533,
+          702.767,
+          731.7
+        ],
+        "success_pct": 79.533,
+        "optimal": 547.8,
+        "span": [
+          621,
+          805
+        ],
+        "charged": 1760.6
+      },
+      "local": {
+        "curve": [
+          566.967,
+          671.267,
+          721.333,
+          758.1
+        ],
+        "success_pct": 82.402,
+        "optimal": 642.43,
+        "span": [
+          651,
+          820
+        ],
+        "charged": 1720.4
+      },
+      "hypothesis": {
+        "curve": [
+          540.0,
+          645.4,
+          714.2,
+          772.333
+        ],
+        "success_pct": 83.949,
+        "optimal": 599.4,
+        "span": [
+          649,
+          846
+        ],
+        "charged": 1780.4
+      }
+    }
+  },
+  "finite_only": {
+    "feasible": 713,
+    "lens": 700,
+    "random": 658.3666666666646
+  },
+  "api_ci": [
+    2.329904908637132,
+    8.094752305806871
+  ],
+  "project_ci": [
+    4.569494812341925,
+    6.099215161043073
+  ],
+  "costs": {
+    "None": 56,
+    "1": 862,
+    "2": 2
+  },
+  "subgroups": {
+    "scipy": {
+      "n": 239,
+      "feasible": 233,
+      "methods": {
+        "lens": {
+          "curve": [
+            215.0,
+            218.0,
+            227.0,
+            227.0
+          ],
+          "success_pct": 94.979,
+          "optimal": 227.0,
+          "span": [
+            227,
+            227
+          ],
+          "charged": 296.0
+        },
+        "no_semantics": {
+          "curve": [
+            205.0,
+            206.0,
+            217.0,
+            218.0
+          ],
+          "success_pct": 91.213,
+          "optimal": 218.0,
+          "span": [
+            218,
+            218
+          ],
+          "charged": 328.0
+        },
+        "no_layers": {
+          "curve": [
+            215.0,
+            219.0,
+            227.0,
+            227.0
+          ],
+          "success_pct": 94.979,
+          "optimal": 215.0,
+          "span": [
+            227,
+            227
+          ],
+          "charged": 295.0
+        },
+        "lexical": {
+          "curve": [
+            203.0,
+            214.0,
+            220.0,
+            225.0
+          ],
+          "success_pct": 94.142,
+          "optimal": 225.0,
+          "span": [
+            225,
+            225
+          ],
+          "charged": 319.0
+        },
+        "random": {
+          "curve": [
+            186.167,
+            220.367,
+            227.5,
+            230.0
+          ],
+          "success_pct": 96.234,
+          "optimal": 72.83,
+          "span": [
+            226,
+            233
+          ],
+          "charged": 322.0
+        },
+        "cost_random": {
+          "curve": [
+            206.933,
+            217.567,
+            223.567,
+            226.5
+          ],
+          "success_pct": 94.77,
+          "optimal": 226.5,
+          "span": [
+            219,
+            232
+          ],
+          "charged": 307.9
+        },
+        "variable": {
+          "curve": [
+            201.667,
+            218.1,
+            222.567,
+            225.367
+          ],
+          "success_pct": 94.296,
+          "optimal": 175.1,
+          "span": [
+            213,
+            232
+          ],
+          "charged": 313.7
+        },
+        "local": {
+          "curve": [
+            207.2,
+            217.7,
+            222.433,
+            226.567
+          ],
+          "success_pct": 94.798,
+          "optimal": 214.27,
+          "span": [
+            220,
+            232
+          ],
+          "charged": 308.7
+        },
+        "hypothesis": {
+          "curve": [
+            203.0,
+            216.2,
+            222.133,
+            226.4
+          ],
+          "success_pct": 94.728,
+          "optimal": 209.27,
+          "span": [
+            219,
+            233
+          ],
+          "charged": 314.7
+        }
+      }
+    },
+    "vector": {
+      "n": 232,
+      "feasible": 214,
+      "methods": {
+        "lens": {
+          "curve": [
+            204.0,
+            208.0,
+            210.0,
+            210.0
+          ],
+          "success_pct": 90.517,
+          "optimal": 210.0,
+          "span": [
+            210,
+            210
+          ],
+          "charged": 306.0
+        },
+        "no_semantics": {
+          "curve": [
+            17.0,
+            18.0,
+            20.0,
+            21.0
+          ],
+          "success_pct": 9.052,
+          "optimal": 21.0,
+          "span": [
+            21,
+            21
+          ],
+          "charged": 873.0
+        },
+        "no_layers": {
+          "curve": [
+            204.0,
+            212.0,
+            212.0,
+            212.0
+          ],
+          "success_pct": 91.379,
+          "optimal": 206.0,
+          "span": [
+            212,
+            212
+          ],
+          "charged": 300.0
+        },
+        "lexical": {
+          "curve": [
+            14.0,
+            15.0,
+            31.0,
+            168.0
+          ],
+          "success_pct": 72.414,
+          "optimal": 168.0,
+          "span": [
+            168,
+            168
+          ],
+          "charged": 868.0
+        },
+        "random": {
+          "curve": [
+            68.367,
+            101.533,
+            137.633,
+            167.033
+          ],
+          "success_pct": 71.997,
+          "optimal": 27.57,
+          "span": [
+            73,
+            212
+          ],
+          "charged": 620.5
+        },
+        "cost_random": {
+          "curve": [
+            33.9,
+            57.733,
+            90.833,
+            119.3
+          ],
+          "success_pct": 51.422,
+          "optimal": 119.3,
+          "span": [
+            42,
+            201
+          ],
+          "charged": 745.5
+        },
+        "variable": {
+          "curve": [
+            50.233,
+            95.567,
+            108.733,
+            125.133
+          ],
+          "success_pct": 53.937,
+          "optimal": 75.1,
+          "span": [
+            39,
+            191
+          ],
+          "charged": 673.5
+        },
+        "local": {
+          "curve": [
+            60.1,
+            106.133,
+            129.633,
+            144.2
+          ],
+          "success_pct": 62.155,
+          "optimal": 97.2,
+          "span": [
+            51,
+            206
+          ],
+          "charged": 632.1
+        },
+        "hypothesis": {
+          "curve": [
+            14.0,
+            67.733,
+            112.767,
+            152.367
+          ],
+          "success_pct": 65.675,
+          "optimal": 48.27,
+          "span": [
+            32,
+            211
+          ],
+          "charged": 733.5
+        }
+      }
+    },
+    "numpy": {
+      "n": 257,
+      "feasible": 234,
+      "methods": {
+        "lens": {
+          "curve": [
+            211.0,
+            212.0,
+            228.0,
+            228.0
+          ],
+          "success_pct": 88.716,
+          "optimal": 228.0,
+          "span": [
+            228,
+            228
+          ],
+          "charged": 377.0
+        },
+        "no_semantics": {
+          "curve": [
+            183.0,
+            183.0,
+            222.0,
+            222.0
+          ],
+          "success_pct": 86.381,
+          "optimal": 222.0,
+          "span": [
+            222,
+            222
+          ],
+          "charged": 440.0
+        },
+        "no_layers": {
+          "curve": [
+            211.0,
+            214.0,
+            229.0,
+            229.0
+          ],
+          "success_pct": 89.105,
+          "optimal": 212.0,
+          "span": [
+            229,
+            229
+          ],
+          "charged": 374.0
+        },
+        "lexical": {
+          "curve": [
+            182.0,
+            220.0,
+            230.0,
+            232.0
+          ],
+          "success_pct": 90.272,
+          "optimal": 232.0,
+          "span": [
+            232,
+            232
+          ],
+          "charged": 396.0
+        },
+        "random": {
+          "curve": [
+            148.5,
+            195.4,
+            211.967,
+            219.8
+          ],
+          "success_pct": 85.525,
+          "optimal": 69.2,
+          "span": [
+            201,
+            232
+          ],
+          "charged": 472.1
+        },
+        "cost_random": {
+          "curve": [
+            165.333,
+            193.667,
+            208.333,
+            219.1
+          ],
+          "success_pct": 85.253,
+          "optimal": 219.1,
+          "span": [
+            202,
+            230
+          ],
+          "charged": 460.7
+        },
+        "variable": {
+          "curve": [
+            163.7,
+            194.467,
+            208.5,
+            215.733
+          ],
+          "success_pct": 83.943,
+          "optimal": 167.13,
+          "span": [
+            194,
+            227
+          ],
+          "charged": 461.3
+        },
+        "local": {
+          "curve": [
+            166.5,
+            193.167,
+            204.667,
+            216.133
+          ],
+          "success_pct": 84.099,
+          "optimal": 183.27,
+          "span": [
+            202,
+            230
+          ],
+          "charged": 463.7
+        },
+        "hypothesis": {
+          "curve": [
+            182.0,
+            204.433,
+            215.2,
+            222.967
+          ],
+          "success_pct": 86.757,
+          "optimal": 193.17,
+          "span": [
+            206,
+            232
+          ],
+          "charged": 426.4
+        }
+      }
+    },
+    "axis": {
+      "n": 688,
+      "feasible": 650,
+      "methods": {
+        "lens": {
+          "curve": [
+            603.0,
+            603.0,
+            632.0,
+            632.0
+          ],
+          "success_pct": 91.86,
+          "optimal": 632.0,
+          "span": [
+            632,
+            632
+          ],
+          "charged": 914.0
+        },
+        "no_semantics": {
+          "curve": [
+            526.0,
+            526.0,
+            608.0,
+            608.0
+          ],
+          "success_pct": 88.372,
+          "optimal": 608.0,
+          "span": [
+            608,
+            608
+          ],
+          "charged": 1092.0
+        },
+        "no_layers": {
+          "curve": [
+            603.0,
+            603.0,
+            632.0,
+            632.0
+          ],
+          "success_pct": 91.86,
+          "optimal": 603.0,
+          "span": [
+            632,
+            632
+          ],
+          "charged": 914.0
+        },
+        "lexical": {
+          "curve": [
+            526.0,
+            608.0,
+            629.0,
+            650.0
+          ],
+          "success_pct": 94.477,
+          "optimal": 650.0,
+          "span": [
+            650,
+            650
+          ],
+          "charged": 989.0
+        },
+        "random": {
+          "curve": [
+            461.7,
+            575.567,
+            611.3,
+            626.067
+          ],
+          "success_pct": 90.998,
+          "optimal": 193.63,
+          "span": [
+            599,
+            644
+          ],
+          "charged": 1103.4
+        },
+        "cost_random": {
+          "curve": [
+            508.533,
+            569.0,
+            600.1,
+            620.167
+          ],
+          "success_pct": 90.141,
+          "optimal": 620.17,
+          "span": [
+            593,
+            639
+          ],
+          "charged": 1074.4
+        },
+        "variable": {
+          "curve": [
+            501.867,
+            568.967,
+            594.033,
+            606.567
+          ],
+          "success_pct": 88.164,
+          "optimal": 472.7,
+          "span": [
+            544,
+            630
+          ],
+          "charged": 1087.1
+        },
+        "local": {
+          "curve": [
+            506.867,
+            565.133,
+            591.7,
+            613.9
+          ],
+          "success_pct": 89.23,
+          "optimal": 545.23,
+          "span": [
+            575,
+            645
+          ],
+          "charged": 1088.3
+        },
+        "hypothesis": {
+          "curve": [
+            526.0,
+            577.667,
+            601.433,
+            619.967
+          ],
+          "success_pct": 90.111,
+          "optimal": 551.13,
+          "span": [
+            588,
+            649
+          ],
+          "charged": 1046.9
+        }
+      }
+    },
+    "pandas": {
+      "n": 354,
+      "feasible": 327,
+      "methods": {
+        "lens": {
+          "curve": [
+            313.0,
+            313.0,
+            318.0,
+            318.0
+          ],
+          "success_pct": 89.831,
+          "optimal": 318.0,
+          "span": [
+            318,
+            318
+          ],
+          "charged": 472.0
+        },
+        "no_semantics": {
+          "curve": [
+            114.0,
+            114.0,
+            137.0,
+            137.0
+          ],
+          "success_pct": 38.701,
+          "optimal": 137.0,
+          "span": [
+            137,
+            137
+          ],
+          "charged": 1051.0
+        },
+        "no_layers": {
+          "curve": [
+            313.0,
+            313.0,
+            318.0,
+            318.0
+          ],
+          "success_pct": 89.831,
+          "optimal": 313.0,
+          "span": [
+            318,
+            318
+          ],
+          "charged": 472.0
+        },
+        "lexical": {
+          "curve": [
+            114.0,
+            137.0,
+            158.0,
+            309.0
+          ],
+          "success_pct": 87.288,
+          "optimal": 309.0,
+          "span": [
+            309,
+            309
+          ],
+          "charged": 1007.0
+        },
+        "random": {
+          "curve": [
+            147.0,
+            203.167,
+            246.4,
+            277.5
+          ],
+          "success_pct": 78.39,
+          "optimal": 61.73,
+          "span": [
+            192,
+            325
+          ],
+          "charged": 819.4
+        },
+        "cost_random": {
+          "curve": [
+            126.6,
+            162.967,
+            201.167,
+            232.867
+          ],
+          "success_pct": 65.782,
+          "optimal": 232.87,
+          "span": [
+            147,
+            316
+          ],
+          "charged": 925.3
+        },
+        "variable": {
+          "curve": [
+            140.1,
+            199.5,
+            215.9,
+            231.533
+          ],
+          "success_pct": 65.405,
+          "optimal": 163.97,
+          "span": [
+            151,
+            301
+          ],
+          "charged": 860.5
+        },
+        "local": {
+          "curve": [
+            151.7,
+            209.733,
+            236.733,
+            254.2
+          ],
+          "success_pct": 71.808,
+          "optimal": 196.7,
+          "span": [
+            154,
+            313
+          ],
+          "charged": 817.8
+        },
+        "hypothesis": {
+          "curve": [
+            114.0,
+            172.667,
+            219.967,
+            260.9
+          ],
+          "success_pct": 73.701,
+          "optimal": 151.17,
+          "span": [
+            140,
+            320
+          ],
+          "charged": 909.4
+        }
+      }
+    },
+    "sklearn": {
+      "n": 53,
+      "feasible": 53,
+      "methods": {
+        "lens": {
+          "curve": [
+            52.0,
+            52.0,
+            53.0,
+            53.0
+          ],
+          "success_pct": 100.0,
+          "optimal": 53.0,
+          "span": [
+            53,
+            53
+          ],
+          "charged": 55.0
+        },
+        "no_semantics": {
+          "curve": [
+            39.0,
+            39.0,
+            50.0,
+            50.0
+          ],
+          "success_pct": 94.34,
+          "optimal": 50.0,
+          "span": [
+            50,
+            50
+          ],
+          "charged": 84.0
+        },
+        "no_layers": {
+          "curve": [
+            52.0,
+            52.0,
+            53.0,
+            53.0
+          ],
+          "success_pct": 100.0,
+          "optimal": 52.0,
+          "span": [
+            53,
+            53
+          ],
+          "charged": 55.0
+        },
+        "lexical": {
+          "curve": [
+            39.0,
+            50.0,
+            50.0,
+            50.0
+          ],
+          "success_pct": 94.34,
+          "optimal": 50.0,
+          "span": [
+            50,
+            50
+          ],
+          "charged": 73.0
+        },
+        "random": {
+          "curve": [
+            41.5,
+            48.1,
+            50.933,
+            51.767
+          ],
+          "success_pct": 97.673,
+          "optimal": 14.03,
+          "span": [
+            45,
+            53
+          ],
+          "charged": 71.5
+        },
+        "cost_random": {
+          "curve": [
+            39.633,
+            46.867,
+            49.933,
+            51.433
+          ],
+          "success_pct": 97.044,
+          "optimal": 51.43,
+          "span": [
+            45,
+            53
+          ],
+          "charged": 75.6
+        },
+        "variable": {
+          "curve": [
+            41.767,
+            45.967,
+            47.833,
+            48.6
+          ],
+          "success_pct": 91.698,
+          "optimal": 36.9,
+          "span": [
+            42,
+            53
+          ],
+          "charged": 76.4
+        },
+        "local": {
+          "curve": [
+            37.567,
+            44.3,
+            47.967,
+            49.6
+          ],
+          "success_pct": 93.585,
+          "optimal": 42.37,
+          "span": [
+            39,
+            53
+          ],
+          "charged": 82.2
+        },
+        "hypothesis": {
+          "curve": [
+            39.0,
+            45.933,
+            48.4,
+            50.967
+          ],
+          "success_pct": 96.164,
+          "optimal": 41.4,
+          "span": [
+            45,
+            53
+          ],
+          "charged": 78.7
+        }
+      }
+    },
+    "polars": {
+      "n": 9,
+      "feasible": 9,
+      "methods": {
+        "lens": {
+          "curve": [
+            8.0,
+            8.0,
+            8.0,
+            8.0
+          ],
+          "success_pct": 88.889,
+          "optimal": 8.0,
+          "span": [
+            8,
+            8
+          ],
+          "charged": 12.0
+        },
+        "no_semantics": {
+          "curve": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "success_pct": 22.222,
+          "optimal": 2.0,
+          "span": [
+            2,
+            2
+          ],
+          "charged": 30.0
+        },
+        "no_layers": {
+          "curve": [
+            8.0,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "success_pct": 100.0,
+          "optimal": 9.0,
+          "span": [
+            9,
+            9
+          ],
+          "charged": 10.0
+        },
+        "lexical": {
+          "curve": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "success_pct": 22.222,
+          "optimal": 2.0,
+          "span": [
+            2,
+            2
+          ],
+          "charged": 30.0
+        },
+        "random": {
+          "curve": [
+            4.533,
+            5.867,
+            7.367,
+            7.9
+          ],
+          "success_pct": 87.778,
+          "optimal": 2.1,
+          "span": [
+            3,
+            9
+          ],
+          "charged": 18.2
+        },
+        "cost_random": {
+          "curve": [
+            2.8,
+            3.7,
+            4.533,
+            4.967
+          ],
+          "success_pct": 55.185,
+          "optimal": 4.97,
+          "span": [
+            1,
+            8
+          ],
+          "charged": 25.0
+        },
+        "variable": {
+          "curve": [
+            2.833,
+            3.733,
+            5.033,
+            6.8
+          ],
+          "success_pct": 75.556,
+          "optimal": 2.4,
+          "span": [
+            2,
+            9
+          ],
+          "charged": 24.4
+        },
+        "local": {
+          "curve": [
+            2.533,
+            3.9,
+            5.967,
+            6.9
+          ],
+          "success_pct": 76.667,
+          "optimal": 3.33,
+          "span": [
+            1,
+            9
+          ],
+          "charged": 23.6
+        },
+        "hypothesis": {
+          "curve": [
+            2.0,
+            4.667,
+            5.667,
+            6.667
+          ],
+          "success_pct": 74.074,
+          "optimal": 3.47,
+          "span": [
+            2,
+            9
+          ],
+          "charged": 23.7
+        }
+      }
+    },
+    "python": {
+      "n": 8,
+      "feasible": 8,
+      "methods": {
+        "lens": {
+          "curve": [
+            8.0,
+            8.0,
+            8.0,
+            8.0
+          ],
+          "success_pct": 100.0,
+          "optimal": 8.0,
+          "span": [
+            8,
+            8
+          ],
+          "charged": 8.0
+        },
+        "no_semantics": {
+          "curve": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_pct": 0.0,
+          "optimal": 0.0,
+          "span": [
+            0,
+            0
+          ],
+          "charged": 32.0
+        },
+        "no_layers": {
+          "curve": [
+            8.0,
+            8.0,
+            8.0,
+            8.0
+          ],
+          "success_pct": 100.0,
+          "optimal": 8.0,
+          "span": [
+            8,
+            8
+          ],
+          "charged": 8.0
+        },
+        "lexical": {
+          "curve": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_pct": 0.0,
+          "optimal": 0.0,
+          "span": [
+            0,
+            0
+          ],
+          "charged": 32.0
+        },
+        "random": {
+          "curve": [
+            2.367,
+            4.2,
+            4.767,
+            6.133
+          ],
+          "success_pct": 76.667,
+          "optimal": 1.3,
+          "span": [
+            1,
+            8
+          ],
+          "charged": 20.7
+        },
+        "cost_random": {
+          "curve": [
+            1.133,
+            1.967,
+            3.4,
+            4.6
+          ],
+          "success_pct": 57.5,
+          "optimal": 4.6,
+          "span": [
+            0,
+            8
+          ],
+          "charged": 25.5
+        },
+        "variable": {
+          "curve": [
+            2.033,
+            2.767,
+            2.933,
+            3.667
+          ],
+          "success_pct": 45.833,
+          "optimal": 2.3,
+          "span": [
+            0,
+            8
+          ],
+          "charged": 24.3
+        },
+        "local": {
+          "curve": [
+            1.467,
+            2.467,
+            3.567,
+            4.7
+          ],
+          "success_pct": 58.75,
+          "optimal": 2.5,
+          "span": [
+            0,
+            8
+          ],
+          "charged": 24.5
+        },
+        "hypothesis": {
+          "curve": [
+            0.0,
+            1.5,
+            2.833,
+            4.433
+          ],
+          "success_pct": 55.417,
+          "optimal": 0.93,
+          "span": [
+            0,
+            8
+          ],
+          "charged": 27.7
+        }
+      }
+    }
+  },
+  "exact_queries": 3410,
+  "seconds": 11.149015400296776,
+  "selected": {
+    "finite": 713,
+    "special": 151
+  },
+  "targets": 107,
+  "apis": 104
+}

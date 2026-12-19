@@ -1,0 +1,402 @@
+{
+  "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py",
+  "blob": "5e429b9259fee72480b4a829d05d133e5e0a1090",
+  "license": "CPython-LICENSE.txt",
+  "cases": [
+    {
+      "line": 15,
+      "api": "parse_qsl",
+      "pair": "(\"\", [])"
+    },
+    {
+      "line": 16,
+      "api": "parse_qsl",
+      "pair": "(\"&\", [])"
+    },
+    {
+      "line": 17,
+      "api": "parse_qsl",
+      "pair": "(\"&&\", [])"
+    },
+    {
+      "line": 18,
+      "api": "parse_qsl",
+      "pair": "(\"=\", [('', '')])"
+    },
+    {
+      "line": 19,
+      "api": "parse_qsl",
+      "pair": "(\"=a\", [('', 'a')])"
+    },
+    {
+      "line": 20,
+      "api": "parse_qsl",
+      "pair": "(\"a\", [('a', '')])"
+    },
+    {
+      "line": 21,
+      "api": "parse_qsl",
+      "pair": "(\"a=\", [('a', '')])"
+    },
+    {
+      "line": 22,
+      "api": "parse_qsl",
+      "pair": "(\"a=b=c\", [('a', 'b=c')])"
+    },
+    {
+      "line": 23,
+      "api": "parse_qsl",
+      "pair": "(\"a%3Db=c\", [('a=b', 'c')])"
+    },
+    {
+      "line": 24,
+      "api": "parse_qsl",
+      "pair": "(\"a=b&c=d\", [('a', 'b'), ('c', 'd')])"
+    },
+    {
+      "line": 25,
+      "api": "parse_qsl",
+      "pair": "(\"a=b%26c=d\", [('a', 'b&c=d')])"
+    },
+    {
+      "line": 26,
+      "api": "parse_qsl",
+      "pair": "(\"&a=b\", [('a', 'b')])"
+    },
+    {
+      "line": 27,
+      "api": "parse_qsl",
+      "pair": "(\"a=a+b&b=b+c\", [('a', 'a b'), ('b', 'b c')])"
+    },
+    {
+      "line": 28,
+      "api": "parse_qsl",
+      "pair": "(\"a=1&a=2\", [('a', '1'), ('a', '2')])"
+    },
+    {
+      "line": 29,
+      "api": "parse_qsl",
+      "pair": "(b\"\", [])"
+    },
+    {
+      "line": 30,
+      "api": "parse_qsl",
+      "pair": "(b\"&\", [])"
+    },
+    {
+      "line": 31,
+      "api": "parse_qsl",
+      "pair": "(b\"&&\", [])"
+    },
+    {
+      "line": 32,
+      "api": "parse_qsl",
+      "pair": "(b\"=\", [(b'', b'')])"
+    },
+    {
+      "line": 33,
+      "api": "parse_qsl",
+      "pair": "(b\"=a\", [(b'', b'a')])"
+    },
+    {
+      "line": 34,
+      "api": "parse_qsl",
+      "pair": "(b\"a\", [(b'a', b'')])"
+    },
+    {
+      "line": 35,
+      "api": "parse_qsl",
+      "pair": "(b\"a=\", [(b'a', b'')])"
+    },
+    {
+      "line": 36,
+      "api": "parse_qsl",
+      "pair": "(b\"a=b=c\", [(b'a', b'b=c')])"
+    },
+    {
+      "line": 37,
+      "api": "parse_qsl",
+      "pair": "(b\"a%3Db=c\", [(b'a=b', b'c')])"
+    },
+    {
+      "line": 38,
+      "api": "parse_qsl",
+      "pair": "(b\"a=b&c=d\", [(b'a', b'b'), (b'c', b'd')])"
+    },
+    {
+      "line": 39,
+      "api": "parse_qsl",
+      "pair": "(b\"a=b%26c=d\", [(b'a', b'b&c=d')])"
+    },
+    {
+      "line": 40,
+      "api": "parse_qsl",
+      "pair": "(b\"&a=b\", [(b'a', b'b')])"
+    },
+    {
+      "line": 41,
+      "api": "parse_qsl",
+      "pair": "(b\"a=a+b&b=b+c\", [(b'a', b'a b'), (b'b', b'b c')])"
+    },
+    {
+      "line": 42,
+      "api": "parse_qsl",
+      "pair": "(b\"a=1&a=2\", [(b'a', b'1'), (b'a', b'2')])"
+    },
+    {
+      "line": 43,
+      "api": "parse_qsl",
+      "pair": "(\";a=b\", [(';a', 'b')])"
+    },
+    {
+      "line": 44,
+      "api": "parse_qsl",
+      "pair": "(\"a=a+b;b=b+c\", [('a', 'a b;b=b c')])"
+    },
+    {
+      "line": 45,
+      "api": "parse_qsl",
+      "pair": "(b\";a=b\", [(b';a', b'b')])"
+    },
+    {
+      "line": 46,
+      "api": "parse_qsl",
+      "pair": "(b\"a=a+b;b=b+c\", [(b'a', b'a b;b=b c')])"
+    },
+    {
+      "line": 48,
+      "api": "parse_qsl",
+      "pair": "(\"\\u0141=\\xE9\", [('\\u0141', '\\xE9')])"
+    },
+    {
+      "line": 49,
+      "api": "parse_qsl",
+      "pair": "(\"%C5%81=%C3%A9\", [('\\u0141', '\\xE9')])"
+    },
+    {
+      "line": 50,
+      "api": "parse_qsl",
+      "pair": "(\"%81=%A9\", [('\\ufffd', '\\ufffd')])"
+    },
+    {
+      "line": 51,
+      "api": "parse_qsl",
+      "pair": "(b\"\\xc5\\x81=\\xc3\\xa9\", [(b'\\xc5\\x81', b'\\xc3\\xa9')])"
+    },
+    {
+      "line": 52,
+      "api": "parse_qsl",
+      "pair": "(b\"%C5%81=%C3%A9\", [(b'\\xc5\\x81', b'\\xc3\\xa9')])"
+    },
+    {
+      "line": 53,
+      "api": "parse_qsl",
+      "pair": "(b\"\\x81=\\xA9\", [(b'\\x81', b'\\xa9')])"
+    },
+    {
+      "line": 54,
+      "api": "parse_qsl",
+      "pair": "(b\"%81=%A9\", [(b'\\x81', b'\\xa9')])"
+    },
+    {
+      "line": 61,
+      "api": "parse_qs",
+      "pair": "(\"\", {})"
+    },
+    {
+      "line": 62,
+      "api": "parse_qs",
+      "pair": "(\"&\", {})"
+    },
+    {
+      "line": 63,
+      "api": "parse_qs",
+      "pair": "(\"&&\", {})"
+    },
+    {
+      "line": 64,
+      "api": "parse_qs",
+      "pair": "(\"=\", {'': ['']})"
+    },
+    {
+      "line": 65,
+      "api": "parse_qs",
+      "pair": "(\"=a\", {'': ['a']})"
+    },
+    {
+      "line": 66,
+      "api": "parse_qs",
+      "pair": "(\"a\", {'a': ['']})"
+    },
+    {
+      "line": 67,
+      "api": "parse_qs",
+      "pair": "(\"a=\", {'a': ['']})"
+    },
+    {
+      "line": 68,
+      "api": "parse_qs",
+      "pair": "(\"a=b=c\", {'a': ['b=c']})"
+    },
+    {
+      "line": 69,
+      "api": "parse_qs",
+      "pair": "(\"a%3Db=c\", {'a=b': ['c']})"
+    },
+    {
+      "line": 70,
+      "api": "parse_qs",
+      "pair": "(\"a=b&c=d\", {'a': ['b'], 'c': ['d']})"
+    },
+    {
+      "line": 71,
+      "api": "parse_qs",
+      "pair": "(\"a=b%26c=d\", {'a': ['b&c=d']})"
+    },
+    {
+      "line": 72,
+      "api": "parse_qs",
+      "pair": "(\"&a=b\", {'a': ['b']})"
+    },
+    {
+      "line": 73,
+      "api": "parse_qs",
+      "pair": "(\"a=a+b&b=b+c\", {'a': ['a b'], 'b': ['b c']})"
+    },
+    {
+      "line": 74,
+      "api": "parse_qs",
+      "pair": "(\"a=1&a=2\", {'a': ['1', '2']})"
+    },
+    {
+      "line": 75,
+      "api": "parse_qs",
+      "pair": "(b\"\", {})"
+    },
+    {
+      "line": 76,
+      "api": "parse_qs",
+      "pair": "(b\"&\", {})"
+    },
+    {
+      "line": 77,
+      "api": "parse_qs",
+      "pair": "(b\"&&\", {})"
+    },
+    {
+      "line": 78,
+      "api": "parse_qs",
+      "pair": "(b\"=\", {b'': [b'']})"
+    },
+    {
+      "line": 79,
+      "api": "parse_qs",
+      "pair": "(b\"=a\", {b'': [b'a']})"
+    },
+    {
+      "line": 80,
+      "api": "parse_qs",
+      "pair": "(b\"a\", {b'a': [b'']})"
+    },
+    {
+      "line": 81,
+      "api": "parse_qs",
+      "pair": "(b\"a=\", {b'a': [b'']})"
+    },
+    {
+      "line": 82,
+      "api": "parse_qs",
+      "pair": "(b\"a=b=c\", {b'a': [b'b=c']})"
+    },
+    {
+      "line": 83,
+      "api": "parse_qs",
+      "pair": "(b\"a%3Db=c\", {b'a=b': [b'c']})"
+    },
+    {
+      "line": 84,
+      "api": "parse_qs",
+      "pair": "(b\"a=b&c=d\", {b'a': [b'b'], b'c': [b'd']})"
+    },
+    {
+      "line": 85,
+      "api": "parse_qs",
+      "pair": "(b\"a=b%26c=d\", {b'a': [b'b&c=d']})"
+    },
+    {
+      "line": 86,
+      "api": "parse_qs",
+      "pair": "(b\"&a=b\", {b'a': [b'b']})"
+    },
+    {
+      "line": 87,
+      "api": "parse_qs",
+      "pair": "(b\"a=a+b&b=b+c\", {b'a': [b'a b'], b'b': [b'b c']})"
+    },
+    {
+      "line": 88,
+      "api": "parse_qs",
+      "pair": "(b\"a=1&a=2\", {b'a': [b'1', b'2']})"
+    },
+    {
+      "line": 89,
+      "api": "parse_qs",
+      "pair": "(\";a=b\", {';a': ['b']})"
+    },
+    {
+      "line": 90,
+      "api": "parse_qs",
+      "pair": "(\"a=a+b;b=b+c\", {'a': ['a b;b=b c']})"
+    },
+    {
+      "line": 91,
+      "api": "parse_qs",
+      "pair": "(b\";a=b\", {b';a': [b'b']})"
+    },
+    {
+      "line": 92,
+      "api": "parse_qs",
+      "pair": "(b\"a=a+b;b=b+c\", {b'a':[ b'a b;b=b c']})"
+    },
+    {
+      "line": 93,
+      "api": "parse_qs",
+      "pair": "(b\"a=a%E2%80%99b\", {b'a': [b'a\\xe2\\x80\\x99b']})"
+    },
+    {
+      "line": 95,
+      "api": "parse_qs",
+      "pair": "(\"\\u0141=\\xE9\", {'\\u0141': ['\\xE9']})"
+    },
+    {
+      "line": 96,
+      "api": "parse_qs",
+      "pair": "(\"%C5%81=%C3%A9\", {'\\u0141': ['\\xE9']})"
+    },
+    {
+      "line": 97,
+      "api": "parse_qs",
+      "pair": "(\"%81=%A9\", {'\\ufffd': ['\\ufffd']})"
+    },
+    {
+      "line": 98,
+      "api": "parse_qs",
+      "pair": "(b\"\\xc5\\x81=\\xc3\\xa9\", {b'\\xc5\\x81': [b'\\xc3\\xa9']})"
+    },
+    {
+      "line": 99,
+      "api": "parse_qs",
+      "pair": "(b\"%C5%81=%C3%A9\", {b'\\xc5\\x81': [b'\\xc3\\xa9']})"
+    },
+    {
+      "line": 100,
+      "api": "parse_qs",
+      "pair": "(b\"\\x81=\\xA9\", {b'\\x81': [b'\\xa9']})"
+    },
+    {
+      "line": 101,
+      "api": "parse_qs",
+      "pair": "(b\"%81=%A9\", {b'\\x81': [b'\\xa9']})"
+    }
+  ]
+}

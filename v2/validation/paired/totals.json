@@ -1,0 +1,170 @@
+{
+ "fixed_seeds": {
+  "seeds": 45,
+  "confirmed_seeds": 42,
+  "visible": 23,
+  "visible_bugs": 10,
+  "eligible": 17,
+  "eligible_bugs": 9,
+  "exhaustive": 5,
+  "exhaustive_bugs": 4,
+  "edits": 445,
+  "random_exact": 3.380097162002533,
+  "random_mean": 3.4,
+  "lens4": {
+   "hits": 0,
+   "bugs": 0,
+   "additional": []
+  },
+  "lens5": {
+   "hits": 3,
+   "bugs": 2,
+   "additional": []
+  },
+  "lens7": {
+   "hits": 4,
+   "bugs": 3,
+   "additional": []
+  },
+  "lens24": {
+   "hits": 5,
+   "bugs": 4,
+   "additional": []
+  },
+  "cartesian4": {
+   "hits": 4,
+   "bugs": 3,
+   "additional": []
+  },
+  "cartesian5": {
+   "hits": 4,
+   "bugs": 3,
+   "additional": []
+  },
+  "cartesian7": {
+   "hits": 4,
+   "bugs": 3,
+   "additional": []
+  },
+  "cartesian24": {
+   "hits": 5,
+   "bugs": 4,
+   "additional": []
+  },
+  "generic4": {
+   "hits": 3,
+   "bugs": 2,
+   "additional": []
+  },
+  "generic5": {
+   "hits": 3,
+   "bugs": 2,
+   "additional": []
+  },
+  "generic7": {
+   "hits": 4,
+   "bugs": 3,
+   "additional": []
+  },
+  "generic24": {
+   "hits": 5,
+   "bugs": 4,
+   "additional": []
+  }
+ },
+ "parent_inputs": {
+  "seeds": 31,
+  "confirmed_seeds": 28,
+  "visible": 9,
+  "visible_bugs": 7,
+  "eligible": 19,
+  "eligible_bugs": 6,
+  "exhaustive": 6,
+  "exhaustive_bugs": 2,
+  "edits": 554,
+  "random_exact": 5.181843206768244,
+  "random_mean": 5.2,
+  "lens4": {
+   "hits": 0,
+   "bugs": 0,
+   "additional": []
+  },
+  "lens5": {
+   "hits": 1,
+   "bugs": 1,
+   "additional": [
+    "tree"
+   ]
+  },
+  "lens7": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "lens24": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "cartesian4": {
+   "hits": 5,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "cartesian5": {
+   "hits": 5,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "cartesian7": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "cartesian24": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "generic4": {
+   "hits": 1,
+   "bugs": 1,
+   "additional": [
+    "tree"
+   ]
+  },
+  "generic5": {
+   "hits": 1,
+   "bugs": 1,
+   "additional": [
+    "tree"
+   ]
+  },
+  "generic7": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  },
+  "generic24": {
+   "hits": 6,
+   "bugs": 2,
+   "additional": [
+    "tree"
+   ]
+  }
+ }
+}

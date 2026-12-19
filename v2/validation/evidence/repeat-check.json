@@ -1,0 +1,250 @@
+{
+ "suite-more-itertools--1.json": {
+  "matched": true,
+  "wall_s": [
+   3.8530158000066876,
+   2.781275599991204
+  ],
+  "outcome_sha256": "dbd9868522f16bbe12c7b55177320c0ade21cad7dbb633aff127ef20b9b88e93"
+ },
+ "suite-more-itertools-14.json": {
+  "matched": true,
+  "wall_s": [
+   5.226848999998765,
+   3.002662999992026
+  ],
+  "outcome_sha256": "acf8f1aa0c4ba49e1b6b50dd904229514139210715a092f22dbc0a2176d7d58c"
+ },
+ "suite-more-itertools-15.json": {
+  "matched": true,
+  "wall_s": [
+   4.627363800012972,
+   3.010441599995829
+  ],
+  "outcome_sha256": "3e0844497cd292a4a126a01817e778a2e6fa26faf8aab67cde3b2e4f43f561a8"
+ },
+ "suite-more-itertools-16.json": {
+  "matched": true,
+  "wall_s": [
+   6.719150499993702,
+   3.654162599996198
+  ],
+  "outcome_sha256": "00f62169208bd9bbadcdc7ec60ef74be77247925f09edd8fd13606efb57516e3"
+ },
+ "suite-more-itertools-17.json": {
+  "matched": true,
+  "wall_s": [
+   4.5839203000068665,
+   4.406162200000836
+  ],
+  "outcome_sha256": "4de17cbf00c0134b90487ed2103fa44c8a434e05af81b54be46a700738a54461"
+ },
+ "suite-more-itertools-18.json": {
+  "matched": true,
+  "wall_s": [
+   6.183489600021858,
+   4.641905200027395
+  ],
+  "outcome_sha256": "09609cdf253be08d198cd89e22cfa83660f7e9f818bf52d465f53aead6cf186b"
+ },
+ "suite-more-itertools-19.json": {
+  "matched": true,
+  "wall_s": [
+   4.079264500003774,
+   4.795249199989485
+  ],
+  "outcome_sha256": "80fcf2d1bb84a9c7f67939cfa79012599b89619d8f7d684a9886a43044e40d1e"
+ },
+ "suite-more-itertools-20.json": {
+  "matched": true,
+  "wall_s": [
+   4.364117099990835,
+   4.172773400001461
+  ],
+  "outcome_sha256": "2c3c6bef71c635b1bc4e62f629dd82676760b2ce9f0321300832e49ca02be958"
+ },
+ "suite-natsort--1.json": {
+  "matched": true,
+  "wall_s": [
+   11.242620199976955,
+   7.263110800005961
+  ],
+  "outcome_sha256": "ca789feb190a98f5e3e2e5a218f628b24f1a382821917e4b076d27300dc0c391"
+ },
+ "suite-natsort-21.json": {
+  "matched": true,
+  "wall_s": [
+   11.47239169999375,
+   7.16684809999424
+  ],
+  "outcome_sha256": "7d14a31e1e8f173f6236bad99f9ef1d10880168394b78bc35f9aaccaf3a73e00"
+ },
+ "suite-natsort-22.json": {
+  "matched": true,
+  "wall_s": [
+   10.433219700003974,
+   6.367959099996369
+  ],
+  "outcome_sha256": "84f5b388d57dd78ceeebee1f5ce52d3bc23c1e663a7dc40408d29ceb6541331a"
+ },
+ "suite-natsort-23.json": {
+  "matched": true,
+  "wall_s": [
+   10.29932550000376,
+   6.431856599985622
+  ],
+  "outcome_sha256": "636df1bfa249a96621813e2e06eeb3aba38c76dc3a27285683eacaab48e75374"
+ },
+ "suite-natsort-24.json": {
+  "matched": true,
+  "wall_s": [
+   7.937136199994711,
+   6.55902120002429
+  ],
+  "outcome_sha256": "17794f7ea8a0905ac0471c76cf2d64825deb6c8463407bf0de27f77f21427b40"
+ },
+ "suite-natsort-25.json": {
+  "matched": true,
+  "wall_s": [
+   8.203282600006787,
+   6.442726699984632
+  ],
+  "outcome_sha256": "a40c2ee0fdc26f0d58255bc3d8430a98745340e01919137a011ac907dcbfe3b8"
+ },
+ "suite-natsort-26.json": {
+  "matched": true,
+  "wall_s": [
+   10.589255500002764,
+   6.910567300015828
+  ],
+  "outcome_sha256": "65f10a12ac4618c44c7e190d510d358a645e5fe20a61ee58b980cdccfd9b49b3"
+ },
+ "suite-thefuzz--1.json": {
+  "matched": true,
+  "wall_s": [
+   0.41858440000214614,
+   0.3906323999981396
+  ],
+  "outcome_sha256": "dff28275c2952738a6354eb5f65d26285a4b5609b4eed5077b429b4c56125137"
+ },
+ "suite-thefuzz-0.json": {
+  "matched": true,
+  "wall_s": [
+   0.6820662000100128,
+   0.6016667999792844
+  ],
+  "outcome_sha256": "e3d1e576a9c2dd3f749f047b66ec575d70c8981273eca7b054e82be892973b97"
+ },
+ "suite-thefuzz-1.json": {
+  "matched": true,
+  "wall_s": [
+   0.6385834000247996,
+   0.6201089000096545
+  ],
+  "outcome_sha256": "f3e9a3d0af64ab664d9fca6c6048eb900716f1e155a6904d97a1f00ab22067d0"
+ },
+ "suite-thefuzz-10.json": {
+  "matched": true,
+  "wall_s": [
+   0.7932533000130206,
+   0.5956248999864329
+  ],
+  "outcome_sha256": "c8c21b0a1f4cf3ef5de3644e419c21bd7056c0aead1c46adefd922992fefb47e"
+ },
+ "suite-thefuzz-11.json": {
+  "matched": true,
+  "wall_s": [
+   1.0817902999988291,
+   0.707492599991383
+  ],
+  "outcome_sha256": "2b4109bb569923a3a47c33faaa00b0b77b76f83d163965cc1c52761bad6ab7fe"
+ },
+ "suite-thefuzz-12.json": {
+  "matched": true,
+  "wall_s": [
+   0.7024173999961931,
+   0.6141473999887239
+  ],
+  "outcome_sha256": "bef8408a13bdb4b8f2adaa354f23ada212336750f3217f19258b5b738e5dfd00"
+ },
+ "suite-thefuzz-13.json": {
+  "matched": true,
+  "wall_s": [
+   0.8392404000042006,
+   0.5722268000245094
+  ],
+  "outcome_sha256": "27b4c575b926e9f406b6890bb85c9fdde8801cf81a43eecf1c992b4e370a0ce3"
+ },
+ "suite-thefuzz-2.json": {
+  "matched": true,
+  "wall_s": [
+   0.6791465999849606,
+   0.5743860000220593
+  ],
+  "outcome_sha256": "84f0117bad8d10cc8b40c90db6ead8c9c1daab54cbee0246d36382ebe56541ff"
+ },
+ "suite-thefuzz-3.json": {
+  "matched": true,
+  "wall_s": [
+   0.82507020002231,
+   0.5831905999802984
+  ],
+  "outcome_sha256": "519e20740af1a824f524734f706ebe00ad8271c6a8b6cd861b49e31c29d2fbc7"
+ },
+ "suite-thefuzz-4.json": {
+  "matched": true,
+  "wall_s": [
+   0.85954929998843,
+   0.6099532000080217
+  ],
+  "outcome_sha256": "72ef17238780d0ca40034c8b702968b26fb490222089387ca8f5911bdb3f4273"
+ },
+ "suite-thefuzz-5.json": {
+  "matched": true,
+  "wall_s": [
+   0.8528642000164837,
+   0.5655607000226155
+  ],
+  "outcome_sha256": "93c3ada374c4903e5f2e24a36d841791bb5cf472abbda7c5f546fb731c45e445"
+ },
+ "suite-thefuzz-6.json": {
+  "matched": true,
+  "wall_s": [
+   0.8945537999970838,
+   0.6088121999928262
+  ],
+  "outcome_sha256": "6796764eb04630164470d6900213a038f2ee1fb7cd6f9573388a270040f6a712"
+ },
+ "suite-thefuzz-7.json": {
+  "matched": true,
+  "wall_s": [
+   0.8234224999905564,
+   0.5551469000056386
+  ],
+  "outcome_sha256": "31e3224226413cff8781cb66a666ecb3859796806c86bf6395de0e321b68c306"
+ },
+ "suite-thefuzz-8.json": {
+  "matched": true,
+  "wall_s": [
+   0.6752400000113994,
+   0.5804733000113629
+  ],
+  "outcome_sha256": "6f93c3e5e0c11c46c7fa4e34342a4ad079da746fa805cf9086b2fee0983d7fa6"
+ },
+ "suite-thefuzz-9.json": {
+  "matched": true,
+  "wall_s": [
+   0.7551759999769274,
+   0.7092140000022482
+  ],
+  "outcome_sha256": "2e6a85aab489dc6f3357f8116a95354155136aea0782f5ab63398e005e7483d0"
+ },
+ "ampyfier.json": {
+  "matched": true,
+  "wall_s": [
+   null,
+   null
+  ],
+  "outcome_sha256": "419e843da648766b4c73b065568ce09cecdf2456df03d85bb603522298fd49fd"
+ }
+}

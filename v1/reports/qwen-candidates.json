@@ -1,0 +1,626 @@
+{
+  "config": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "ebb2015119c907b064c512bf053e945850b5875f",
+    "sha256": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+    "engine": "0.3.2",
+    "temperature": 0.45,
+    "seed": 7219,
+    "threads": 4,
+    "context": 1024
+  },
+  "rows": [
+    {
+      "input": [
+        -1.1,
+        2.0,
+        -3.33,
+        4.0
+      ],
+      "seed": 7219,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [-1.1, 2.0, -3.33, 4.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 6, -6], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 6.321,
+      "tokens": {
+        "prompt_tokens": 175,
+        "completion_tokens": 51,
+        "total_tokens": 226
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "seed": 7220,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0, 4.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 6, -6], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n200000000000\n300000000000\n400000000000",
+      "seconds": 5.392,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        3.0,
+        2.0,
+        1.0
+      ],
+      "seed": 7221,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [3.0, 2.0, 1.0] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "130000\n120000\n110000\n100000",
+      "seconds": 4.181,
+      "tokens": {
+        "prompt_tokens": 168,
+        "completion_tokens": 27,
+        "total_tokens": 195
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0
+      ],
+      "seed": 7222,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0] of a 2 by 2 matrix. Fill its other 1 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 2 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 4, -4], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10\n20\n30\n40",
+      "seconds": 3.015,
+      "tokens": {
+        "prompt_tokens": 163,
+        "completion_tokens": 11,
+        "total_tokens": 174
+      }
+    },
+    {
+      "input": [
+        0.25,
+        0.5,
+        0.2,
+        -0.05
+      ],
+      "seed": 7223,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.25, 0.5, 0.2, -0.05] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 2, -2], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "002400000000\n002200000000\n002200000000\n002200000000",
+      "seconds": 5.792,
+      "tokens": {
+        "prompt_tokens": 176,
+        "completion_tokens": 51,
+        "total_tokens": 227
+      }
+    },
+    {
+      "input": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 7224,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 0.0, 0.0, 0.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 3, -3], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 5.765,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "seed": 7225,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [6.0, 7.0, 8.0, 9.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 11, -11], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "123401234012\n123401234012\n123401234012\n123401234012",
+      "seconds": 5.289,
+      "tokens": {
+        "prompt_tokens": 176,
+        "completion_tokens": 51,
+        "total_tokens": 227
+      }
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "seed": 7226,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.0, 0.0, 1.0, 2.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 4, -4], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n100000000000\n100000000000\n100000000000",
+      "seconds": 5.39,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        0.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "seed": 7227,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.0, 3.0, 4.0, 5.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 7, -7], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n100000000000\n100000000000\n100000000000",
+      "seconds": 5.118,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        2.0,
+        -4.0,
+        -1.0,
+        6.0,
+        3.0
+      ],
+      "seed": 7228,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [2.0, -4.0, -1.0, 6.0, 3.0] of a 5 by 5 matrix. Fill its other 4 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 20 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 8, -8], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "00000000000000000000\n00000000000000000000\n00000000000000000000\n00000000000000000000",
+      "seconds": 7.14,
+      "tokens": {
+        "prompt_tokens": 179,
+        "completion_tokens": 83,
+        "total_tokens": 262
+      }
+    },
+    {
+      "input": [
+        3.0,
+        4.0,
+        5.0
+      ],
+      "seed": 7229,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [3.0, 4.0, 5.0] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 7, -7], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "300000\n400000\n400000\n300000",
+      "seconds": 3.75,
+      "tokens": {
+        "prompt_tokens": 168,
+        "completion_tokens": 27,
+        "total_tokens": 195
+      }
+    },
+    {
+      "input": [
+        0.2,
+        0.0,
+        0.6,
+        0.2
+      ],
+      "seed": 7230,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.2, 0.0, 0.6, 0.2] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 2, -2], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 5.796,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        0.3,
+        0.6,
+        0.0,
+        0.1
+      ],
+      "seed": 7231,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.3, 0.6, 0.0, 0.1] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 2, -2], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 5.316,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "seed": 7232,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000\n200000\n300000\n400000",
+      "seconds": 3.709,
+      "tokens": {
+        "prompt_tokens": 168,
+        "completion_tokens": 27,
+        "total_tokens": 195
+      }
+    },
+    {
+      "input": [
+        0.90010907,
+        0.13484424,
+        0.62036035
+      ],
+      "seed": 7233,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.90010907, 0.13484424, 0.62036035] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 2, -2], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000100\n000100\n001001\n000100",
+      "seconds": 3.908,
+      "tokens": {
+        "prompt_tokens": 189,
+        "completion_tokens": 27,
+        "total_tokens": 216
+      }
+    },
+    {
+      "input": [
+        0.12528585,
+        0.26962463,
+        0.51111198
+      ],
+      "seed": 7234,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.12528585, 0.26962463, 0.51111198] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 2, -2], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000\n000000\n000000\n000000",
+      "seconds": 3.851,
+      "tokens": {
+        "prompt_tokens": 189,
+        "completion_tokens": 27,
+        "total_tokens": 216
+      }
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        8.0
+      ],
+      "seed": 7235,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 1.0, 2.0, 3.0, 5.0, 8.0] of a 6 by 6 matrix. Fill its other 5 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 30 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 10, -10], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100010100010100000101010000010\n100010100010100000101010000010\n100010100010100000101010000010\n100010100010100000101010000010",
+      "seconds": 9.72,
+      "tokens": {
+        "prompt_tokens": 186,
+        "completion_tokens": 123,
+        "total_tokens": 309
+      }
+    },
+    {
+      "input": [
+        1.0,
+        0.0
+      ],
+      "seed": 7236,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 0.0] of a 2 by 2 matrix. Fill its other 1 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 2 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 3, -3], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10\n20\n30\n40",
+      "seconds": 2.828,
+      "tokens": {
+        "prompt_tokens": 163,
+        "completion_tokens": 11,
+        "total_tokens": 174
+      }
+    },
+    {
+      "input": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "seed": 7237,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.0, 1.0, 2.0, 3.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 5.156,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        -1.0,
+        2.0,
+        -3.0,
+        4.0
+      ],
+      "seed": 7238,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [-1.0, 2.0, -3.0, 4.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 6, -6], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 5.872,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        390.0,
+        350.0,
+        30.0,
+        20.0
+      ],
+      "seed": 7239,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [390.0, 350.0, 30.0, 20.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 392, -392], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 6.157,
+      "tokens": {
+        "prompt_tokens": 184,
+        "completion_tokens": 51,
+        "total_tokens": 235
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "seed": 7240,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0, 3.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n200000000000\n300000000000\n300000000000",
+      "seconds": 5.438,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        2.0,
+        4.0,
+        6.0,
+        6.0
+      ],
+      "seed": 7241,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 2.0, 4.0, 6.0, 6.0] of a 6 by 6 matrix. Fill its other 5 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 30 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 8, -8], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000000000000000000000\n100000000000000000000000000000\n100000000000000000000000000000\n100000000000000000000000000000",
+      "seconds": 10.381,
+      "tokens": {
+        "prompt_tokens": 184,
+        "completion_tokens": 123,
+        "total_tokens": 307
+      }
+    },
+    {
+      "input": [
+        1.0
+      ],
+      "seed": 7242,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 0.0] of a 2 by 2 matrix. Fill its other 1 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 2 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 3, -3], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10\n00\n00\n10",
+      "seconds": 2.583,
+      "tokens": {
+        "prompt_tokens": 163,
+        "completion_tokens": 11,
+        "total_tokens": 174
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "seed": 7243,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 2.0, 3.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000\n100000000000\n200000000000\n200000000000",
+      "seconds": 5.071,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    },
+    {
+      "input": [
+        4.0,
+        2.0,
+        0.0,
+        8.0
+      ],
+      "seed": 7244,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [4.0, 2.0, 0.0, 8.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 10, -10], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000000000\n000000000000\n000000000000\n000000000000",
+      "seconds": 4.956,
+      "tokens": {
+        "prompt_tokens": 176,
+        "completion_tokens": 51,
+        "total_tokens": 227
+      }
+    },
+    {
+      "input": [
+        1.0,
+        3.0,
+        5.0,
+        7.0,
+        7.0
+      ],
+      "seed": 7245,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 3.0, 5.0, 7.0, 7.0] of a 5 by 5 matrix. Fill its other 4 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 20 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 9, -9], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "00000000000000000000\n00000000000000000000\n00000000000000000000\n00000000000000000000",
+      "seconds": 7.244,
+      "tokens": {
+        "prompt_tokens": 179,
+        "completion_tokens": 83,
+        "total_tokens": 262
+      }
+    },
+    {
+      "input": [
+        90.0,
+        91.0,
+        85.0
+      ],
+      "seed": 7246,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [90.0, 91.0, 85.0] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 93, -93], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "000000\n000000\n000000\n000000",
+      "seconds": 3.584,
+      "tokens": {
+        "prompt_tokens": 173,
+        "completion_tokens": 27,
+        "total_tokens": 200
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0,
+        3.0,
+        5.0,
+        2.0
+      ],
+      "seed": 7247,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0, 3.0, 5.0, 2.0] of a 6 by 6 matrix. Fill its other 5 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 30 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 7, -7], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000000000000000000000000000\n100000000000000000000000000000\n100000000000000000000000000000\n100000000000000000000000000000",
+      "seconds": 9.55,
+      "tokens": {
+        "prompt_tokens": 184,
+        "completion_tokens": 123,
+        "total_tokens": 307
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "seed": 7248,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0, 4.0, 5.0] of a 5 by 5 matrix. Fill its other 4 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 20 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 7, -7], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10000000000000000000\n10000000000000000000\n10000000000000000000\n10000000000000000000",
+      "seconds": 6.73,
+      "tokens": {
+        "prompt_tokens": 179,
+        "completion_tokens": 83,
+        "total_tokens": 262
+      }
+    },
+    {
+      "input": [
+        0.1,
+        1.3,
+        2.7
+      ],
+      "seed": 7249,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.1, 1.3, 2.7] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 4, -4], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000\n100000\n100000\n100000",
+      "seconds": 3.831,
+      "tokens": {
+        "prompt_tokens": 168,
+        "completion_tokens": 27,
+        "total_tokens": 195
+      }
+    },
+    {
+      "input": [
+        2.0,
+        1.0,
+        3.0
+      ],
+      "seed": 7250,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [2.0, 1.0, 3.0] of a 3 by 3 matrix. Fill its other 2 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 6 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 5, -5], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "100000\n100000\n100000\n100000",
+      "seconds": 3.673,
+      "tokens": {
+        "prompt_tokens": 168,
+        "completion_tokens": 27,
+        "total_tokens": 195
+      }
+    },
+    {
+      "input": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ],
+      "seed": 7251,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0] of a 8 by 8 matrix. Fill its other 7 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 56 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 10, -10], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10000000000000000000000000000000000000000000000000000000\n10000000000000000000000000000000000000000000000000000000\n10000000000000000000000000000000000000000000000000000000\n10000000000000000000000000000000000000000000000000000000",
+      "seconds": 16.494,
+      "tokens": {
+        "prompt_tokens": 196,
+        "completion_tokens": 227,
+        "total_tokens": 423
+      }
+    },
+    {
+      "input": [
+        -4.0,
+        -2.0,
+        0.0,
+        2.0,
+        4.0
+      ],
+      "seed": 7252,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [-4.0, -2.0, 0.0, 2.0, 4.0] of a 5 by 5 matrix. Fill its other 4 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 20 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 6, -6], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "10000000000000000000\n10000000000000000000\n10000000000000000000\n10000000000000000000",
+      "seconds": 7.32,
+      "tokens": {
+        "prompt_tokens": 179,
+        "completion_tokens": 83,
+        "total_tokens": 262
+      }
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "seed": 7253,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [0.0, 0.0, 2.0, 2.0, 2.0] of a 5 by 5 matrix. Fill its other 4 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 20 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 4, -4], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "00000000000000000000\n00000000000000000000\n00000000000000000000\n00000000000000000000",
+      "seconds": 7.226,
+      "tokens": {
+        "prompt_tokens": 179,
+        "completion_tokens": 83,
+        "total_tokens": 262
+      }
+    },
+    {
+      "input": [
+        2.0,
+        3.0,
+        5.0,
+        7.0
+      ],
+      "seed": 7254,
+      "prompt": "<|im_start|>system\nYou design contrasting numeric examples to teach pandas.<|im_end|>\n<|im_start|>user\nKeep first row [2.0, 3.0, 5.0, 7.0] of a 4 by 4 matrix. Fill its other 3 rows. Try to make column results differ from row results for as many functions as possible: min, max, sum, prod, mean, median, std, var, count, nunique, any, all. Give four varied matrices. Each line is one proposed fill. Write exactly 12 digits per line in row-major order, without spaces. Use digits 0,1,2,3,4 to index [0, 1, 2, 9, -9], respectively. The last matrix will have its bottom left cell replaced with NaN.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "420300000000\n420300000000\n420300000000\n420300000000",
+      "seconds": 5.621,
+      "tokens": {
+        "prompt_tokens": 174,
+        "completion_tokens": 51,
+        "total_tokens": 225
+      }
+    }
+  ]
+}

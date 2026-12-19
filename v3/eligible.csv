@@ -1,0 +1,40 @@
+arm,case,seed,input,candidates,feasible,v2,cartesian,generic,v3,v3_queries,no_feedback,no_diversity,prior,dynamic,dynamic_queries,round_robin,exhaustive,witness,finite_reachable
+fixed_seeds,permute,1,"[2.0, 2.0, 2.0, 2.0]",24,True,1,1,1,1,1,1,1,1,1,1,1,1,"[0.0, 2.0, 2.0, 2.0]",True
+fixed_seeds,overflow,0,"[1.0, 2.0, 3.0, 4.0]",35,False,,,,,4,,,,,5,,,null,False
+fixed_seeds,overflow,1,"[2.0, 2.0, 2.0, 2.0]",24,False,,,,,4,,,,,6,,,null,False
+fixed_seeds,weighted,0,"[1.0, 2.0, 3.0, 4.0]",35,False,,,,,4,,,,,8,,,null,False
+fixed_seeds,weighted,1,"[2.0, 2.0, 2.0, 2.0]",24,False,,,,,4,,,,,8,,,null,False
+fixed_seeds,weighted,2,"[0.0, 1.0, 0.0, 1.0]",24,False,,,,,4,,,,,8,,,null,False
+fixed_seeds,minimum,0,"[1.0, 2.0, 3.0, 4.0]",48,True,2,4,,2,2,2,2,2,2,2,2,2,"[1.0, null, 3.0, 4.0]",False
+fixed_seeds,minimum,1,"[2.0, 2.0, 2.0, 2.0]",35,True,2,4,,3,3,,2,2,3,3,3,3,"[2.0, null, 2.0, 2.0]",False
+fixed_seeds,minimum,2,"[0.0, 1.0, 0.0, 1.0]",35,True,2,4,,3,3,,2,2,3,3,3,3,"[0.0, null, 0.0, 1.0]",False
+fixed_seeds,rank,0,"[1.0, 2.0, 3.0, 4.0]",48,True,1,4,,2,2,2,1,1,2,2,2,2,"[1.0, null, 3.0, 4.0]",False
+fixed_seeds,rank,1,"[2.0, 2.0, 2.0, 2.0]",35,True,1,,,1,1,1,1,1,1,1,1,1,"[null, 2.0, 2.0, 2.0]",False
+fixed_seeds,rank,2,"[0.0, 1.0, 0.0, 1.0]",35,True,1,,,2,2,2,1,1,2,2,2,2,"[null, 1.0, 0.0, 1.0]",False
+fixed_seeds,threshold,0,"[1.0, 2.0, 3.0, 4.0]",35,False,,,,,4,,,,,8,,,null,False
+fixed_seeds,threshold,1,"[2.0, 2.0, 2.0, 2.0]",24,True,3,1,1,1,1,1,1,1,1,1,1,1,"[0.0, 2.0, 2.0, 2.0]",True
+fixed_seeds,index,0,"[1.0, 2.0, 3.0, 4.0]",48,True,2,4,,2,2,2,3,2,2,2,2,2,"[1.0, null, 3.0, 4.0]",False
+fixed_seeds,index,1,"[2.0, 2.0, 2.0, 2.0]",35,True,2,4,,,4,,3,2,,5,6,6,"[2.0, null, 2.0, 2.0]",False
+fixed_seeds,index,2,"[0.0, 1.0, 0.0, 1.0]",35,True,2,4,,,4,,4,2,,5,6,6,"[0.0, null, 0.0, 1.0]",False
+fixed_seeds,unique,0,"[1.0, 2.0, 3.0, 4.0]",35,True,,,,,4,,,,,4,,13,"[0.25, 0.25, 3.0, 4.0]",True
+fixed_seeds,slice,2,"[0.0, 1.0, 0.0, 1.0]",24,True,1,,2,2,2,2,1,1,2,2,2,2,"[1.0, 1.0, 0.0, 1.0]",True
+parent_inputs,overflow,0,"[3.0, 6.0, 7.0, 8.0, 8.0, 9.0, 10.0, 13.0, 15.0, 16.0, 20.0]",35,False,,,,,4,,,,,1,,,null,False
+parent_inputs,weighted,0,"[80.0, 90.0, 100.0]",35,False,,,,,4,,,,,8,,,null,False
+parent_inputs,weighted,1,"[1.0, 2.0, 3.0, 4.0]",35,False,,,,,4,,,,,8,,,null,False
+parent_inputs,weighted,2,"[1.0, 100.0]",29,False,,,,,4,,,,,8,,,null,False
+parent_inputs,weighted,3,"[1.0, 2.0]",29,False,,,,,4,,,,,8,,,null,False
+parent_inputs,minimum,0,"[1.0, 7.0, -1000.0]",48,True,2,4,,4,4,,2,2,4,4,4,4,"[1.0, null, -1000.0]",False
+parent_inputs,minimum,1,"[1.0, 5.0, -10.0, 100.0, 2.0]",48,True,2,4,,4,4,,2,2,4,4,4,4,"[1.0, null, -10.0, 100.0, 2.0]",False
+parent_inputs,quartiles,0,"[0.0, 1.0, 2.0, 3.0, 4.0]",29,False,,,,,4,,,,,4,,,null,False
+parent_inputs,quartiles,1,"[1.0, 2.0, 3.0]",35,False,,,,,4,,,,,8,,,null,False
+parent_inputs,quartiles,2,"[3.0, 6.0, 7.0, 8.0, 8.0, 9.0, 10.0, 13.0, 15.0, 16.0, 20.0]",35,False,,,,,4,,,,,3,,,null,False
+parent_inputs,rank,0,"[1.0, 2.0]",41,True,1,,,1,1,1,1,1,1,1,1,1,"[null, 2.0]",False
+parent_inputs,rank,1,"[1.0, 2.0, 3.0]",48,True,,,,,4,,,,,2,,38,"[3.0, null, 3.0]",False
+parent_inputs,rank,2,"[1.0, 3.0, 2.0]",48,True,,,,,4,,,,,1,,39,"[2.0, null, 2.0]",False
+parent_inputs,rank,3,"[2.0, 3.0, 1.0]",48,True,,,,,4,,,,,2,,38,"[1.0, null, 1.0]",False
+parent_inputs,threshold,0,"[0.0, 0.0, 0.0, 10.0, 20.0, 20.0]",24,False,,,,,4,,,,,3,,,null,False
+parent_inputs,threshold,2,"[1.0, 2.0, 2.0, 10.0, 18.0, 18.0]",35,False,,,,,4,,,,,4,,,null,False
+parent_inputs,threshold,3,"[0.0, 0.0, 0.0, 10.0, 30.0, 30.0]",24,False,,,,,4,,,,,3,,,null,False
+parent_inputs,index,0,"[1.0, 2.0, 5.0, 4.0, 6.0, 7.0]",48,True,2,4,,2,2,2,3,2,2,2,2,2,"[1.0, null, 5.0, 4.0, 6.0, 7.0]",False
+parent_inputs,index,1,"[1.0, 2.0, 3.0]",48,True,2,4,,2,2,2,3,2,2,2,2,2,"[1.0, null, 3.0]",False
+parent_inputs,slice,0,"[1.0, 2.0]",29,False,,,,,4,,,,,4,,,null,False

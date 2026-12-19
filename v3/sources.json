@@ -1,0 +1,408 @@
+{
+ "permute": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "361180e44f52604802a5ca655db7fc07ec29188a",
+  "title": "fix: do not mutate input array in permutationsHeap (#903)",
+  "file": "src/permutations_heap.js",
+  "api": "permutationsHeap",
+  "test": "test/permutations_heap.test.js",
+  "old": "551ad9eebea7daa85f145f2cf8fe5e70b847aeb4",
+  "old_files": {
+   "example.txt": "0e10eff8321fa2977696a2b774daca466c935bb065229159fd780cb4585c04c6",
+   "src/permutations_heap.js": "a09a41da2893d7414f21cda07e148b9d9f94b0d390bc363c1c693a1b9de0b735"
+  },
+  "fix_files": {
+   "example.txt": "d02267317b03a28d51115396ae7f4d7a65238b9514cc6d98143252245d712531",
+   "src/permutations_heap.js": "bdeae80292c10d54eaa048ea76e49c5ced7cadaf76f03351eff189139d9e251c"
+  }
+ },
+ "overflow": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+  "title": "Avoid overflow when interpolating finite quantile endpoints (#893)",
+  "file": "src/quantile_sorted.js",
+  "api": "quantileSorted",
+  "test": "test/quantilesorted.test.js",
+  "old": "e13a4f6538f3a9f2a81726fccb9d62b6eb45516b",
+  "old_files": {
+   "example.txt": "035141b7a3fd4b90f1074e185d0a26211b137a490dc69385c66e3462838e2728",
+   "src/quantile_sorted.js": "c4650a46a2c1a721e70d799bb2907969a1479579b51c0e18d3630cb65707f10d"
+  },
+  "fix_files": {
+   "example.txt": "0799cdd1c1b8dfe2bf4af81adf1b2207b9db83414055ae9a8cb316b2dfb1c952",
+   "src/quantile_sorted.js": "0ddd155890a45d5d0ef6c7b2f089f1ee7256da51b07bd65f26138361cd38bc6d"
+  }
+ },
+ "weighted": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "d3e92a67b37c846afc38a7236edcf9fa0b1fc2b1",
+  "title": "fix(weighted-mean): sum through the compensated sum (#865)",
+  "file": "src/weighted_mean.js",
+  "api": "weightedMean",
+  "test": "test/weighted_mean.test.js",
+  "old": "806fc5cc6ddc1b7a02d143368f0493537c7f7d69",
+  "old_files": {
+   "example.txt": "6844ed36e2388cb7140de8e9881714adc4cb5cc598de8b88a75b9989cb724902",
+   "src/validate_weighted_input.js": "b76a5cac43f89bc542ea58e542003b32f4e5bc8060baf45d88de07d128327b6d",
+   "src/weighted_mean.js": "b96a1670f3026c09f1f20580585f4b517bda6960a8f8b6feeb8220b73dd3d34d"
+  },
+  "fix_files": {
+   "example.txt": "e1bf74dd25344b2a855ee294cb20a950f82866d1c924154e4421914c25f1a289",
+   "src/validate_weighted_input.js": "b76a5cac43f89bc542ea58e542003b32f4e5bc8060baf45d88de07d128327b6d",
+   "src/weighted_mean.js": "ade7beee556eeeebd37fb8dc555a40c33d17115e4e8165cac9d82fd9a3c156b1"
+  }
+ },
+ "choose": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+  "title": "Fix combinations when choosing zero objects (#869)",
+  "file": "src/combinations.js",
+  "api": "combinations",
+  "test": "test/combinations.test.js",
+  "old": "2c1e37450ff11ac6dd5fae874dc4b79c1c0f0d52",
+  "old_files": {
+   "example.txt": "13648828b2087432b7480934783fdb9b1678a0f0b3e1f253b8554bd8850afa70",
+   "src/combinations.js": "87d824495684e6f752bd82345cc86b709aecc26f28aef6b31ed07691dfc6aca0"
+  },
+  "fix_files": {
+   "example.txt": "f4eb6747659ea3df51fc7da588755390115047c0c8a4caa0b74f9461eb0f4771",
+   "src/combinations.js": "25c44a0cde7b4c1b803c99593a1f18bacec0c5b4fe192dbd372a69ee723f4927"
+  }
+ },
+ "minimum": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "f52890d1649f45a7e7614803eac29b0e85985af3",
+  "title": "fix(minmax): return NaN from min, max and extent wherever NaN appears (#873)",
+  "file": "src/min.js",
+  "api": "min",
+  "test": "test/minmax.test.js",
+  "old": "e0bab0f11e0bea7451d7b7efd3803a511ee66f22",
+  "old_files": {
+   "example.txt": "cc59d096b61ad29e2287dd083b1c5815ac200e596d16028c4f1d34d30938ee75",
+   "src/min.js": "f1829126d3c9936a1657cd921f02b2a51a56f56a0d36b5a29150a1c7dd5e658d"
+  },
+  "fix_files": {
+   "example.txt": "4d53fa884cf22a1d26e8cf2e4d3e71df3bee1479d1f798119eeb5f37ba6927a3",
+   "src/min.js": "5cf34b16a7ed578c670d52a38df76f5dab38eb09bca3f8bee02e490a1325536e"
+  }
+ },
+ "quantiles": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "d571a60a66a95c761d347eed077a2bf770dbd7ca",
+  "title": "Fix quantile() returning wrong values for some requested quantile sets (#805)",
+  "file": "src/quantile.js",
+  "api": "quantile",
+  "test": "test/quantile.test.js",
+  "old": "17ba2f9e75665cc5994612dab90b92e277670248",
+  "old_files": {
+   "example.txt": "28b302971c53645157dc19fe37ac998ce6020729a013c1957725c3b367439740",
+   "src/quantile.js": "6eaeb21833d59b268713ac6ff46ad28eb2217f0eae80f28479c6bbac1fef5c53",
+   "src/quantile_sorted.js": "c4650a46a2c1a721e70d799bb2907969a1479579b51c0e18d3630cb65707f10d",
+   "src/quickselect.js": "f1a8cb958cbc3c94a98b43e1007d74f9144f2d6f60e804fbe81e7184289c39fd"
+  },
+  "fix_files": {
+   "example.txt": "30a34cd20e1f5c1d5b52ec0569096f40447467cd7bd27fc80f156e6d98a3953d",
+   "src/quantile.js": "4faed621a716705f5c3159bc17f2d83570d5a64e81d331d7d6a1d3e683553513",
+   "src/quantile_sorted.js": "c4650a46a2c1a721e70d799bb2907969a1479579b51c0e18d3630cb65707f10d",
+   "src/quickselect.js": "f1a8cb958cbc3c94a98b43e1007d74f9144f2d6f60e804fbe81e7184289c39fd"
+  }
+ },
+ "quartiles": {
+  "repo": "simple-statistics/simple-statistics",
+  "fix": "e9d007ec58afc4bef0c3c9a221455e94f30d6c3c",
+  "title": "fix: array quantile on certain kinds of input (#334)",
+  "file": "src/quantile.js",
+  "api": "quantile",
+  "test": "test/quantile.test.js",
+  "old": "e7fa9db2ce050b5b453de38ab8874990db73b2ce",
+  "old_files": {
+   "example.txt": "2acef9ba911894b7f0ef0e3b162b475ec7200abf72998600fa975c2af3241eea",
+   "src/quantile.js": "3213ac52871d544eaee5bcce1b81bd20dab0a3c201052cd3bd98a95bf58f1af8",
+   "src/quantile_sorted.js": "f9ad74ad1d68dccb7c5edf17ba376c0dedf2ae4cc6b4db25e1f4dfbd8e40e5ca",
+   "src/quickselect.js": "ea997b64b5f225a0c2f780c3b35c41a0827c66f9bd018c91e7c4a24b30050f80"
+  },
+  "fix_files": {
+   "example.txt": "ea8210764ca6b46caef0d46b4a1ed63e01563b90038b4b43b5bff5f36648ff84",
+   "src/quantile.js": "efa7901c62a5a128eb86fffd6ff9796c8b635968cb09f9421b6f1c5835ae8500",
+   "src/quantile_sorted.js": "f9ad74ad1d68dccb7c5edf17ba376c0dedf2ae4cc6b4db25e1f4dfbd8e40e5ca",
+   "src/quickselect.js": "ea997b64b5f225a0c2f780c3b35c41a0827c66f9bd018c91e7c4a24b30050f80"
+  }
+ },
+ "rank": {
+  "repo": "d3/d3-array",
+  "fix": "f005cf8581fd23b1e98be69a84f6535873df10c4",
+  "title": "fix quantileIndex (#276)",
+  "file": "src/quantile.js",
+  "api": "quantileIndex",
+  "test": "test/quantile-test.js",
+  "old": "c62f825a4d52e0d55c843381b7e7fdb4e232e941",
+  "old_files": {
+   "example.txt": "3c6bac19ef88d58d304417b958c6b85f9e48ca7f8bd905242df4334aade72659",
+   "src/ascending.js": "cb830a957d172fa6f6f52c67ef09a264986c3e795156930d342ed74edcea5e6b",
+   "src/greatest.js": "c62575888f5cc2edc9e7b0e4a33cbe5ec44036a23f50a8d3d660923a076982c9",
+   "src/max.js": "691945a453633d9e204846af8ea4e299821b924f82b15eaf7906aba642979b1d",
+   "src/maxIndex.js": "dd937d4684808226d626c658346c585addc0aae6125eb04a6152485f2d99ba8c",
+   "src/min.js": "6b88ae9f5c3075c0775c2188b8792d2abc61efc5470bde7ff9a3886c8cba4f58",
+   "src/minIndex.js": "c81ab4639718138482026b1a6bd6e924323f8005a547955597d399ed6eed1662",
+   "src/number.js": "f7e6cf00cd1b760fd18db3236a51cd174fc1c7667e9929abcfe48a1850884800",
+   "src/permute.js": "206c0036e1045f75a8090d34c4e917ae810dd01567094594523bcd703bc3e259",
+   "src/quantile.js": "09ce6021ac5a32f688987a3fd30d8c5c175a5f1c1457b3b8b066703e77831859",
+   "src/quickselect.js": "6308018da7d7ef6f64d45d771bde3bd5a7f1c749919269c833901b9d237738f5",
+   "src/sort.js": "00eced0a3857b4082dd911ef0cb8647b4d0f1c5279b6e0b0547f332885d597ca"
+  },
+  "fix_files": {
+   "example.txt": "dfb9c8e3a779210262dd82dd2602338cbd8a477d676b896efd22b3c52adf3c77",
+   "src/ascending.js": "cb830a957d172fa6f6f52c67ef09a264986c3e795156930d342ed74edcea5e6b",
+   "src/greatest.js": "c62575888f5cc2edc9e7b0e4a33cbe5ec44036a23f50a8d3d660923a076982c9",
+   "src/max.js": "691945a453633d9e204846af8ea4e299821b924f82b15eaf7906aba642979b1d",
+   "src/maxIndex.js": "dd937d4684808226d626c658346c585addc0aae6125eb04a6152485f2d99ba8c",
+   "src/min.js": "6b88ae9f5c3075c0775c2188b8792d2abc61efc5470bde7ff9a3886c8cba4f58",
+   "src/minIndex.js": "c81ab4639718138482026b1a6bd6e924323f8005a547955597d399ed6eed1662",
+   "src/number.js": "f7e6cf00cd1b760fd18db3236a51cd174fc1c7667e9929abcfe48a1850884800",
+   "src/permute.js": "206c0036e1045f75a8090d34c4e917ae810dd01567094594523bcd703bc3e259",
+   "src/quantile.js": "9befb23a365d3e05d3ff6019a3a97ced470e4e487c04047e8ba4536f12dfb340",
+   "src/quickselect.js": "6308018da7d7ef6f64d45d771bde3bd5a7f1c749919269c833901b9d237738f5",
+   "src/sort.js": "00eced0a3857b4082dd911ef0cb8647b4d0f1c5279b6e0b0547f332885d597ca"
+  }
+ },
+ "threshold": {
+  "repo": "d3/d3-array",
+  "fix": "57cdbddf04143f9feeda612c71248157404d8a42",
+  "title": "Fix boundary case when filtering histogram thresholds.",
+  "file": "src/histogram.js",
+  "api": "histogram",
+  "test": "test/histogram-test.js",
+  "old": "f0bb1bfb9c33f5185eda86e4f3af680aae949d65",
+  "old_files": {
+   "example.txt": "afaf4fda096e6e069e9b09f18c9b2ff42d89be8ba792525166c44c7946efc639",
+   "src/array.js": "0083c26850f97fa2735802530964aa737683402bbc560d14e0e27696b0c693bb",
+   "src/ascending.js": "e613c07ec458675d81eef78aba4c0edbcc1eb844a23b1839b530d636e2ecd398",
+   "src/bisect.js": "89181cb443bf5524d53a446f81eb401aa1a3a8f402f3ea73c2828145019cc577",
+   "src/bisector.js": "f935f169d0640cfa27d2833ef5a999f0bcef8eb3c993c8480252b730e098e388",
+   "src/constant.js": "88f2653180d441d431ad68e0e2cf2c02aea72976c5ff24b6ed988a5bb2b78847",
+   "src/extent.js": "5804acf4efc2d2b98ff4cd6db56e0e666e08380ee991f0f1b2657be059af6de7",
+   "src/histogram.js": "c8b8fee52493174f65c9ea9d935f11d654a599d050dc154f2705b38dce836d14",
+   "src/identity.js": "38f849a76a9268107d92965eafa07e7cb0fef759c9b9fcde23e6cd6846009827",
+   "src/range.js": "0ac71db6abc29ba0e9f500dd5bbbda9e673bc12bbddc86d46367bcf50a673cba",
+   "src/threshold/sturges.js": "57064ebd392e6484df1303e1afe32ad4a0e46023f8ea115a62927ed950b93e00",
+   "src/ticks.js": "25dbfba78572a00bb18ccd061ecdd57c7c98bab5558a224cf25ae39fbfbe1669"
+  },
+  "fix_files": {
+   "example.txt": "dd995479aef7d8793c6a5a4ac416e9e6e8ddbd8a0a04ca4dcd11d53b217fea33",
+   "src/array.js": "0083c26850f97fa2735802530964aa737683402bbc560d14e0e27696b0c693bb",
+   "src/ascending.js": "e613c07ec458675d81eef78aba4c0edbcc1eb844a23b1839b530d636e2ecd398",
+   "src/bisect.js": "89181cb443bf5524d53a446f81eb401aa1a3a8f402f3ea73c2828145019cc577",
+   "src/bisector.js": "f935f169d0640cfa27d2833ef5a999f0bcef8eb3c993c8480252b730e098e388",
+   "src/constant.js": "88f2653180d441d431ad68e0e2cf2c02aea72976c5ff24b6ed988a5bb2b78847",
+   "src/extent.js": "5804acf4efc2d2b98ff4cd6db56e0e666e08380ee991f0f1b2657be059af6de7",
+   "src/histogram.js": "a9106bd5857126be1f682664936b3387f9bb2d29191c1438793c7fc196f69d3a",
+   "src/identity.js": "38f849a76a9268107d92965eafa07e7cb0fef759c9b9fcde23e6cd6846009827",
+   "src/range.js": "0ac71db6abc29ba0e9f500dd5bbbda9e673bc12bbddc86d46367bcf50a673cba",
+   "src/threshold/sturges.js": "57064ebd392e6484df1303e1afe32ad4a0e46023f8ea115a62927ed950b93e00",
+   "src/ticks.js": "25dbfba78572a00bb18ccd061ecdd57c7c98bab5558a224cf25ae39fbfbe1669"
+  }
+ },
+ "histogram": {
+  "repo": "d3/d3-array",
+  "fix": "db517b49894082451f8493e853bf22c4ec3bda6f",
+  "title": "Fix histogram(iterable).",
+  "file": "src/histogram.js",
+  "api": "histogram",
+  "test": "test/histogram-test.js",
+  "old": "28939080b838f83be28360c31344e86067f79e28",
+  "old_files": {
+   "example.txt": "74b157316cf35a8c96c640480ee38cd18c5f635a8dcfe5d8ab7d592adf4dd1c0",
+   "src/array.js": "0083c26850f97fa2735802530964aa737683402bbc560d14e0e27696b0c693bb",
+   "src/ascending.js": "e613c07ec458675d81eef78aba4c0edbcc1eb844a23b1839b530d636e2ecd398",
+   "src/bisect.js": "89181cb443bf5524d53a446f81eb401aa1a3a8f402f3ea73c2828145019cc577",
+   "src/bisector.js": "f935f169d0640cfa27d2833ef5a999f0bcef8eb3c993c8480252b730e098e388",
+   "src/constant.js": "88f2653180d441d431ad68e0e2cf2c02aea72976c5ff24b6ed988a5bb2b78847",
+   "src/extent.js": "40c3332d93fc6c3f3d7bbc6452bc4c490e96343ca29a3e817fce6c13035787fb",
+   "src/histogram.js": "0411328dca36611b7ca548a9a94cdf22bdb6a5277f9eddb5511a39185e38a707",
+   "src/identity.js": "38f849a76a9268107d92965eafa07e7cb0fef759c9b9fcde23e6cd6846009827",
+   "src/range.js": "0ac71db6abc29ba0e9f500dd5bbbda9e673bc12bbddc86d46367bcf50a673cba",
+   "src/threshold/sturges.js": "57064ebd392e6484df1303e1afe32ad4a0e46023f8ea115a62927ed950b93e00",
+   "src/ticks.js": "cb73a353f23b0664847fc3a1b3982ea22b0e2a4db1eee43ae7e2178dae24b30f"
+  },
+  "fix_files": {
+   "example.txt": "d0c9bb8a8e7a702a02c0b6031ad94254d0e3c578e56e67bb35a2e14b1321be94",
+   "src/array.js": "0083c26850f97fa2735802530964aa737683402bbc560d14e0e27696b0c693bb",
+   "src/ascending.js": "e613c07ec458675d81eef78aba4c0edbcc1eb844a23b1839b530d636e2ecd398",
+   "src/bisect.js": "89181cb443bf5524d53a446f81eb401aa1a3a8f402f3ea73c2828145019cc577",
+   "src/bisector.js": "f935f169d0640cfa27d2833ef5a999f0bcef8eb3c993c8480252b730e098e388",
+   "src/constant.js": "88f2653180d441d431ad68e0e2cf2c02aea72976c5ff24b6ed988a5bb2b78847",
+   "src/extent.js": "40c3332d93fc6c3f3d7bbc6452bc4c490e96343ca29a3e817fce6c13035787fb",
+   "src/histogram.js": "a1cc0e78e84e9edcd28f49af0c5a70fb26f877bb8374c519ae5a0da5dc550421",
+   "src/identity.js": "38f849a76a9268107d92965eafa07e7cb0fef759c9b9fcde23e6cd6846009827",
+   "src/range.js": "0ac71db6abc29ba0e9f500dd5bbbda9e673bc12bbddc86d46367bcf50a673cba",
+   "src/threshold/sturges.js": "57064ebd392e6484df1303e1afe32ad4a0e46023f8ea115a62927ed950b93e00",
+   "src/ticks.js": "cb73a353f23b0664847fc3a1b3982ea22b0e2a4db1eee43ae7e2178dae24b30f"
+  }
+ },
+ "assoc": {
+  "repo": "ramda/ramda",
+  "fix": "c1bb88aea3b132cd69819ad29d1f54b9ec62ad8b",
+  "title": "fix(lensPath) works with negative indexes (#3479)",
+  "file": "source/assoc.js",
+  "api": "assoc",
+  "test": "test/assoc.js",
+  "old": "9f2bf8f1b6ed0fd611d5fd4680ff729897cc5376",
+  "old_files": {
+   "example.txt": "83461a4a1a6144f5796619dd7bb09228e7054768324f0a573c5fdc4fef4d268e",
+   "source/assoc.js": "f00e345f7c5dcc1bbebc4ae9ef6574b9b7ed2c98576bea5ae4f521dfc96de22e",
+   "source/assocPath.js": "638768f42aeca843fb01ed72b7c9edd5ca7abf1a67fc65c4b9529b412f8f8460",
+   "source/internal/_assoc.js": "8200e22a3f4a931e6b416260e516f2c016b1e7f3821e97f39009ff6acabf32f7",
+   "source/internal/_curry1.js": "471de08b6eba9bdbda8bc3adf75a6c85579abf44b1af9b079b631680d1331bf3",
+   "source/internal/_curry2.js": "2c8ae1b2f6f1f29ae72507eb2f8affa2d29d7e6d593c74c2ab8b11ab7c077ea0",
+   "source/internal/_curry3.js": "4df2775934c2a02472b806c18f4fefcd2f0a330568c7818e3937ed9c05fde9cb",
+   "source/internal/_has.js": "ae63f8e7fffa2034444b2fe2cc71b1ef6d284433470a3b2e4bb73c96f543efcb",
+   "source/internal/_isArray.js": "6389121e11857e7db42afc5e6adb55c1d4ac84ea86abece78e0b73a04d6e5e02",
+   "source/internal/_isInteger.js": "1e0accc105f8ce4d91e9406bcf45369f3d314812dc5bad29362c0c36fae59db8",
+   "source/internal/_isPlaceholder.js": "f0e59347c4077d5b524cf87afac7f12ff5bb6d05a0664046dcc21057f4451660",
+   "source/isNil.js": "8b2f125a75429b4176fc868359a00ed17b1d7fb2b16b4e02fa118bd4e7eb3305"
+  },
+  "fix_files": {
+   "example.txt": "88fcec86909194838fe234c6a9b3fb807d3b3bba1cd58c6d70e29701e29e92ec",
+   "source/assoc.js": "4c2c533f1a2f1f1b6e968723a9d97edb46b076fc31e1410b0023a533deeaa0ea",
+   "source/assocPath.js": "0e6944c610f8a11e09abe2e7ba516c71549fa484bf3b6165de910d5c93ab2f13",
+   "source/internal/_assoc.js": "f162778605415c6f2693a1005ef7a8d846c03dea1848b857d8936fbc21beb30c",
+   "source/internal/_curry1.js": "471de08b6eba9bdbda8bc3adf75a6c85579abf44b1af9b079b631680d1331bf3",
+   "source/internal/_curry2.js": "2c8ae1b2f6f1f29ae72507eb2f8affa2d29d7e6d593c74c2ab8b11ab7c077ea0",
+   "source/internal/_curry3.js": "4df2775934c2a02472b806c18f4fefcd2f0a330568c7818e3937ed9c05fde9cb",
+   "source/internal/_isArray.js": "6389121e11857e7db42afc5e6adb55c1d4ac84ea86abece78e0b73a04d6e5e02",
+   "source/internal/_isInteger.js": "1e0accc105f8ce4d91e9406bcf45369f3d314812dc5bad29362c0c36fae59db8",
+   "source/internal/_isPlaceholder.js": "f0e59347c4077d5b524cf87afac7f12ff5bb6d05a0664046dcc21057f4451660",
+   "source/internal/_nth.js": "18eea7c7b6de6a5206c97bb3dd008c242ef234ca01d8f90b5cc8a0ded2a521dd",
+   "source/internal/_prop.js": "0fa0e9c31002e9b1a0cf926cbd9eeae943aed01b753684ac3073f32de41c6141",
+   "source/isNil.js": "8b2f125a75429b4176fc868359a00ed17b1d7fb2b16b4e02fa118bd4e7eb3305"
+  }
+ },
+ "drop": {
+  "repo": "ramda/ramda",
+  "fix": "cd47cbd2c4debbb188ff8a165de610d325aac674",
+  "title": "fix(3245): fix R.dropLasr with negative and zero param when used as transducer (#3246)",
+  "file": "source/into.js",
+  "api": "dropLast",
+  "test": "test/dropLast.js",
+  "old": "aaffe722cadcb366aadf1f547f99195cbdef31fe",
+  "old_files": {
+   "example.txt": "958f669d758997e317bc6598c964d6d2c50b47c055e9663627ae61e3d574bc70",
+   "source/bind.js": "e54151679a653e4a429f06a4083b951a2956352d43342be2d9362caf15c5284c",
+   "source/dropLast.js": "68d7d9ae7a87f5c344b496cb0b8ca79768d796b11bb079daa951152b63706bdf",
+   "source/internal/_arity.js": "4fa349e2c3d0da5c102353f86025b093844ea13a40b0d70ebb21302b6c9a5bb2",
+   "source/internal/_checkForMethod.js": "37ab74c502c1324c1e5266e865d36355301993c381ccd4849898dc8655305d71",
+   "source/internal/_clone.js": "650f853b99c5da05f47871b6b2a6674a8b5b8e414c9b2139bb2fa6115b865d6b",
+   "source/internal/_cloneRegExp.js": "1a668a00b4f8a65e016c3e21955ef9c87b163131cdd75a903f77b06ab950842f",
+   "source/internal/_curry1.js": "471de08b6eba9bdbda8bc3adf75a6c85579abf44b1af9b079b631680d1331bf3",
+   "source/internal/_curry2.js": "2c8ae1b2f6f1f29ae72507eb2f8affa2d29d7e6d593c74c2ab8b11ab7c077ea0",
+   "source/internal/_curry3.js": "4df2775934c2a02472b806c18f4fefcd2f0a330568c7818e3937ed9c05fde9cb",
+   "source/internal/_dispatchable.js": "d0caa3b83bcaf612ce5ccc1ef1e3bee8bd0b7c70cd688522d7a1922078d0c8f9",
+   "source/internal/_dropLast.js": "783d1c3682e470b584ee19e69b0a3df190c89a44c50b784051adc08edc9e34b5",
+   "source/internal/_has.js": "ae63f8e7fffa2034444b2fe2cc71b1ef6d284433470a3b2e4bb73c96f543efcb",
+   "source/internal/_identity.js": "210496061ce9fd6eac4abad8a29368e14dfe6e23562439d25be51aa434e8a1e3",
+   "source/internal/_isArray.js": "6389121e11857e7db42afc5e6adb55c1d4ac84ea86abece78e0b73a04d6e5e02",
+   "source/internal/_isArrayLike.js": "2fbbd1bd6dd5c31465ce87ba684b57ddf084506656ebc554d659bdb42799e017",
+   "source/internal/_isPlaceholder.js": "f0e59347c4077d5b524cf87afac7f12ff5bb6d05a0664046dcc21057f4451660",
+   "source/internal/_isString.js": "defc6d87c06b2dea7f75bfab57ff7591804acda65594130cb8d3af7fe618e42d",
+   "source/internal/_isTransformer.js": "f90ec4a0fb72c8d378f639d02457d71b9fe2260c7d155ce7065260d865b29b89",
+   "source/internal/_objectAssign.js": "e556262b1d354d3956d5ac9f723d9e5ae12f3d37799d8de0436b35b2cdbbaa59",
+   "source/internal/_reduce.js": "1bfbedb5f251639c6dce1fcf27643b5bf4e965a4f466a6443d48472530c42539",
+   "source/internal/_reduced.js": "3aa5d80b51130286d4d22cbf24a5e60d44d239c3ee7de037061e024069729cc1",
+   "source/internal/_stepCat.js": "65ad7151305023178da9675dead9da892e07b235aec45a36c1d81a8700efd50a",
+   "source/internal/_xdropLast.js": "8ef50fcbd4b0ba885512ce7a6743d4f7fbb21a48a6827309b4a1483ce5188757",
+   "source/internal/_xfBase.js": "4940a7f86cf2e06b3864588b68b8f8dc3f5626285a71725bc23ca45204b25ba8",
+   "source/internal/_xtake.js": "948587bd66412c9ee7c76b8c9a801b915792d8dbdbc40eb9e41e11e90a21e929",
+   "source/internal/_xwrap.js": "bd5c91087b37e811168370937a3d86e67c76791b0e15be624c992c7020c25e0a",
+   "source/into.js": "692abd6f44308dc4f7b9ef44d527e0833095dcf129ac8cc6c3a32d82b8c115b6",
+   "source/objOf.js": "7f760ec1e38e7012551cbfd9e0f4ca68a19bb491daa8d54be9444a5f0bf68c34",
+   "source/slice.js": "6338a85bc03108cefb047b8da4560560d32452c15806cb4b9346e854422c2c5c",
+   "source/take.js": "7d63665c2b4ca089898fb32e157380eb7f7fae64292d3e476cdda44017aae0d9",
+   "source/type.js": "a4c843361af5749c0fc0389db18f7a2901e4b0e758b0fc6af903e1f72558289f"
+  },
+  "fix_files": {
+   "example.txt": "730dd68aec2ac6d73f6d40997899aaec3440bda28a18135d730585cfdd4f9ada",
+   "source/bind.js": "e54151679a653e4a429f06a4083b951a2956352d43342be2d9362caf15c5284c",
+   "source/dropLast.js": "68d7d9ae7a87f5c344b496cb0b8ca79768d796b11bb079daa951152b63706bdf",
+   "source/internal/_arity.js": "4fa349e2c3d0da5c102353f86025b093844ea13a40b0d70ebb21302b6c9a5bb2",
+   "source/internal/_checkForMethod.js": "37ab74c502c1324c1e5266e865d36355301993c381ccd4849898dc8655305d71",
+   "source/internal/_clone.js": "650f853b99c5da05f47871b6b2a6674a8b5b8e414c9b2139bb2fa6115b865d6b",
+   "source/internal/_cloneRegExp.js": "1a668a00b4f8a65e016c3e21955ef9c87b163131cdd75a903f77b06ab950842f",
+   "source/internal/_curry1.js": "471de08b6eba9bdbda8bc3adf75a6c85579abf44b1af9b079b631680d1331bf3",
+   "source/internal/_curry2.js": "2c8ae1b2f6f1f29ae72507eb2f8affa2d29d7e6d593c74c2ab8b11ab7c077ea0",
+   "source/internal/_curry3.js": "4df2775934c2a02472b806c18f4fefcd2f0a330568c7818e3937ed9c05fde9cb",
+   "source/internal/_dispatchable.js": "d0caa3b83bcaf612ce5ccc1ef1e3bee8bd0b7c70cd688522d7a1922078d0c8f9",
+   "source/internal/_dropLast.js": "783d1c3682e470b584ee19e69b0a3df190c89a44c50b784051adc08edc9e34b5",
+   "source/internal/_has.js": "ae63f8e7fffa2034444b2fe2cc71b1ef6d284433470a3b2e4bb73c96f543efcb",
+   "source/internal/_identity.js": "210496061ce9fd6eac4abad8a29368e14dfe6e23562439d25be51aa434e8a1e3",
+   "source/internal/_isArray.js": "6389121e11857e7db42afc5e6adb55c1d4ac84ea86abece78e0b73a04d6e5e02",
+   "source/internal/_isArrayLike.js": "2fbbd1bd6dd5c31465ce87ba684b57ddf084506656ebc554d659bdb42799e017",
+   "source/internal/_isPlaceholder.js": "f0e59347c4077d5b524cf87afac7f12ff5bb6d05a0664046dcc21057f4451660",
+   "source/internal/_isString.js": "defc6d87c06b2dea7f75bfab57ff7591804acda65594130cb8d3af7fe618e42d",
+   "source/internal/_isTransformer.js": "f90ec4a0fb72c8d378f639d02457d71b9fe2260c7d155ce7065260d865b29b89",
+   "source/internal/_objectAssign.js": "e556262b1d354d3956d5ac9f723d9e5ae12f3d37799d8de0436b35b2cdbbaa59",
+   "source/internal/_reduce.js": "1bfbedb5f251639c6dce1fcf27643b5bf4e965a4f466a6443d48472530c42539",
+   "source/internal/_reduced.js": "3aa5d80b51130286d4d22cbf24a5e60d44d239c3ee7de037061e024069729cc1",
+   "source/internal/_stepCat.js": "65ad7151305023178da9675dead9da892e07b235aec45a36c1d81a8700efd50a",
+   "source/internal/_xdropLast.js": "04df0a2cce56d77e106b73f77a041d11cfd7d94eb58006ee17eb7c99ce64a44a",
+   "source/internal/_xfBase.js": "4940a7f86cf2e06b3864588b68b8f8dc3f5626285a71725bc23ca45204b25ba8",
+   "source/internal/_xtake.js": "948587bd66412c9ee7c76b8c9a801b915792d8dbdbc40eb9e41e11e90a21e929",
+   "source/internal/_xwrap.js": "bd5c91087b37e811168370937a3d86e67c76791b0e15be624c992c7020c25e0a",
+   "source/into.js": "692abd6f44308dc4f7b9ef44d527e0833095dcf129ac8cc6c3a32d82b8c115b6",
+   "source/objOf.js": "7f760ec1e38e7012551cbfd9e0f4ca68a19bb491daa8d54be9444a5f0bf68c34",
+   "source/slice.js": "6338a85bc03108cefb047b8da4560560d32452c15806cb4b9346e854422c2c5c",
+   "source/take.js": "7d63665c2b4ca089898fb32e157380eb7f7fae64292d3e476cdda44017aae0d9",
+   "source/type.js": "a4c843361af5749c0fc0389db18f7a2901e4b0e758b0fc6af903e1f72558289f"
+  }
+ },
+ "index": {
+  "repo": "jashkenas/underscore",
+  "fix": "eade422174c8eaf5f54af68f48bce701cf7674cc",
+  "title": "Fix _.indexOf with NaN and startIndex",
+  "file": "underscore.js",
+  "api": "indexOf",
+  "test": "test/arrays.js",
+  "old": "869257551e235c487346d7076c691734e3a54e56",
+  "old_files": {
+   "example.txt": "dfdf8f49d63ccbcdab3d2f3885cf9b3906f43c591d093e228e1c031c0f4e0ebc",
+   "underscore.js": "4b5587e2ce8f6bb96827de902b07f0c46042b034be775a24db147f80df2464f9"
+  },
+  "fix_files": {
+   "example.txt": "b0fbcc3d24a8ec47041aa6b53f18cd0148238a0584e832f7cf8918e6174f1700",
+   "underscore.js": "64a3d936e26bffa35d84aa7cec42add7424c7f561527e88d8907ab18b553d0c3"
+  }
+ },
+ "unique": {
+  "repo": "jashkenas/underscore",
+  "fix": "e98c44e335cd64c9734edb65d6c025331bed737f",
+  "title": "Make _.uniq work with sorted = true and an iteratee. Fixes #1866",
+  "file": "underscore.js",
+  "api": "uniq",
+  "test": "test/arrays.js",
+  "old": "1456d8f4a7c5bc7e324089ee1bb6f0309a3ec584",
+  "old_files": {
+   "example.txt": "47eea2d37fd8bfe9207060814c4aa807690295622f48b17afd471014957194b9",
+   "underscore.js": "10f3f84a3b3f91f6e2682678a18335be239abbfc4d1d8759ae9cf410fb509e04"
+  },
+  "fix_files": {
+   "example.txt": "d93a09e8b56aa121bdc79dea9b9417d1d32324112413b0159cb2fe0a1bbf023c",
+   "underscore.js": "c4cf1cee9043e285cb395d8711b03f26dc13f8d4124d319886b5e74b6b78922b"
+  }
+ },
+ "slice": {
+  "repo": "lodash/lodash",
+  "fix": "60c44910df845da160577d6e5a84e8106eba5efd",
+  "title": "Fix lazy `slice` when used after `filter`. [closes #955]",
+  "file": "lodash.src.js",
+  "api": "slice",
+  "test": "test/test.js",
+  "old": "faf67fae03e3026a96fd46b2992e17a073ed5c8c",
+  "old_files": {
+   "example.txt": "e1b5498cdfaecc8ca2607d9bdf59c64585f6e73dac1e0249cd2f7d9e672b88e5",
+   "lodash.src.js": "d0dbaf97e867c548c814a93c39aa4ec53728fac12251a558221144b3cb611026"
+  },
+  "fix_files": {
+   "example.txt": "538926af15112550a5e57e4d9cd77570a49f0750b9e5893f6006c13111725471",
+   "lodash.src.js": "85e30bc4e1ad9f14218fe4bb364f5c06d7d6a62dae7116e7ac6553795de398a0"
+  }
+ }
+}

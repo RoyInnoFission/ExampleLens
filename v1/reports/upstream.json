@@ -1,0 +1,2892 @@
+{
+  "summary": {
+    "python": "3.12.10",
+    "calls": 79,
+    "distinct_inputs": 40,
+    "outputs": 158,
+    "matched": 158,
+    "correct_visibility": 79,
+    "hidden": 67,
+    "verified_edits": 67,
+    "re-1020": {
+      "code_points_per_atom": 1114112,
+      "membership_differences": {
+        "\\w": 0,
+        "=": 0,
+        "\\d": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L15",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L16",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('&&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L17",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[('', '')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L18",
+      "expected": [
+        "[]",
+        "[('', '')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('=a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('', 'a')]",
+        "[('', 'a')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['=a&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('', 'a')]",
+          "[('', 'a'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L19",
+      "expected": [
+        "[('', 'a')]",
+        "[('', 'a')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[('a', '')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L20",
+      "expected": [
+        "[]",
+        "[('a', '')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[('a', '')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L21",
+      "expected": [
+        "[]",
+        "[('a', '')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=b=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'b=c')]",
+        "[('a', 'b=c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'b=c')]",
+          "[('a', 'b=c'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L22",
+      "expected": [
+        "[('a', 'b=c')]",
+        "[('a', 'b=c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a%3Db=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a=b', 'c')]",
+        "[('a=b', 'c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a%3Db=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a=b', 'c')]",
+          "[('a=b', 'c'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L23",
+      "expected": [
+        "[('a=b', 'c')]",
+        "[('a=b', 'c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=b&c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'b'), ('c', 'd')]",
+        "[('a', 'b'), ('c', 'd')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b&c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'b'), ('c', 'd')]",
+          "[('a', 'b'), ('c', 'd'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L24",
+      "expected": [
+        "[('a', 'b'), ('c', 'd')]",
+        "[('a', 'b'), ('c', 'd')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=b%26c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'b&c=d')]",
+        "[('a', 'b&c=d')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b%26c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'b&c=d')]",
+          "[('a', 'b&c=d'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L25",
+      "expected": [
+        "[('a', 'b&c=d')]",
+        "[('a', 'b&c=d')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('&a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'b')]",
+        "[('a', 'b')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'b')]",
+          "[('a', 'b'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L26",
+      "expected": [
+        "[('a', 'b')]",
+        "[('a', 'b')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=a+b&b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'a b'), ('b', 'b c')]",
+        "[('a', 'a b'), ('b', 'b c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=a+b&b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'a b'), ('b', 'b c')]",
+          "[('a', 'a b'), ('b', 'b c'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L27",
+      "expected": [
+        "[('a', 'a b'), ('b', 'b c')]",
+        "[('a', 'a b'), ('b', 'b c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=1&a=2')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', '1'), ('a', '2')]",
+        "[('a', '1'), ('a', '2')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=1&a=2&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', '1'), ('a', '2')]",
+          "[('a', '1'), ('a', '2'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L28",
+      "expected": [
+        "[('a', '1'), ('a', '2')]",
+        "[('a', '1'), ('a', '2')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[(b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L29",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[(b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L30",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'&&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[]",
+          "[(b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L31",
+      "expected": [
+        "[]",
+        "[]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[(b'', b'')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L32",
+      "expected": [
+        "[]",
+        "[(b'', b'')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'=a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'', b'a')]",
+        "[(b'', b'a')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'=a&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'', b'a')]",
+          "[(b'', b'a'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L33",
+      "expected": [
+        "[(b'', b'a')]",
+        "[(b'', b'a')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[(b'a', b'')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L34",
+      "expected": [
+        "[]",
+        "[(b'a', b'')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[]",
+        "[(b'a', b'')]"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L35",
+      "expected": [
+        "[]",
+        "[(b'a', b'')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=b=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'b=c')]",
+        "[(b'a', b'b=c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'b=c')]",
+          "[(b'a', b'b=c'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L36",
+      "expected": [
+        "[(b'a', b'b=c')]",
+        "[(b'a', b'b=c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a%3Db=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a=b', b'c')]",
+        "[(b'a=b', b'c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a%3Db=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a=b', b'c')]",
+          "[(b'a=b', b'c'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L37",
+      "expected": [
+        "[(b'a=b', b'c')]",
+        "[(b'a=b', b'c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=b&c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'b'), (b'c', b'd')]",
+        "[(b'a', b'b'), (b'c', b'd')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b&c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'b'), (b'c', b'd')]",
+          "[(b'a', b'b'), (b'c', b'd'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L38",
+      "expected": [
+        "[(b'a', b'b'), (b'c', b'd')]",
+        "[(b'a', b'b'), (b'c', b'd')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=b%26c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'b&c=d')]",
+        "[(b'a', b'b&c=d')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b%26c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'b&c=d')]",
+          "[(b'a', b'b&c=d'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L39",
+      "expected": [
+        "[(b'a', b'b&c=d')]",
+        "[(b'a', b'b&c=d')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'&a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'b')]",
+        "[(b'a', b'b')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'b')]",
+          "[(b'a', b'b'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L40",
+      "expected": [
+        "[(b'a', b'b')]",
+        "[(b'a', b'b')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=a+b&b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'a b'), (b'b', b'b c')]",
+        "[(b'a', b'a b'), (b'b', b'b c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=a+b&b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'a b'), (b'b', b'b c')]",
+          "[(b'a', b'a b'), (b'b', b'b c'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L41",
+      "expected": [
+        "[(b'a', b'a b'), (b'b', b'b c')]",
+        "[(b'a', b'a b'), (b'b', b'b c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=1&a=2')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'1'), (b'a', b'2')]",
+        "[(b'a', b'1'), (b'a', b'2')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=1&a=2&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'1'), (b'a', b'2')]",
+          "[(b'a', b'1'), (b'a', b'2'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L42",
+      "expected": [
+        "[(b'a', b'1'), (b'a', b'2')]",
+        "[(b'a', b'1'), (b'a', b'2')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(';a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(';a', 'b')]",
+        "[(';a', 'b')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[';a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(';a', 'b')]",
+          "[(';a', 'b'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L43",
+      "expected": [
+        "[(';a', 'b')]",
+        "[(';a', 'b')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('a=a+b;b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('a', 'a b;b=b c')]",
+        "[('a', 'a b;b=b c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=a+b;b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('a', 'a b;b=b c')]",
+          "[('a', 'a b;b=b c'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L44",
+      "expected": [
+        "[('a', 'a b;b=b c')]",
+        "[('a', 'a b;b=b c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b';a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b';a', b'b')]",
+        "[(b';a', b'b')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b';a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b';a', b'b')]",
+          "[(b';a', b'b'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L45",
+      "expected": [
+        "[(b';a', b'b')]",
+        "[(b';a', b'b')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'a=a+b;b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'a', b'a b;b=b c')]",
+        "[(b'a', b'a b;b=b c')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=a+b;b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'a', b'a b;b=b c')]",
+          "[(b'a', b'a b;b=b c'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L46",
+      "expected": [
+        "[(b'a', b'a b;b=b c')]",
+        "[(b'a', b'a b;b=b c')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('\u0141=\u00e9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('\u0141', '\u00e9')]",
+        "[('\u0141', '\u00e9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['\u0141=\u00e9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('\u0141', '\u00e9')]",
+          "[('\u0141', '\u00e9'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L48",
+      "expected": [
+        "[('\u0141', '\u00e9')]",
+        "[('\u0141', '\u00e9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('%C5%81=%C3%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('\u0141', '\u00e9')]",
+        "[('\u0141', '\u00e9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['%C5%81=%C3%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('\u0141', '\u00e9')]",
+          "[('\u0141', '\u00e9'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L49",
+      "expected": [
+        "[('\u0141', '\u00e9')]",
+        "[('\u0141', '\u00e9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl('%81=%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[('\ufffd', '\ufffd')]",
+        "[('\ufffd', '\ufffd')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['%81=%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[('\ufffd', '\ufffd')]",
+          "[('\ufffd', '\ufffd'), ('example', '')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L50",
+      "expected": [
+        "[('\ufffd', '\ufffd')]",
+        "[('\ufffd', '\ufffd')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'\\xc5\\x81=\\xc3\\xa9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'\\xc5\\x81=\\xc3\\xa9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+          "[(b'\\xc5\\x81', b'\\xc3\\xa9'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L51",
+      "expected": [
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'%C5%81=%C3%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'%C5%81=%C3%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+          "[(b'\\xc5\\x81', b'\\xc3\\xa9'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L52",
+      "expected": [
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]",
+        "[(b'\\xc5\\x81', b'\\xc3\\xa9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'\\x81=\\xa9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'\\x81', b'\\xa9')]",
+        "[(b'\\x81', b'\\xa9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'\\x81=\\xa9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'\\x81', b'\\xa9')]",
+          "[(b'\\x81', b'\\xa9'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L53",
+      "expected": [
+        "[(b'\\x81', b'\\xa9')]",
+        "[(b'\\x81', b'\\xa9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qsl",
+      "call": "urllib.parse.parse_qsl(b'%81=%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[(b'\\x81', b'\\xa9')]",
+        "[(b'\\x81', b'\\xa9')]"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'%81=%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "[(b'\\x81', b'\\xa9')]",
+          "[(b'\\x81', b'\\xa9'), (b'example', b'')]"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L54",
+      "expected": [
+        "[(b'\\x81', b'\\xa9')]",
+        "[(b'\\x81', b'\\xa9')]"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L61",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L62",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('&&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L63",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{'': ['']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L64",
+      "expected": [
+        "{}",
+        "{'': ['']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('=a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'': ['a']}",
+        "{'': ['a']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['=a&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'': ['a']}",
+          "{'': ['a'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L65",
+      "expected": [
+        "{'': ['a']}",
+        "{'': ['a']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{'a': ['']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L66",
+      "expected": [
+        "{}",
+        "{'a': ['']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{'a': ['']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L67",
+      "expected": [
+        "{}",
+        "{'a': ['']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=b=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['b=c']}",
+        "{'a': ['b=c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['b=c']}",
+          "{'a': ['b=c'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L68",
+      "expected": [
+        "{'a': ['b=c']}",
+        "{'a': ['b=c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a%3Db=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a=b': ['c']}",
+        "{'a=b': ['c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a%3Db=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a=b': ['c']}",
+          "{'a=b': ['c'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L69",
+      "expected": [
+        "{'a=b': ['c']}",
+        "{'a=b': ['c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=b&c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['b'], 'c': ['d']}",
+        "{'a': ['b'], 'c': ['d']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b&c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['b'], 'c': ['d']}",
+          "{'a': ['b'], 'c': ['d'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L70",
+      "expected": [
+        "{'a': ['b'], 'c': ['d']}",
+        "{'a': ['b'], 'c': ['d']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=b%26c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['b&c=d']}",
+        "{'a': ['b&c=d']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=b%26c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['b&c=d']}",
+          "{'a': ['b&c=d'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L71",
+      "expected": [
+        "{'a': ['b&c=d']}",
+        "{'a': ['b&c=d']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('&a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['b']}",
+        "{'a': ['b']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['&a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['b']}",
+          "{'a': ['b'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L72",
+      "expected": [
+        "{'a': ['b']}",
+        "{'a': ['b']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=a+b&b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['a b'], 'b': ['b c']}",
+        "{'a': ['a b'], 'b': ['b c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=a+b&b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['a b'], 'b': ['b c']}",
+          "{'a': ['a b'], 'b': ['b c'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L73",
+      "expected": [
+        "{'a': ['a b'], 'b': ['b c']}",
+        "{'a': ['a b'], 'b': ['b c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=1&a=2')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['1', '2']}",
+        "{'a': ['1', '2']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=1&a=2&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['1', '2']}",
+          "{'a': ['1', '2'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L74",
+      "expected": [
+        "{'a': ['1', '2']}",
+        "{'a': ['1', '2']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L75",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L76",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'&&')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&&&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{}",
+          "{b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L77",
+      "expected": [
+        "{}",
+        "{}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{b'': [b'']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L78",
+      "expected": [
+        "{}",
+        "{b'': [b'']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'=a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'': [b'a']}",
+        "{b'': [b'a']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'=a&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'': [b'a']}",
+          "{b'': [b'a'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L79",
+      "expected": [
+        "{b'': [b'a']}",
+        "{b'': [b'a']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{b'a': [b'']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L80",
+      "expected": [
+        "{}",
+        "{b'a': [b'']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{}",
+        "{b'a': [b'']}"
+      ],
+      "visible": true,
+      "trials": 0,
+      "suggestion": null,
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L81",
+      "expected": [
+        "{}",
+        "{b'a': [b'']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": null
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=b=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'b=c']}",
+        "{b'a': [b'b=c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'b=c']}",
+          "{b'a': [b'b=c'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L82",
+      "expected": [
+        "{b'a': [b'b=c']}",
+        "{b'a': [b'b=c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a%3Db=c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a=b': [b'c']}",
+        "{b'a=b': [b'c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a%3Db=c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a=b': [b'c']}",
+          "{b'a=b': [b'c'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L83",
+      "expected": [
+        "{b'a=b': [b'c']}",
+        "{b'a=b': [b'c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=b&c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'b'], b'c': [b'd']}",
+        "{b'a': [b'b'], b'c': [b'd']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b&c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'b'], b'c': [b'd']}",
+          "{b'a': [b'b'], b'c': [b'd'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L84",
+      "expected": [
+        "{b'a': [b'b'], b'c': [b'd']}",
+        "{b'a': [b'b'], b'c': [b'd']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=b%26c=d')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'b&c=d']}",
+        "{b'a': [b'b&c=d']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=b%26c=d&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'b&c=d']}",
+          "{b'a': [b'b&c=d'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L85",
+      "expected": [
+        "{b'a': [b'b&c=d']}",
+        "{b'a': [b'b&c=d']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'&a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'b']}",
+        "{b'a': [b'b']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'&a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'b']}",
+          "{b'a': [b'b'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L86",
+      "expected": [
+        "{b'a': [b'b']}",
+        "{b'a': [b'b']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=a+b&b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'a b'], b'b': [b'b c']}",
+        "{b'a': [b'a b'], b'b': [b'b c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=a+b&b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'a b'], b'b': [b'b c']}",
+          "{b'a': [b'a b'], b'b': [b'b c'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L87",
+      "expected": [
+        "{b'a': [b'a b'], b'b': [b'b c']}",
+        "{b'a': [b'a b'], b'b': [b'b c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=1&a=2')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'1', b'2']}",
+        "{b'a': [b'1', b'2']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=1&a=2&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'1', b'2']}",
+          "{b'a': [b'1', b'2'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L88",
+      "expected": [
+        "{b'a': [b'1', b'2']}",
+        "{b'a': [b'1', b'2']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(';a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{';a': ['b']}",
+        "{';a': ['b']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[';a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{';a': ['b']}",
+          "{';a': ['b'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L89",
+      "expected": [
+        "{';a': ['b']}",
+        "{';a': ['b']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('a=a+b;b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'a': ['a b;b=b c']}",
+        "{'a': ['a b;b=b c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['a=a+b;b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'a': ['a b;b=b c']}",
+          "{'a': ['a b;b=b c'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L90",
+      "expected": [
+        "{'a': ['a b;b=b c']}",
+        "{'a': ['a b;b=b c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b';a=b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b';a': [b'b']}",
+        "{b';a': [b'b']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b';a=b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b';a': [b'b']}",
+          "{b';a': [b'b'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L91",
+      "expected": [
+        "{b';a': [b'b']}",
+        "{b';a': [b'b']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=a+b;b=b+c')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'a b;b=b c']}",
+        "{b'a': [b'a b;b=b c']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=a+b;b=b+c&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'a b;b=b c']}",
+          "{b'a': [b'a b;b=b c'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L92",
+      "expected": [
+        "{b'a': [b'a b;b=b c']}",
+        "{b'a': [b'a b;b=b c']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'a=a%E2%80%99b')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'a': [b'a\\xe2\\x80\\x99b']}",
+        "{b'a': [b'a\\xe2\\x80\\x99b']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'a=a%E2%80%99b&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'a': [b'a\\xe2\\x80\\x99b']}",
+          "{b'a': [b'a\\xe2\\x80\\x99b'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L93",
+      "expected": [
+        "{b'a': [b'a\\xe2\\x80\\x99b']}",
+        "{b'a': [b'a\\xe2\\x80\\x99b']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('\u0141=\u00e9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'\u0141': ['\u00e9']}",
+        "{'\u0141': ['\u00e9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['\u0141=\u00e9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'\u0141': ['\u00e9']}",
+          "{'\u0141': ['\u00e9'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L95",
+      "expected": [
+        "{'\u0141': ['\u00e9']}",
+        "{'\u0141': ['\u00e9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('%C5%81=%C3%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'\u0141': ['\u00e9']}",
+        "{'\u0141': ['\u00e9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['%C5%81=%C3%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'\u0141': ['\u00e9']}",
+          "{'\u0141': ['\u00e9'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L96",
+      "expected": [
+        "{'\u0141': ['\u00e9']}",
+        "{'\u0141': ['\u00e9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs('%81=%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{'\ufffd': ['\ufffd']}",
+        "{'\ufffd': ['\ufffd']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "['%81=%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{'\ufffd': ['\ufffd']}",
+          "{'\ufffd': ['\ufffd'], 'example': ['']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L97",
+      "expected": [
+        "{'\ufffd': ['\ufffd']}",
+        "{'\ufffd': ['\ufffd']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'\\xc5\\x81=\\xc3\\xa9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'\\xc5\\x81=\\xc3\\xa9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+          "{b'\\xc5\\x81': [b'\\xc3\\xa9'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L98",
+      "expected": [
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'%C5%81=%C3%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'%C5%81=%C3%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+          "{b'\\xc5\\x81': [b'\\xc3\\xa9'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L99",
+      "expected": [
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}",
+        "{b'\\xc5\\x81': [b'\\xc3\\xa9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'\\x81=\\xa9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'\\x81': [b'\\xa9']}",
+        "{b'\\x81': [b'\\xa9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'\\x81=\\xa9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'\\x81': [b'\\xa9']}",
+          "{b'\\x81': [b'\\xa9'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L100",
+      "expected": [
+        "{b'\\x81': [b'\\xa9']}",
+        "{b'\\x81': [b'\\xa9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    },
+    {
+      "api": "urllib.parse.parse_qs",
+      "call": "urllib.parse.parse_qs(b'%81=%A9')",
+      "target": "keep_blank_values",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "{b'\\x81': [b'\\xa9']}",
+        "{b'\\x81': [b'\\xa9']}"
+      ],
+      "visible": false,
+      "trials": 1,
+      "suggestion": {
+        "arguments": "[b'%81=%A9&example=']",
+        "settings": [
+          "False",
+          "True"
+        ],
+        "outputs": [
+          "{b'\\x81': [b'\\xa9']}",
+          "{b'\\x81': [b'\\xa9'], b'example': [b'']}"
+        ],
+        "visible": true
+      },
+      "source": "https://github.com/python/cpython/blob/v3.12.10/Lib/test/test_urlparse.py#L101",
+      "expected": [
+        "{b'\\x81': [b'\\xa9']}",
+        "{b'\\x81': [b'\\xa9']}"
+      ],
+      "matches": [
+        true,
+        true
+      ],
+      "visibility_correct": true,
+      "edit_verified": true
+    }
+  ]
+}

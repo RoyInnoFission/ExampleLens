@@ -1,0 +1,385 @@
+{
+ "permute": [
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/permutations_heap.test.js",
+   "line": 10
+  }
+ ],
+ "overflow": [
+  {
+   "x": [
+    3,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    13,
+    15,
+    16,
+    20
+   ],
+   "path": "src/quantile_sorted.js",
+   "line": 15
+  }
+ ],
+ "weighted": [
+  {
+   "x": [
+    80,
+    90,
+    100
+   ],
+   "path": "test/weighted_mean.test.js",
+   "line": 7
+  },
+  {
+   "x": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "path": "test/weighted_mean.test.js",
+   "line": 12
+  },
+  {
+   "x": [
+    1,
+    100
+   ],
+   "path": "test/weighted_mean.test.js",
+   "line": 18
+  },
+  {
+   "x": [
+    1,
+    2
+   ],
+   "path": "test/weighted_mean.test.js",
+   "line": 26
+  }
+ ],
+ "choose": [
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/combinations.test.js",
+   "line": 10
+  }
+ ],
+ "minimum": [
+  {
+   "x": [
+    1,
+    7,
+    -1000
+   ],
+   "path": "test/minmax.test.js",
+   "line": 14
+  },
+  {
+   "x": [
+    1,
+    5,
+    -10,
+    100,
+    2
+   ],
+   "path": "src/min.js",
+   "line": 9
+  }
+ ],
+ "quantiles": [
+  {
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "path": "test/quantile.test.js",
+   "line": 39
+  },
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/quantile.test.js",
+   "line": 45
+  },
+  {
+   "x": [
+    3,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    13,
+    15,
+    16,
+    20
+   ],
+   "path": "src/quantile.js",
+   "line": 22
+  }
+ ],
+ "quartiles": [
+  {
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "path": "test/quantile.test.js",
+   "line": 38
+  },
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/quantile.test.js",
+   "line": 44
+  },
+  {
+   "x": [
+    3,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    13,
+    15,
+    16,
+    20
+   ],
+   "path": "src/quantile.js",
+   "line": 25
+  }
+ ],
+ "rank": [
+  {
+   "x": [
+    1,
+    2
+   ],
+   "path": "test/quantile-test.js",
+   "line": 94
+  },
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/quantile-test.js",
+   "line": 95
+  },
+  {
+   "x": [
+    1,
+    3,
+    2
+   ],
+   "path": "test/quantile-test.js",
+   "line": 96
+  },
+  {
+   "x": [
+    2,
+    3,
+    1
+   ],
+   "path": "test/quantile-test.js",
+   "line": 97
+  }
+ ],
+ "threshold": [
+  {
+   "x": [
+    0,
+    0,
+    0,
+    10,
+    20,
+    20
+   ],
+   "path": "test/histogram-test.js",
+   "line": 14
+  },
+  {
+   "x": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
+   "path": "test/histogram-test.js",
+   "line": 25
+  },
+  {
+   "x": [
+    1,
+    2,
+    2,
+    10,
+    18,
+    18
+   ],
+   "path": "test/histogram-test.js",
+   "line": 48
+  },
+  {
+   "x": [
+    0,
+    0,
+    0,
+    10,
+    30,
+    30
+   ],
+   "path": "test/histogram-test.js",
+   "line": 75
+  }
+ ],
+ "histogram": [
+  {
+   "x": [
+    0,
+    0,
+    0,
+    10,
+    20,
+    20
+   ],
+   "path": "test/histogram-test.js",
+   "line": 14
+  },
+  {
+   "x": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
+   "path": "test/histogram-test.js",
+   "line": 25
+  },
+  {
+   "x": [
+    1,
+    2,
+    2,
+    10,
+    18,
+    18
+   ],
+   "path": "test/histogram-test.js",
+   "line": 48
+  },
+  {
+   "x": [
+    0,
+    0,
+    0,
+    10,
+    30,
+    30
+   ],
+   "path": "test/histogram-test.js",
+   "line": 75
+  },
+  {
+   "x": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "path": "test/histogram-test.js",
+   "line": 95
+  },
+  {
+   "x": [
+    9.8,
+    10,
+    11,
+    12,
+    13,
+    13.2
+   ],
+   "path": "test/histogram-test.js",
+   "line": 127
+  }
+ ],
+ "assoc": [],
+ "drop": [
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/dropLast.js",
+   "line": 17
+  }
+ ],
+ "index": [
+  {
+   "x": [
+    1,
+    2,
+    5,
+    4,
+    6,
+    7
+   ],
+   "path": "test/arrays.js",
+   "line": 318
+  },
+  {
+   "x": [
+    1,
+    2,
+    3
+   ],
+   "path": "test/arrays.js",
+   "line": 337
+  }
+ ],
+ "unique": [],
+ "slice": [
+  {
+   "x": [
+    1,
+    2
+   ],
+   "path": "test/test.js",
+   "line": 14405
+  }
+ ]
+}

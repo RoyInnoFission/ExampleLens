@@ -1,0 +1,164 @@
+[
+ {
+  "index": 0,
+  "instance": "numpy__numpy-5733",
+  "pair": "c767ed4ffd6c463cd9b5ac64465b74d3f7cf174a6ab94233e74484729ff403c3",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 1,
+  "instance": "numpy__numpy-5733",
+  "pair": "776dcb8894e44bb5f7b9e1d866bde52021e748cab512c437ef258b2024448dc9",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 2,
+  "instance": "numpy__numpy-5733",
+  "pair": "c5bd4a1025b6beb33bce035999319612d68ffa3b75a5ebb0832cbe64ab433696",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 3,
+  "instance": "numpy__numpy-5733",
+  "pair": "840d2dbba26669bb6256e832d7162638b3b8c28224d2bd569467d18860816e18",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 4,
+  "instance": "numpy__numpy-5733",
+  "pair": "6d0421a69e611df9921da98dbf8af1b2509905cafa523ba454ebabbe14083abe",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 5,
+  "instance": "numpy__numpy-5733",
+  "pair": "7eef0eaee265862f956b6f19c1dd66ff957a8543871a317ff4b28dea8a8335e0",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 6,
+  "instance": "numpy__numpy-5733",
+  "pair": "57c10c28b4236544ed66daea3f7883e5d431d83979537ec8575007555d3c3acd",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 7,
+  "instance": "numpy__numpy-5733",
+  "pair": "38832717a9782c21a40c973626f31d77488102fe99308e2e0f476192f25270e7",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 8,
+  "instance": "numpy__numpy-9701",
+  "pair": "ae48ad8777ac6f0be1aba4bbc9824a89b6b570b7119dca3e6b9844138013cf9c",
+  "disposition": "documentation signature in a string"
+ },
+ {
+  "index": 9,
+  "instance": "numpy__numpy-9779",
+  "pair": "807bb59a0b96bce46b4a8c181efabe5ca63a5427571fb4507a48bff9194d66b6",
+  "disposition": "masked-array diagonal, incompatible with inferred pandas",
+  "trace": [
+   14,
+   [
+    6,
+    8
+   ]
+  ]
+ },
+ {
+  "index": 10,
+  "instance": "pandas-dev__pandas-17621",
+  "pair": "22d892ec5995fcba3186ecffaa71102384742047dfadedcbd3aeaee7fc1d7cf6",
+  "disposition": "groupby excluded by locked adapter",
+  "group_order": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "b",
+    "a"
+   ]
+  ]
+ },
+ {
+  "index": 11,
+  "instance": "pandas-dev__pandas-25182",
+  "pair": "47110179eff5f6fa1957db375a64eb639b14ecb5f9c73114155ee1b2c9cc7e17",
+  "disposition": "Series.is_unique predicate",
+  "probes": [
+   {
+    "seed": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "replace_first": "NaN",
+    "counts": [
+     3,
+     4
+    ],
+    "predicate": [
+     false,
+     true
+    ]
+   },
+   {
+    "seed": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "replace_first": "NaN",
+    "counts": [
+     1,
+     2
+    ],
+    "predicate": [
+     false,
+     false
+    ]
+   },
+   {
+    "seed": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "replace_first": "NaN",
+    "counts": [
+     2,
+     3
+    ],
+    "predicate": [
+     false,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "index": 12,
+  "instance": "pandas-dev__pandas-4054",
+  "pair": "1f4844bc8c3fe631f5f5b4fe7c27428412352cc21ab473231b926a8f37b12c8e",
+  "disposition": "DataFrame, incorrect receiver in locked reconstruction",
+  "retained_rows": [
+   1,
+   2
+  ]
+ },
+ {
+  "index": 13,
+  "instance": "pandas-dev__pandas-4054",
+  "pair": "b15633716a53ae574c958a1f1902e2742802c453c4bd3214ec643e3ceedb8480",
+  "disposition": "DataFrame, incorrect receiver in locked reconstruction",
+  "retained_rows": [
+   1,
+   2
+  ]
+ }
+]

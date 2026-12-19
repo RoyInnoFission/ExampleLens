@@ -1,0 +1,337 @@
+{
+ "tree": {
+  "repo": "TheAlgorithms/Python",
+  "fix": "7dbc8a19dac1abb32c1de96a3a6746ad4b14ab2c",
+  "path": "sorts/tree_sort.py",
+  "title": "Fix tree_sort dropping duplicate values (#15381)",
+  "old": "1fe2539db4bd4147d3d37acdc7e9a988415c4ff4",
+  "old_files": {
+   "sorts/tree_sort.py": "f30a7c160c45cb4e4fd736550d30fa7b0982d603e1823d1c76947f679c2d6533"
+  },
+  "fix_files": {
+   "sorts/tree_sort.py": "b5ff0c3c9a7f2e9f76f4781dfb2bc2dd065e4dd66723dc9754b8bb9cf4d63420"
+  }
+ },
+ "comb": {
+  "repo": "TheAlgorithms/Python",
+  "fix": "ae1f561fa83548117d277a58701bfceff80fb06d",
+  "path": "sorts/comb_sort.py",
+  "title": "fix(sorts): prevent comb_sort from returning an unsorted list (#15003)",
+  "old": "559f5b2223811130854e597fbd725c1e835ff7f6",
+  "old_files": {
+   "sorts/comb_sort.py": "92d6411b684a5b85bda4bd500ce2edb2821c4a203613d484e9fb466427b3a274"
+  },
+  "fix_files": {
+   "sorts/comb_sort.py": "d832f228a59aa418945b8c697f2f3c3e99afd84ee3d48bbd3d5c1eb29c403590"
+  }
+ },
+ "flash": {
+  "repo": "TheAlgorithms/Python",
+  "fix": "b1cf50513105704129b5fae240281034b658047b",
+  "path": "sorts/flash_sort.py",
+  "title": "Fix flash_sort permutation phase raising IndexError on repeated values (#15380)",
+  "old": "6748dc3325307113650e007ba5d42e76e5fd1652",
+  "old_files": {
+   "sorts/flash_sort.py": "6496cd65278c06063db822abd383b365861c8b7855349d3d3572fa7af08dfa6f"
+  },
+  "fix_files": {
+   "sorts/flash_sort.py": "84c5379950a9ce2785535ca171872d01a520259498c8432effc727d2804eea86"
+  }
+ },
+ "wiggle": {
+  "repo": "TheAlgorithms/Python",
+  "fix": "b0e607a1b27c480cbb694be63282ab765811a490",
+  "path": "sorts/wiggle_sort.py",
+  "title": "Fix negative indexing bug and improve readability in wiggle_sort (#15371)",
+  "old": "e7015a7ca13e20e6313862555ce4be0d2ebf24ec",
+  "old_files": {
+   "sorts/wiggle_sort.py": "c57e842a97891559f2a786130cdafdf48819ef3c86daeeab5f915e2635a6917a"
+  },
+  "fix_files": {
+   "sorts/wiggle_sort.py": "c04efb868c4690d314be51d06eaba9ed7747390a8e5ef7f042796a741ac3f783"
+  }
+ },
+ "range": {
+  "repo": "keon/algorithms",
+  "fix": "e24247fb1455bc2d1ddfcd5d8923f9a35cd2a27a",
+  "path": "algorithms/search/search_range.py",
+  "title": "Fix search_range and add test (#868)",
+  "old": "fd86fd1e8a1ca585562382db59603ece58a31112",
+  "old_files": {
+   "algorithms/search/search_range.py": "6cfe3aa4efb54617d5c921807ed0334cc43608e5e8df82df0f1cd83602e64c27"
+  },
+  "fix_files": {
+   "algorithms/search/search_range.py": "2d50fb81a349e65849e5fc1fd8b83a92b1d586e6142f30032f621f0fc1ea0741"
+  }
+ },
+ "radix": {
+  "repo": "keon/algorithms",
+  "fix": "f5fec1231f5c6212fc5c5faf7e42780da721fdd9",
+  "path": "algorithms/sort/radix_sort.py",
+  "title": "fix sort/radix_sort (#395) (#397)",
+  "old": "cdae90c04847db53a60a85a6be398b412574be7e",
+  "old_files": {
+   "algorithms/sort/radix_sort.py": "a9bb8d4326a403f84466b6f2b76e5e46590960b1ad65364919ea9bb98325dd50"
+  },
+  "fix_files": {
+   "algorithms/sort/radix_sort.py": "767dff94979c9aab5388b45b31798edbf06a971b3e459c7f27a38b66ee0072b4"
+  }
+ },
+ "stack": {
+  "repo": "keon/algorithms",
+  "fix": "92ed6579c76e2bc50d0e25896fe0aa0d5ca7ed23",
+  "path": "algorithms/stack/is_sorted.py",
+  "title": "Fix is_sorted stack to preserve elements during restoration",
+  "old": "a1bf1f39f95b59ed0bb348d6148c7e097e10481e",
+  "old_files": {
+   "algorithms/stack/is_sorted.py": "312f18ff0ae985b7f1d476112e70fae49b7d1cfc52c6ff51d3de01c8b5419cda"
+  },
+  "fix_files": {
+   "algorithms/stack/is_sorted.py": "7a9475d3319fe1dca53724511226f0d9fb46a07781aaf101d298f45a8dd3de78"
+  }
+ },
+ "last": {
+  "repo": "dgilland/pydash",
+  "fix": "fbab9f96fec7d4a22b54222d1e82605d082f7e51",
+  "path": "src/pydash/arrays.py",
+  "title": "Fix last_index_of missing a match at index 0 (#256)",
+  "old": "4d150cc10f039b1fe47ef3a08df6053cfa284e8b",
+  "old_files": {
+   "src/pydash/__init__.py": "740597b1b7d6523f5afc7d1ef507156734baf49199959d210f97620e8f572d17",
+   "src/pydash/arrays.py": "0200b5a238fa73fd007338a5998aad61edd16b806298e1d9dda81070c89266a3",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "c27a66da7c114c13d776c3f4dfc8b6886a6add368502832c7b0495f6b04f009e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "4c52e02e06d8e675e9efe12a00a39b8651489adb7834695d591790c981197720",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "51e8e34f37752768d7bb9ccb08dc0282499e026df2a11d15ea9ecc453b8b9547"
+  },
+  "fix_files": {
+   "src/pydash/__init__.py": "740597b1b7d6523f5afc7d1ef507156734baf49199959d210f97620e8f572d17",
+   "src/pydash/arrays.py": "5a0fd4373391d4977299bbfab81e848916c4c3ab56232731e9cba9c7ff4ff57f",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "c27a66da7c114c13d776c3f4dfc8b6886a6add368502832c7b0495f6b04f009e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "4c52e02e06d8e675e9efe12a00a39b8651489adb7834695d591790c981197720",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "51e8e34f37752768d7bb9ccb08dc0282499e026df2a11d15ea9ecc453b8b9547"
+  }
+ },
+ "mean": {
+  "repo": "dgilland/pydash",
+  "fix": "867951703ec4aa694480298441bf0862313a3c24",
+  "path": "src/pydash/numerical.py",
+  "title": "Fix mean and variance for iterators and generators (#261)",
+  "old": "a3fe0eebb58f8d089b35c232a05ae3a9efeb16e6",
+  "old_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "276fdc6c919a4d6450a2c96562d7898af9d870d5311131fc67ddebcc32aa2884",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "01705303533c265ffa684bef9269a2c8619a506fcab98819702de474cee4892e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "a88bae7a706a0b11cedb039b9883441aaa9207ef9d8cb8d87f9df950a64bf5e6",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  },
+  "fix_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "276fdc6c919a4d6450a2c96562d7898af9d870d5311131fc67ddebcc32aa2884",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "01705303533c265ffa684bef9269a2c8619a506fcab98819702de474cee4892e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "8912f28cc1b5af3c7d2b7afffacf1e30aa8e7c84c3ede9a4b943578ea6748a12",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  }
+ },
+ "median": {
+  "repo": "dgilland/pydash",
+  "fix": "08dec5c0300f6310efe4826881d1d2fa28498b70",
+  "path": "src/pydash/numerical.py",
+  "title": "fix: calculate median from one-shot iterables (#258)",
+  "old": "531825d188c430ce2fdaddcaa49d8fd9e95925b0",
+  "old_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "276fdc6c919a4d6450a2c96562d7898af9d870d5311131fc67ddebcc32aa2884",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "fae3c2e4513042b1454f5a5f0d3bdb6b82c271fcd45806c470159b0216ba01d4",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "4c52e02e06d8e675e9efe12a00a39b8651489adb7834695d591790c981197720",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  },
+  "fix_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "276fdc6c919a4d6450a2c96562d7898af9d870d5311131fc67ddebcc32aa2884",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "fae3c2e4513042b1454f5a5f0d3bdb6b82c271fcd45806c470159b0216ba01d4",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "a88bae7a706a0b11cedb039b9883441aaa9207ef9d8cb8d87f9df950a64bf5e6",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "2e7c284dbdebe78fef54cc413d72817e68d06bb66667c4be7796cbefcdd3504b",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  }
+ },
+ "scale": {
+  "repo": "dgilland/pydash",
+  "fix": "4e11bc1dc9c7c0d524ca6227ffa37de1b8588502",
+  "path": "src/pydash/numerical.py",
+  "title": "Fix scale returning empty results for iterators (#260)",
+  "old": "a9adbab1d10385c72155be5d0c068c07f5c37d96",
+  "old_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "3fcce55cf7303027bb39532c2ef2a6f6de3c94994908d2286b5e36f4aaac5451",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "01705303533c265ffa684bef9269a2c8619a506fcab98819702de474cee4892e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "8912f28cc1b5af3c7d2b7afffacf1e30aa8e7c84c3ede9a4b943578ea6748a12",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "34dec5ca17d4cf7ed64f6b3f8ec519c4f672d7b004f7f8e910c606aa0ead2cf7",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  },
+  "fix_files": {
+   "src/pydash/__init__.py": "4ae71a4fbb6962cc727e34fb789fe2b81dafdbb5b4fa13a68c44ec2f68e6093a",
+   "src/pydash/arrays.py": "3fcce55cf7303027bb39532c2ef2a6f6de3c94994908d2286b5e36f4aaac5451",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "01705303533c265ffa684bef9269a2c8619a506fcab98819702de474cee4892e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "6f049e3c3de65a51661e24bcd9890616e434a047ddb86488ed695658237a6247",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "34dec5ca17d4cf7ed64f6b3f8ec519c4f672d7b004f7f8e910c606aa0ead2cf7",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "854deb46f5d87129d0725427564fb09c1bef9cb5f17f69519450b0557d286fa5"
+  }
+ },
+ "split0": {
+  "repo": "mahmoud/boltons",
+  "fix": "4aa77cddb5d06def130df6f09aefab4018fa487c",
+  "path": "boltons/iterutils.py",
+  "title": "Fix split maxsplit zero handling",
+  "old": "3970a80f63807392e512340c25dc2db473bcba70",
+  "old_files": {
+   "boltons/iterutils.py": "35f92474d72992a10ee32553a3fb854c6a293c5f95215fbbc22f5482f2f7e4ea"
+  },
+  "fix_files": {
+   "boltons/iterutils.py": "c5cf8da7231fcb72f14f7f5507ff7c0b8778e5c495d69c596c4eb2ef48e8cfda"
+  }
+ },
+ "pull": {
+  "repo": "dgilland/pydash",
+  "fix": "39e0464597527c3009bab4f3c7369457ccfdb276",
+  "path": "src/pydash/arrays.py",
+  "title": "fix: skip out-of-range indexes in pull_at (#253)",
+  "old": "e3e12e4909f7627c17939c1a4496114c5d8669ae",
+  "old_files": {
+   "src/pydash/__init__.py": "740597b1b7d6523f5afc7d1ef507156734baf49199959d210f97620e8f572d17",
+   "src/pydash/arrays.py": "1c519fa9f1ef99508dc7387f3e3f8a479aa9f1a0c9c005dee4f2be5a91f8390d",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "c27a66da7c114c13d776c3f4dfc8b6886a6add368502832c7b0495f6b04f009e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "2989451097e0b79f65d58199a3875554706e9367bfbeeddca3fb99dff682aedd",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "0fbbf2ee68c4bf2093ecc622abb0c868ad604ac4394616e66c3797a9544e22c6",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "b3ecfa4d2aaf8d71ea870d512d61e10ac1b413ba8c44f7acc865a68c5176ee7c"
+  },
+  "fix_files": {
+   "src/pydash/__init__.py": "740597b1b7d6523f5afc7d1ef507156734baf49199959d210f97620e8f572d17",
+   "src/pydash/arrays.py": "0200b5a238fa73fd007338a5998aad61edd16b806298e1d9dda81070c89266a3",
+   "src/pydash/chaining/__init__.py": "3978f776e3ea8c12ea69ac8782f36ef61581d465c1bc9999ef084a389daa5f95",
+   "src/pydash/chaining/all_funcs.py": "f23488f8bf8426413417bafa25466301d1d8c37475b014f7fed19974826b8e73",
+   "src/pydash/chaining/chaining.py": "9a71cc08ee719c2d93e575a2a7acc9dff85c57b4a5e37fae5617b0d306b0ee16",
+   "src/pydash/collections.py": "cfb1c23c3a0ad8c738e0e4cf7b3111e853b06ed219b6b7aefb300e3717be5ace",
+   "src/pydash/exceptions.py": "133f30bb7fbdc1eec48ffc6fd476c6060b90339a766664bdc12ec54a79afab8c",
+   "src/pydash/functions.py": "c27a66da7c114c13d776c3f4dfc8b6886a6add368502832c7b0495f6b04f009e",
+   "src/pydash/helpers.py": "df241626bb4bfd40fd26ca5be7ca90340aa4ecadd06cb95f9285bdeb78955bfa",
+   "src/pydash/numerical.py": "2989451097e0b79f65d58199a3875554706e9367bfbeeddca3fb99dff682aedd",
+   "src/pydash/objects.py": "43a2988e689e5f713cd5a389d1c33c0351ee4b679a95195ae2e7f07cbd0dcd57",
+   "src/pydash/predicates.py": "e228c7945c6afe7b8a804015e5476092293c7f0f9383d54090ca29e7cecbf8f0",
+   "src/pydash/strings.py": "0fbbf2ee68c4bf2093ecc622abb0c868ad604ac4394616e66c3797a9544e22c6",
+   "src/pydash/types.py": "ca64b1b6177869e7be1a255106e15fca527a9d3bfe0cfc0eca8abd9e4aff19d8",
+   "src/pydash/utilities.py": "b3ecfa4d2aaf8d71ea870d512d61e10ac1b413ba8c44f7acc865a68c5176ee7c"
+  }
+ },
+ "indexed": {
+  "repo": "mahmoud/boltons",
+  "fix": "d0a284fc7ef1aebceb54798600d73be4eeb76ed8",
+  "path": "boltons/setutils.py",
+  "title": "fix IndexedSet out-of-range negative indexing wrapping around (x[-n-k], pop(-n-k))",
+  "old": "609cabe932a1ea1423b24568644945abb1b8bb84",
+  "old_files": {
+   "boltons/setutils.py": "be02f4956128055328b0c32dbd819353692a61d56896a3541203879979d78568"
+  },
+  "fix_files": {
+   "boltons/setutils.py": "6f769deb50e40210887c7a90300ccdce6722ecde7a2dd66be17a62c777c5b28b"
+  }
+ },
+ "splitneg": {
+  "repo": "mahmoud/boltons",
+  "fix": "6270b5e35ed902859df6188970eec5bee5ab73d1",
+  "path": "boltons/iterutils.py",
+  "title": "iterutils: fix remap namedtuples, chunk_ranges edges, iterator bucketize, falsey keys, key-once untyped_sorted, negative maxsplit, fractional backoff; add chunked_filter (#585, #569, #563, #554, #552, #502, #496, #491)",
+  "old": "37ba6b2a3adde5795dee9195b255a4cb1d342a7b",
+  "old_files": {
+   "boltons/iterutils.py": "7fb67f49dc1d895051549b523c2e21161e3c1f4e21590fa7fd09039386d08510"
+  },
+  "fix_files": {
+   "boltons/iterutils.py": "8f62bb690159f7d88eb3bbf38caa15df7d0495b4022ba175fc716629c1495241"
+  }
+ }
+}

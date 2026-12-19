@@ -1,0 +1,3 @@
+# Frozen inputs include both LF and CRLF. Preserve the original bytes across checkouts.
+* -text
+*.zip binary

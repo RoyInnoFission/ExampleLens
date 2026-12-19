@@ -1,0 +1,488 @@
+[
+  {
+    "target": "pandas.Series.diff:periods",
+    "eligible": 6,
+    "reached": 5,
+    "failures": 4,
+    "witnesses": 0,
+    "detected": 0,
+    "developer": [
+      [
+        "TestSeriesDiff.test_diff_np",
+        "pass",
+        "pass",
+        "pass",
+        0
+      ],
+      [
+        "TestSeriesDiff.test_diff_int",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesDiff.test_diff_tz",
+        "pass",
+        "pass",
+        "pass",
+        1
+      ],
+      [
+        "TestSeriesDiff.test_diff_dt64",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesDiff.test_diff_dt64tz",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesDiff.test_diff_object_dtype",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ]
+    ],
+    "generated": []
+  },
+  {
+    "target": "pandas.Series.drop_duplicates:keep",
+    "eligible": 1,
+    "reached": 1,
+    "failures": 0,
+    "witnesses": 6,
+    "detected": 6,
+    "developer": [
+      [
+        "TestSeriesDropDuplicates.test_drop_duplicates_ignore_index",
+        "pass",
+        "pass",
+        "pass",
+        1
+      ],
+      [
+        "TestSeriesDropDuplicates.test_duplicated_arrow_dtype",
+        "skip",
+        "skip",
+        null,
+        0
+      ],
+      [
+        "TestSeriesDropDuplicates.test_drop_duplicates_arrow_strings",
+        "skip",
+        "skip",
+        null,
+        0
+      ]
+    ],
+    "generated": [
+      [
+        647,
+        "AssertionError",
+        1
+      ],
+      [
+        726,
+        "AssertionError",
+        1
+      ],
+      [
+        828,
+        "AssertionError",
+        1
+      ],
+      [
+        1012,
+        "AssertionError",
+        1
+      ],
+      [
+        1050,
+        "AssertionError",
+        1
+      ],
+      [
+        1158,
+        "AssertionError",
+        1
+      ]
+    ]
+  },
+  {
+    "target": "pandas.Series.nunique:dropna",
+    "eligible": 2,
+    "reached": 2,
+    "failures": 2,
+    "witnesses": 10,
+    "detected": 10,
+    "developer": [
+      [
+        "test_nunique",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "test_nunique_categorical",
+        "pass",
+        "pass",
+        "AssertionError",
+        2
+      ]
+    ],
+    "generated": [
+      [
+        65,
+        "AssertionError",
+        1
+      ],
+      [
+        98,
+        "AssertionError",
+        1
+      ],
+      [
+        260,
+        "AssertionError",
+        1
+      ],
+      [
+        514,
+        "AssertionError",
+        1
+      ],
+      [
+        769,
+        "AssertionError",
+        1
+      ],
+      [
+        860,
+        "AssertionError",
+        1
+      ],
+      [
+        1033,
+        "AssertionError",
+        1
+      ],
+      [
+        1119,
+        "AssertionError",
+        1
+      ],
+      [
+        1120,
+        "AssertionError",
+        1
+      ],
+      [
+        1380,
+        "AssertionError",
+        1
+      ]
+    ]
+  },
+  {
+    "target": "pandas.Series.quantile:interpolation",
+    "eligible": 7,
+    "reached": 6,
+    "failures": 1,
+    "witnesses": 0,
+    "detected": 0,
+    "developer": [
+      [
+        "TestSeriesQuantile.test_quantile_interpolation_dtype",
+        "pass",
+        "pass",
+        "pass",
+        0
+      ],
+      [
+        "TestSeriesQuantile.test_quantile_nan",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesQuantile.test_datetime_timedelta_quantiles",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ],
+      [
+        "TestSeriesQuantile.test_quantile_nat",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ],
+      [
+        "TestSeriesQuantile.test_quantile_empty_float64",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ],
+      [
+        "TestSeriesQuantile.test_quantile_empty_int64",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ],
+      [
+        "TestSeriesQuantile.test_quantile_empty_dt64",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ]
+    ],
+    "generated": []
+  },
+  {
+    "target": "pandas.Series.rank:method",
+    "eligible": 6,
+    "reached": 5,
+    "failures": 0,
+    "witnesses": 6,
+    "detected": 6,
+    "developer": [
+      [
+        "TestSeriesRank.test_rank_categorical",
+        "pass",
+        "pass",
+        "pass",
+        16
+      ],
+      [
+        "TestSeriesRank.test_rank_signature",
+        "pass",
+        "pass",
+        "pass",
+        1
+      ],
+      [
+        "TestSeriesRank.test_rank_desc_mix_nans_infs",
+        "pass",
+        "pass",
+        "pass",
+        1
+      ],
+      [
+        "TestSeriesRank.test_rank_object_bug",
+        "pass",
+        "pass",
+        "pass",
+        2
+      ],
+      [
+        "TestSeriesRank.test_rank_modify_inplace",
+        "pass",
+        "pass",
+        "pass",
+        1
+      ],
+      [
+        "TestSeriesRank.test_rank_ea_small_values",
+        "pass",
+        "pass",
+        "pass",
+        0
+      ]
+    ],
+    "generated": [
+      [
+        66,
+        "AssertionError",
+        1
+      ],
+      [
+        92,
+        "AssertionError",
+        1
+      ],
+      [
+        174,
+        "AssertionError",
+        1
+      ],
+      [
+        869,
+        "AssertionError",
+        1
+      ],
+      [
+        1267,
+        "AssertionError",
+        1
+      ],
+      [
+        1324,
+        "AssertionError",
+        1
+      ]
+    ]
+  },
+  {
+    "target": "pandas.Series.sort_values:ascending",
+    "eligible": 5,
+    "reached": 3,
+    "failures": 3,
+    "witnesses": 0,
+    "detected": 0,
+    "developer": [
+      [
+        "TestSeriesSortValues.test_sort_values_categorical",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesSortValues.test_mergesort_descending_stability",
+        "pass",
+        "pass",
+        "pass",
+        0
+      ],
+      [
+        "TestSeriesSortValues.test_sort_values_validate_ascending_for_value_error",
+        "pass",
+        "pass",
+        "pass",
+        0
+      ],
+      [
+        "TestSeriesSortingKey.test_sort_values_key",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesSortingKey.test_sort_values_key_nan",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ]
+    ],
+    "generated": []
+  },
+  {
+    "target": "pandas.Series.value_counts:normalize",
+    "eligible": 6,
+    "reached": 6,
+    "failures": 6,
+    "witnesses": 0,
+    "detected": 0,
+    "developer": [
+      [
+        "TestSeriesValueCounts.test_value_counts_period",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesValueCounts.test_value_counts_categorical_ordered",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesValueCounts.test_value_counts_categorical_not_ordered",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesValueCounts.test_value_counts_categorical",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesValueCounts.test_value_counts_categorical_with_nan",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ],
+      [
+        "TestSeriesValueCounts.test_value_counts_masked",
+        "pass",
+        "pass",
+        "AssertionError",
+        1
+      ]
+    ],
+    "generated": []
+  },
+  {
+    "target": "pandas.Series.duplicated:keep",
+    "eligible": 0,
+    "reached": 0,
+    "failures": 0,
+    "witnesses": 8,
+    "detected": 8,
+    "developer": [],
+    "generated": [
+      [
+        184,
+        "AssertionError",
+        1
+      ],
+      [
+        359,
+        "AssertionError",
+        1
+      ],
+      [
+        777,
+        "AssertionError",
+        1
+      ],
+      [
+        1144,
+        "AssertionError",
+        1
+      ],
+      [
+        1200,
+        "AssertionError",
+        1
+      ],
+      [
+        1255,
+        "AssertionError",
+        1
+      ],
+      [
+        1316,
+        "AssertionError",
+        1
+      ],
+      [
+        1360,
+        "AssertionError",
+        1
+      ]
+    ]
+  }
+]

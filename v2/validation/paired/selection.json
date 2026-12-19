@@ -1,0 +1,92 @@
+{
+  "tree": {
+    "repo": "TheAlgorithms/Python",
+    "fix": "7dbc8a19dac1abb32c1de96a3a6746ad4b14ab2c",
+    "path": "sorts/tree_sort.py",
+    "title": "Fix tree_sort dropping duplicate values (#15381)"
+  },
+  "comb": {
+    "repo": "TheAlgorithms/Python",
+    "fix": "ae1f561fa83548117d277a58701bfceff80fb06d",
+    "path": "sorts/comb_sort.py",
+    "title": "fix(sorts): prevent comb_sort from returning an unsorted list (#15003)"
+  },
+  "flash": {
+    "repo": "TheAlgorithms/Python",
+    "fix": "b1cf50513105704129b5fae240281034b658047b",
+    "path": "sorts/flash_sort.py",
+    "title": "Fix flash_sort permutation phase raising IndexError on repeated values (#15380)"
+  },
+  "wiggle": {
+    "repo": "TheAlgorithms/Python",
+    "fix": "b0e607a1b27c480cbb694be63282ab765811a490",
+    "path": "sorts/wiggle_sort.py",
+    "title": "Fix negative indexing bug and improve readability in wiggle_sort (#15371)"
+  },
+  "range": {
+    "repo": "keon/algorithms",
+    "fix": "e24247fb1455bc2d1ddfcd5d8923f9a35cd2a27a",
+    "path": "algorithms/search/search_range.py",
+    "title": "Fix search_range and add test (#868)"
+  },
+  "radix": {
+    "repo": "keon/algorithms",
+    "fix": "f5fec1231f5c6212fc5c5faf7e42780da721fdd9",
+    "path": "algorithms/sort/radix_sort.py",
+    "title": "fix sort/radix_sort (#395) (#397)"
+  },
+  "stack": {
+    "repo": "keon/algorithms",
+    "fix": "92ed6579c76e2bc50d0e25896fe0aa0d5ca7ed23",
+    "path": "algorithms/stack/is_sorted.py",
+    "title": "Fix is_sorted stack to preserve elements during restoration"
+  },
+  "last": {
+    "repo": "dgilland/pydash",
+    "fix": "fbab9f96fec7d4a22b54222d1e82605d082f7e51",
+    "path": "src/pydash/arrays.py",
+    "title": "Fix last_index_of missing a match at index 0 (#256)"
+  },
+  "mean": {
+    "repo": "dgilland/pydash",
+    "fix": "867951703ec4aa694480298441bf0862313a3c24",
+    "path": "src/pydash/numerical.py",
+    "title": "Fix mean and variance for iterators and generators (#261)"
+  },
+  "median": {
+    "repo": "dgilland/pydash",
+    "fix": "08dec5c0300f6310efe4826881d1d2fa28498b70",
+    "path": "src/pydash/numerical.py",
+    "title": "fix: calculate median from one-shot iterables (#258)"
+  },
+  "scale": {
+    "repo": "dgilland/pydash",
+    "fix": "4e11bc1dc9c7c0d524ca6227ffa37de1b8588502",
+    "path": "src/pydash/numerical.py",
+    "title": "Fix scale returning empty results for iterators (#260)"
+  },
+  "split0": {
+    "repo": "mahmoud/boltons",
+    "fix": "4aa77cddb5d06def130df6f09aefab4018fa487c",
+    "path": "boltons/iterutils.py",
+    "title": "Fix split maxsplit zero handling"
+  },
+  "pull": {
+    "repo": "dgilland/pydash",
+    "fix": "39e0464597527c3009bab4f3c7369457ccfdb276",
+    "path": "src/pydash/arrays.py",
+    "title": "fix: skip out-of-range indexes in pull_at (#253)"
+  },
+  "indexed": {
+    "repo": "mahmoud/boltons",
+    "fix": "d0a284fc7ef1aebceb54798600d73be4eeb76ed8",
+    "path": "boltons/setutils.py",
+    "title": "fix IndexedSet out-of-range negative indexing wrapping around (x[-n-k], pop(-n-k))"
+  },
+  "splitneg": {
+    "repo": "mahmoud/boltons",
+    "fix": "6270b5e35ed902859df6188970eec5bee5ab73d1",
+    "path": "boltons/iterutils.py",
+    "title": "iterutils: fix remap namedtuples, chunk_ranges edges, iterator bucketize, falsey keys, key-once untyped_sorted, negative maxsplit, fractional backoff; add chunked_filter (#585, #569, #563, #554, #552, #502, #496, #491)"
+  }
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "issue": 55813,
+    "check": "dayfirst with timezone",
+    "expected": 2,
+    "old": 1,
+    "fixed": 2,
+    "status": "reproduced"
+  },
+  {
+    "issue": 56427,
+    "check": "timezone missing match",
+    "expected": [
+      true
+    ],
+    "old": [
+      false
+    ],
+    "fixed": [
+      true
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 56117,
+    "check": "shift preserves seconds",
+    "expected": "s",
+    "old": "ns",
+    "fixed": "s",
+    "status": "reproduced"
+  },
+  {
+    "issue": 55238,
+    "check": "union mixed units",
+    "expected": true,
+    "old": false,
+    "fixed": true,
+    "status": "reproduced"
+  },
+  {
+    "issue": 55755,
+    "check": "missing first uniqueness",
+    "expected": false,
+    "old": true,
+    "fixed": false,
+    "status": "reproduced"
+  },
+  {
+    "issue": 56158,
+    "check": "round seconds with NaT",
+    "expected": true,
+    "old": true,
+    "fixed": true,
+    "status": "both passed"
+  },
+  {
+    "issue": 56208,
+    "check": "offset minute ISO unit",
+    "expected": "s",
+    "old": "ns",
+    "fixed": "s",
+    "status": "reproduced"
+  },
+  {
+    "issue": 55583,
+    "check": "week addition seconds",
+    "expected": 8,
+    "old": 3,
+    "fixed": 8,
+    "status": "reproduced"
+  },
+  {
+    "issue": 55608,
+    "check": "business offset hour",
+    "expected": 1,
+    "old": 16,
+    "fixed": 1,
+    "status": "reproduced"
+  },
+  {
+    "issue": 55595,
+    "check": "offset microseconds",
+    "expected": 1,
+    "old": 1,
+    "fixed": 1,
+    "status": "both passed"
+  },
+  {
+    "issue": 54620,
+    "check": "long-range UTC second dtype",
+    "expected": 2500,
+    "old": "OutOfBoundsDatetime",
+    "fixed": 2500,
+    "status": "reproduced"
+  },
+  {
+    "issue": 56004,
+    "check": "mixed numeric seconds",
+    "expected": 1,
+    "old": 1,
+    "fixed": 1,
+    "status": "both passed"
+  },
+  {
+    "issue": 55756,
+    "check": "long-range datetime seconds",
+    "expected": 2500,
+    "old": "OutOfBoundsDatetime",
+    "fixed": 2500,
+    "status": "reproduced"
+  },
+  {
+    "issue": 56051,
+    "check": "parse non-ISO nanoseconds",
+    "expected": 789,
+    "old": 0,
+    "fixed": 0,
+    "status": "unconfirmed"
+  },
+  {
+    "issue": 55737,
+    "check": "trailing zeros resolution",
+    "expected": "us",
+    "old": "us",
+    "fixed": "us",
+    "status": "both passed"
+  },
+  {
+    "issue": 56037,
+    "check": "float unit conversion",
+    "expected": true,
+    "old": true,
+    "fixed": true,
+    "status": "both passed"
+  },
+  {
+    "issue": 55398,
+    "check": "zero versus false",
+    "expected": 0.0,
+    "old": 0.0,
+    "fixed": 0.0,
+    "status": "both passed"
+  },
+  {
+    "issue": 55015,
+    "check": "interval UTC representation",
+    "expected": true,
+    "old": false,
+    "fixed": true,
+    "status": "reproduced"
+  },
+  {
+    "issue": 47772,
+    "check": "datetime intervals vs integers",
+    "expected": [
+      -1
+    ],
+    "old": [
+      0
+    ],
+    "fixed": [
+      -1
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 55113,
+    "check": "unique difference",
+    "expected": [
+      1
+    ],
+    "old": [
+      1,
+      1
+    ],
+    "fixed": [
+      1
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 54234,
+    "check": "unobserved idxmin",
+    "expected": [
+      0,
+      0
+    ],
+    "old": "ValueError",
+    "fixed": [
+      0,
+      0
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 55951,
+    "check": "groupby unsorted counts",
+    "expected": [
+      2,
+      1
+    ],
+    "old": [
+      2,
+      1
+    ],
+    "fixed": [
+      2,
+      1
+    ],
+    "status": "both passed"
+  },
+  {
+    "issue": 55958,
+    "check": "frequency retains seconds",
+    "expected": "s",
+    "old": "ns",
+    "fixed": "s",
+    "status": "reproduced"
+  },
+  {
+    "issue": 54847,
+    "check": "decimal sort with missing",
+    "expected": [
+      3,
+      1
+    ],
+    "old": [
+      3,
+      1
+    ],
+    "fixed": [
+      3,
+      1
+    ],
+    "status": "both passed"
+  },
+  {
+    "issue": 20712,
+    "check": "rolling left duplicates",
+    "expected": [
+      -1.0,
+      -1.0,
+      3.0
+    ],
+    "old": [
+      -1.0,
+      1.0,
+      3.0
+    ],
+    "fixed": [
+      -1.0,
+      -1.0,
+      3.0
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 56455,
+    "check": "datetime timedelta merge",
+    "expected": "ValueError",
+    "old": [
+      0,
+      1
+    ],
+    "fixed": "ValueError",
+    "status": "reproduced"
+  },
+  {
+    "issue": 51929,
+    "check": "empty merge order",
+    "expected": [
+      "k",
+      "x",
+      "y"
+    ],
+    "old": [
+      "x",
+      "k",
+      "y"
+    ],
+    "fixed": [
+      "k",
+      "x",
+      "y"
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 55948,
+    "check": "nonstring melt label",
+    "expected": [
+      3,
+      "value"
+    ],
+    "old": "TypeError",
+    "fixed": [
+      3,
+      "value"
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 26568,
+    "check": "numeric pivot margin",
+    "expected": 3,
+    "old": 3,
+    "fixed": 3,
+    "status": "both passed"
+  },
+  {
+    "issue": 56573,
+    "check": "stack preserves missing index",
+    "expected": 1,
+    "old": 2,
+    "fixed": 1,
+    "status": "reproduced"
+  },
+  {
+    "issue": 55765,
+    "check": "describe percentile label",
+    "expected": true,
+    "old": false,
+    "fixed": true,
+    "status": "reproduced"
+  },
+  {
+    "issue": 56101,
+    "check": "cut bins preserve resolution",
+    "expected": "s",
+    "old": "ns",
+    "fixed": "s",
+    "status": "reproduced"
+  },
+  {
+    "issue": 54964,
+    "check": "timezone bins",
+    "expected": "ValueError",
+    "old": "[NaN, NaN, NaN]\nCategories (2, interval[datetime64[ns, UTC], right]): [ <\n                                                       (2020-01-01, 2020-01-02] <\n                                                       (2020-01-02, 2020-01-03]]",
+    "fixed": "ValueError",
+    "status": "reproduced"
+  },
+  {
+    "issue": 55609,
+    "check": "weekly frequency seconds",
+    "expected": "W-WED",
+    "old": "W-THU",
+    "fixed": "W-WED",
+    "status": "reproduced"
+  },
+  {
+    "issue": 55009,
+    "check": "raw apply arguments",
+    "expected": [
+      4,
+      5
+    ],
+    "old": [
+      4,
+      5
+    ],
+    "fixed": [
+      4,
+      5
+    ],
+    "status": "both passed"
+  },
+  {
+    "issue": 55683,
+    "check": "dictionary row ordering",
+    "expected": [
+      "b",
+      "a"
+    ],
+    "old": [
+      "a",
+      "b"
+    ],
+    "fixed": [
+      "b",
+      "a"
+    ],
+    "status": "reproduced"
+  },
+  {
+    "issue": 56478,
+    "check": "sort columns ignore labels",
+    "expected": [
+      0,
+      1
+    ],
+    "old": "ValueError",
+    "fixed": [
+      0,
+      1
+    ],
+    "status": "reproduced"
+  }
+]

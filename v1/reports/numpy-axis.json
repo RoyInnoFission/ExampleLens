@@ -1,0 +1,4936 @@
+{
+  "summary": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "functions": 33,
+    "prompts": 197,
+    "reference_checked": 144,
+    "reference_matched": 143,
+    "compared": 137,
+    "skipped": {
+      "unsupported option": 27,
+      "assignment or statement": 14,
+      "unsupported numeric expression": 7,
+      "nested call": 3,
+      "empty or scalar input": 6,
+      "reference mismatch": 1,
+      "missing result or expected exception": 2
+    },
+    "base": {
+      "values": 62,
+      "hidden": 34,
+      "length": 41
+    },
+    "repeat": {
+      "length": 15,
+      "hidden": 4,
+      "values": 7,
+      "invalid": 4
+    },
+    "zero": {
+      "length": 19,
+      "values": 8,
+      "hidden": 3
+    },
+    "paired_success": {
+      "both": 21,
+      "zero": 6,
+      "repeat": 1,
+      "neither": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "all-2",
+      "api": "all",
+      "call": "np.all([[True,False],[True,True]])",
+      "expected": "False",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[True, False], [True, True]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[True, False]",
+        "last": "[False, True]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "all-3",
+      "api": "all",
+      "call": "np.all([[True,False],[True,True]], axis=0)",
+      "expected": "array([ True, False])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[True, False], [True, True]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[True, False]",
+        "last": "[False, True]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "all-4",
+      "api": "all",
+      "call": "np.all([-1, 4, 5])",
+      "expected": "True",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[-1, 4, 5]",
+      "shape": [
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "True",
+        "last": "True",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[True, True, True]",
+        "last": "[True, True]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[False, False, False]",
+        "last": "[True, False]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "all-5",
+      "api": "all",
+      "call": "np.all([1.0, np.nan])",
+      "expected": "True",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "True",
+        "last": "True",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "hidden",
+        "first": "[True, True]",
+        "last": "[True, True]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[False, False]",
+        "last": "[True, False]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "all-6",
+      "api": "all",
+      "call": "np.all([[True, True], [False, True]], where=[[True], [False]])",
+      "expected": "True",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "all-8",
+      "api": "all",
+      "call": "z=np.all([-1, 4, 5], out=o)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "any-2",
+      "api": "any",
+      "call": "np.any([[True, False], [True, True]])",
+      "expected": "True",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[True, False], [True, True]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[True, True]",
+        "last": "[True, True]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "no_edit": "already multidimensional"
+    },
+    {
+      "id": "any-3",
+      "api": "any",
+      "call": "np.any([[True,  False, True ],\n        [False, False, False]], axis=0)",
+      "expected": "array([ True, False, True])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[True, False, True], [False, False, False]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[True, False, True]",
+        "last": "[True, False]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "any-4",
+      "api": "any",
+      "call": "np.any([-1, 0, 5])",
+      "expected": "True",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[-1, 0, 5]",
+      "shape": [
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "True",
+        "last": "True",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[True, False, True]",
+        "last": "[True, True]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[True, False, True]",
+        "last": "[True, False]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "any-5",
+      "api": "any",
+      "call": "np.any([[np.nan], [np.inf]], axis=1, keepdims=True)",
+      "expected": "array([[ True],\n       [ True]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[nan], [inf]]",
+      "shape": [
+        2,
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[True]]",
+        "last": "[[True], [True]]",
+        "shapes": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "any-6",
+      "api": "any",
+      "call": "np.any([[True, False], [False, False]], where=[[False], [True]])",
+      "expected": "False",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "any-8",
+      "api": "any",
+      "call": "np.any(a, axis=0)",
+      "expected": "array([ True, False,  True])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 0, 0], [0, 0, 1], [0, 0, 0]]",
+      "shape": [
+        3,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[True, False, True]",
+        "last": "[True, True, False]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "any-9",
+      "api": "any",
+      "call": "np.any(a, axis=1)",
+      "expected": "array([ True,  True, False])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 0, 0], [0, 0, 1], [0, 0, 0]]",
+      "shape": [
+        3,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[True, False, True]",
+        "last": "[True, True, False]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "any-11",
+      "api": "any",
+      "call": "z=np.any([-1, 4, 5], out=o)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmax-4",
+      "api": "argmax",
+      "call": "np.argmax(a)",
+      "expected": "5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 1]",
+        "last": "[2, 2]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmax-5",
+      "api": "argmax",
+      "call": "np.argmax(a, axis=0)",
+      "expected": "array([1, 1, 1])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 1]",
+        "last": "[2, 2]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmax-6",
+      "api": "argmax",
+      "call": "np.argmax(a, axis=1)",
+      "expected": "array([2, 2])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 1]",
+        "last": "[2, 2]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmax-7",
+      "api": "argmax",
+      "call": "ind = np.unravel_index(np.argmax(a, axis=None), a.shape)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmax-13",
+      "api": "argmax",
+      "call": "np.argmax(b)  # Only the first occurrence is returned.",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[0, 5, 2, 3, 4, 5]",
+      "shape": [
+        6
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1",
+        "last": "1",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[0, 0, 0, 0, 0, 0]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0, 0, 0, 0, 0, 0]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmax-15",
+      "api": "argmax",
+      "call": "index_array = np.argmax(x, axis=-1)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmax-19",
+      "api": "argmax",
+      "call": "res = np.argmax(x, axis=1, keepdims=True)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmin-4",
+      "api": "argmin",
+      "call": "np.argmin(a)",
+      "expected": "0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[0, 0, 0]",
+        "last": "[0, 0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmin-5",
+      "api": "argmin",
+      "call": "np.argmin(a, axis=0)",
+      "expected": "array([0, 0, 0])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[0, 0, 0]",
+        "last": "[0, 0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmin-6",
+      "api": "argmin",
+      "call": "np.argmin(a, axis=1)",
+      "expected": "array([0, 0])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 11, 12], [13, 14, 15]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[0, 0, 0]",
+        "last": "[0, 0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmin-7",
+      "api": "argmin",
+      "call": "ind = np.unravel_index(np.argmin(a, axis=None), a.shape)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmin-13",
+      "api": "argmin",
+      "call": "np.argmin(b)  # Only the first occurrence is returned.",
+      "expected": "0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[10, 11, 12, 13, 10, 15]",
+      "shape": [
+        6
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "0",
+        "last": "0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[0, 0, 0, 0, 0, 0]",
+        "last": "[0, 0]",
+        "shapes": [
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1, 1, 1, 1, 1, 1]",
+        "last": "[0, 0]",
+        "shapes": [
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "argmin-15",
+      "api": "argmin",
+      "call": "index_array = np.argmin(x, axis=-1)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "argmin-19",
+      "api": "argmin",
+      "call": "res = np.argmin(x, axis=1, keepdims=True)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "max-4",
+      "api": "max",
+      "call": "np.max(a)           # Maximum of the flattened array",
+      "expected": "3",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2, 3]",
+        "last": "[1, 3]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max-5",
+      "api": "max",
+      "call": "np.max(a, axis=0)   # Maxima along the first axis",
+      "expected": "array([2, 3])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2, 3]",
+        "last": "[1, 3]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max-6",
+      "api": "max",
+      "call": "np.max(a, axis=1)   # Maxima along the second axis",
+      "expected": "array([1, 3])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2, 3]",
+        "last": "[1, 3]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max-7",
+      "api": "max",
+      "call": "np.max(a, where=[False, True], initial=-1, axis=0)",
+      "expected": "array([-1,  3])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "max-10",
+      "api": "max",
+      "call": "np.max(b)",
+      "expected": "np.float64(nan)",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[0.0, 1.0, nan, 3.0, 4.0]",
+      "shape": [
+        5
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "nan",
+        "last": "nan",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[0.0, 1.0, nan, 3.0, 4.0]",
+        "last": "[nan, nan]",
+        "shapes": [
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0.0, 1.0, nan, 3.0, 4.0]",
+        "last": "[nan, 0.0]",
+        "shapes": [
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max-11",
+      "api": "max",
+      "call": "np.max(b, where=~np.isnan(b), initial=-1)",
+      "expected": "4.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "max-13",
+      "api": "max",
+      "call": "np.max([[-50], [10]], axis=-1, initial=0)",
+      "expected": "array([ 0, 10])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[-50], [10]]",
+      "shape": [
+        2,
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[10]",
+        "last": "[0, 10]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max-14",
+      "api": "max",
+      "call": "np.max([5], initial=6)",
+      "expected": "6",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[5]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "6",
+        "last": "6",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[6]",
+        "last": "[6, 6]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[6]",
+        "last": "[6, 6]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-4",
+      "api": "min",
+      "call": "np.min(a)           # Minimum of the flattened array",
+      "expected": "0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 1]",
+        "last": "[0, 2]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-5",
+      "api": "min",
+      "call": "np.min(a, axis=0)   # Minima along the first axis",
+      "expected": "array([0, 1])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 1]",
+        "last": "[0, 2]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-6",
+      "api": "min",
+      "call": "np.min(a, axis=1)   # Minima along the second axis",
+      "expected": "array([0, 2])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [2, 3]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 1]",
+        "last": "[0, 2]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-7",
+      "api": "min",
+      "call": "np.min(a, where=[False, True], initial=10, axis=0)",
+      "expected": "array([10,  1])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "min-10",
+      "api": "min",
+      "call": "np.min(b)",
+      "expected": "np.float64(nan)",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[0.0, 1.0, nan, 3.0, 4.0]",
+      "shape": [
+        5
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "nan",
+        "last": "nan",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[0.0, 1.0, nan, 3.0, 4.0]",
+        "last": "[nan, nan]",
+        "shapes": [
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0.0, 0.0, nan, 0.0, 0.0]",
+        "last": "[nan, 0.0]",
+        "shapes": [
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-11",
+      "api": "min",
+      "call": "np.min(b, where=~np.isnan(b), initial=10)",
+      "expected": "0.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "min-13",
+      "api": "min",
+      "call": "np.min([[-50], [10]], axis=-1, initial=0)",
+      "expected": "array([-50,   0])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[-50], [10]]",
+      "shape": [
+        2,
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[-50]",
+        "last": "[-50, 0]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "min-14",
+      "api": "min",
+      "call": "np.min([6], initial=5)",
+      "expected": "5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[6]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "5",
+        "last": "5",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[5]",
+        "last": "[5, 5]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0]",
+        "last": "[5, 0]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mean-3",
+      "api": "mean",
+      "call": "np.mean(a)",
+      "expected": "2.5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 3.0]",
+        "last": "[1.5, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mean-4",
+      "api": "mean",
+      "call": "np.mean(a, axis=0)",
+      "expected": "array([2., 3.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 3.0]",
+        "last": "[1.5, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mean-5",
+      "api": "mean",
+      "call": "np.mean(a, axis=1)",
+      "expected": "array([1.5, 3.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 3.0]",
+        "last": "[1.5, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mean-9",
+      "api": "mean",
+      "call": "np.mean(a)",
+      "expected": "np.float32(0.54999924)",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "mean-10",
+      "api": "mean",
+      "call": "np.mean(a, dtype=np.float64)",
+      "expected": "0.55000000074505806 # may vary",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "mean-12",
+      "api": "mean",
+      "call": "np.mean(b)",
+      "expected": "np.timedelta64(2,'D')",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "mean-14",
+      "api": "mean",
+      "call": "np.mean(a)",
+      "expected": "12.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[5, 9, 13], [14, 10, 12], [11, 15, 19]]",
+      "shape": [
+        3,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[10.0, 11.333333333333334, 14.666666666666666]",
+        "last": "[9.0, 12.0, 15.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mean-15",
+      "api": "mean",
+      "call": "np.mean(a, where=[[True], [False], [False]])",
+      "expected": "9.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "median-4",
+      "api": "median",
+      "call": "np.median(a)",
+      "expected": "np.float64(3.5)",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "median-5",
+      "api": "median",
+      "call": "np.median(a, axis=0)",
+      "expected": "array([6.5, 4.5, 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "median-6",
+      "api": "median",
+      "call": "np.median(a, axis=1)",
+      "expected": "array([7.,  2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "median-7",
+      "api": "median",
+      "call": "np.median(a, axis=(0, 1))",
+      "expected": "np.float64(3.5)",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "median-8",
+      "api": "median",
+      "call": "m = np.median(a, axis=0)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "median-10",
+      "api": "median",
+      "call": "np.median(a, axis=0, out=m)",
+      "expected": "array([6.5,  4.5,  2.5])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "median-13",
+      "api": "median",
+      "call": "np.median(b, axis=1, overwrite_input=True)",
+      "expected": "array([7.,  2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "median-16",
+      "api": "median",
+      "call": "np.median(b, axis=None, overwrite_input=True)",
+      "expected": "np.float64(3.5)",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "ptp-3",
+      "api": "ptp",
+      "call": "np.ptp(x, axis=1)",
+      "expected": "array([8, 6])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[4, 9, 2, 10], [6, 9, 7, 12]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[2, 0, 5, 2]",
+        "last": "[8, 6]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ptp-4",
+      "api": "ptp",
+      "call": "np.ptp(x, axis=0)",
+      "expected": "array([2, 0, 5, 2])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[4, 9, 2, 10], [6, 9, 7, 12]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[2, 0, 5, 2]",
+        "last": "[8, 6]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ptp-5",
+      "api": "ptp",
+      "call": "np.ptp(x)",
+      "expected": "10",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[4, 9, 2, 10], [6, 9, 7, 12]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[2, 0, 5, 2]",
+        "last": "[8, 6]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ptp-7",
+      "api": "ptp",
+      "call": "np.ptp(y, axis=1)",
+      "expected": "array([ 126,  127, -128, -127], dtype=int8)",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 127], [0, 127], [-1, 127], [-2, 127]]",
+      "shape": [
+        4,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[3, 0]",
+        "last": "[126, 127, -128, -127]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ptp-8",
+      "api": "ptp",
+      "call": "np.ptp(y, axis=1).view(np.uint8)",
+      "expected": "array([126, 127, 128, 129], dtype=uint8)",
+      "verified": false,
+      "skip": "nested call"
+    },
+    {
+      "id": "std-3",
+      "api": "std",
+      "call": "np.std(a)",
+      "expected": "1.1180339887498949 # may vary",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.5, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "std-4",
+      "api": "std",
+      "call": "np.std(a, axis=0)",
+      "expected": "array([1.,  1.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.5, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "std-5",
+      "api": "std",
+      "call": "np.std(a, axis=1)",
+      "expected": "array([0.5,  0.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.5, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "std-9",
+      "api": "std",
+      "call": "np.std(a)",
+      "expected": "np.float32(0.45000005)",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "std-10",
+      "api": "std",
+      "call": "np.std(a, dtype=np.float64)",
+      "expected": "0.44999999925494177 # may vary",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "std-12",
+      "api": "std",
+      "call": "np.std(a)",
+      "expected": "2.614064523559687 # may vary",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[14, 8, 11, 10], [7, 9, 10, 11], [10, 15, 5, 10]]",
+      "shape": [
+        3,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[2.8674417556808756, 3.0912061651652345, 2.6246692913372702, 0.4714045207910317]",
+        "last": "[2.165063509461097, 1.479019945774904, 3.5355339059327378]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "std-13",
+      "api": "std",
+      "call": "np.std(a, where=[[True], [True], [False]])",
+      "expected": "2.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "var-3",
+      "api": "var",
+      "call": "np.var(a)",
+      "expected": "1.25",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.25, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "var-4",
+      "api": "var",
+      "call": "np.var(a, axis=0)",
+      "expected": "array([1.,  1.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.25, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "var-5",
+      "api": "var",
+      "call": "np.var(a, axis=1)",
+      "expected": "array([0.25,  0.25])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2], [3, 4]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 1.0]",
+        "last": "[0.25, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "var-9",
+      "api": "var",
+      "call": "np.var(a)",
+      "expected": "np.float32(0.20250003)",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "var-10",
+      "api": "var",
+      "call": "np.var(a, dtype=np.float64)",
+      "expected": "0.20249999932944759 # may vary",
+      "verified": false,
+      "skip": "unsupported numeric expression"
+    },
+    {
+      "id": "var-13",
+      "api": "var",
+      "call": "np.var(a)",
+      "expected": "6.833333333333333 # may vary",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[14, 8, 11, 10], [7, 9, 10, 11], [10, 15, 5, 10]]",
+      "shape": [
+        3,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[8.222222222222221, 9.555555555555555, 6.888888888888888, 0.2222222222222222]",
+        "last": "[4.6875, 2.1875, 12.5]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "var-14",
+      "api": "var",
+      "call": "np.var(a, where=[[True], [True], [False]])",
+      "expected": "4.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "sum-1",
+      "api": "sum",
+      "call": "np.sum([])",
+      "expected": "0.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[]",
+      "shape": [
+        0
+      ],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "sum-3",
+      "api": "sum",
+      "call": "np.sum([0.5, 1.5])",
+      "expected": "2.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[0.5, 1.5]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "2.0",
+        "last": "2.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[1.0, 3.0]",
+        "last": "[2.0, 2.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[0.5, 1.5]",
+        "last": "[2.0, 0.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum-4",
+      "api": "sum",
+      "call": "np.sum([0.5, 0.7, 0.2, 1.5], dtype=np.int32)",
+      "expected": "np.int32(1)",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[0.5, 0.7, 0.2, 1.5]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1",
+        "last": "1",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[0, 0, 0, 2]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0, 0, 0, 1]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum-5",
+      "api": "sum",
+      "call": "np.sum([[0, 1], [0, 5]])",
+      "expected": "6",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[0, 1], [0, 5]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 6]",
+        "last": "[1, 5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum-6",
+      "api": "sum",
+      "call": "np.sum([[0, 1], [0, 5]], axis=0)",
+      "expected": "array([0, 6])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [0, 5]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 6]",
+        "last": "[1, 5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum-7",
+      "api": "sum",
+      "call": "np.sum([[0, 1], [0, 5]], axis=1)",
+      "expected": "array([1, 5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [0, 5]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[0, 6]",
+        "last": "[1, 5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum-8",
+      "api": "sum",
+      "call": "np.sum([[0, 1], [np.nan, 5]], where=[False, True], axis=1)",
+      "expected": "array([1., 5.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "sum-10",
+      "api": "sum",
+      "call": "np.sum([10], initial=5)",
+      "expected": "15",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[10]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "15",
+        "last": "15",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[25]",
+        "last": "[15, 15]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[15]",
+        "last": "[15, 5]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prod-2",
+      "api": "prod",
+      "call": "np.prod(x)",
+      "expected": "16 # may vary",
+      "verified": false,
+      "explicit_axis": false,
+      "input": "[536870910, 536870910, 536870910, 536870910]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "observed": "6917529010461212688",
+      "skip": "reference mismatch"
+    },
+    {
+      "id": "prod-3",
+      "api": "prod",
+      "call": "np.prod([])",
+      "expected": "1.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[]",
+      "shape": [
+        0
+      ],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "prod-5",
+      "api": "prod",
+      "call": "np.prod([1.,2.])",
+      "expected": "2.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, 2.0]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "2.0",
+        "last": "2.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[1.0, 4.0]",
+        "last": "[2.0, 2.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[0.0, 0.0]",
+        "last": "[2.0, 0.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prod-7",
+      "api": "prod",
+      "call": "np.prod(a)",
+      "expected": "24.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 8.0]",
+        "last": "[2.0, 12.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prod-8",
+      "api": "prod",
+      "call": "np.prod(a, axis=1)",
+      "expected": "array([  2.,  12.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 8.0]",
+        "last": "[2.0, 12.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prod-9",
+      "api": "prod",
+      "call": "np.prod(a, axis=0)",
+      "expected": "array([3., 8.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 8.0]",
+        "last": "[2.0, 12.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prod-10",
+      "api": "prod",
+      "call": "np.prod([1., np.nan, 3.], where=[True, False, True])",
+      "expected": "3.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "prod-12",
+      "api": "prod",
+      "call": "np.prod(x).dtype == np.uint",
+      "expected": "True",
+      "verified": false,
+      "skip": "nested call"
+    },
+    {
+      "id": "prod-14",
+      "api": "prod",
+      "call": "np.prod(x).dtype == int",
+      "expected": "True",
+      "verified": false,
+      "skip": "nested call"
+    },
+    {
+      "id": "prod-15",
+      "api": "prod",
+      "call": "np.prod([1, 2], initial=5)",
+      "expected": "10",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1, 2]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "10",
+        "last": "10",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[5, 20]",
+        "last": "[10, 10]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[0, 0]",
+        "last": "[10, 0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count_nonzero-2",
+      "api": "count_nonzero",
+      "call": "np.count_nonzero(np.eye(4))",
+      "expected": "4",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]",
+      "shape": [
+        4,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1, 1, 1, 1]",
+        "last": "[1, 1, 1, 1]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      "no_edit": "already multidimensional"
+    },
+    {
+      "id": "count_nonzero-4",
+      "api": "count_nonzero",
+      "call": "np.count_nonzero(a)",
+      "expected": "5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[0, 1, 7, 0], [3, 0, 2, 19]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 2, 1]",
+        "last": "[2, 3]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count_nonzero-5",
+      "api": "count_nonzero",
+      "call": "np.count_nonzero(a, axis=0)",
+      "expected": "array([1, 1, 2, 1])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1, 7, 0], [3, 0, 2, 19]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 2, 1]",
+        "last": "[2, 3]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count_nonzero-6",
+      "api": "count_nonzero",
+      "call": "np.count_nonzero(a, axis=1)",
+      "expected": "array([2, 3])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1, 7, 0], [3, 0, 2, 19]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[1, 1, 2, 1]",
+        "last": "[2, 3]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count_nonzero-7",
+      "api": "count_nonzero",
+      "call": "np.count_nonzero(a, axis=1, keepdims=True)",
+      "expected": "array([[2],\n       [3]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1, 7, 0], [3, 0, 2, 19]]",
+      "shape": [
+        2,
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[1, 1, 2, 1]]",
+        "last": "[[2], [3]]",
+        "shapes": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmax-3",
+      "api": "nanmax",
+      "call": "np.nanmax(a)",
+      "expected": "3.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 2.0]",
+        "last": "[2.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmax-4",
+      "api": "nanmax",
+      "call": "np.nanmax(a, axis=0)",
+      "expected": "array([3.,  2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 2.0]",
+        "last": "[2.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmax-5",
+      "api": "nanmax",
+      "call": "np.nanmax(a, axis=1)",
+      "expected": "array([2.,  3.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 2.0]",
+        "last": "[2.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmax-6",
+      "api": "nanmax",
+      "call": "np.nanmax([1, 2, np.nan, -np.inf])",
+      "expected": "2.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, 2.0, nan, -inf]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "2.0",
+        "last": "2.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "invalid",
+        "reason": "All-NaN slice encountered"
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1.0, 2.0, 0.0, 0.0]",
+        "last": "[2.0, 0.0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmax-7",
+      "api": "nanmax",
+      "call": "np.nanmax([1, 2, np.nan, np.inf])",
+      "expected": "inf",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, 2.0, nan, inf]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "inf",
+        "last": "inf",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "invalid",
+        "reason": "All-NaN slice encountered"
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1.0, 2.0, 0.0, inf]",
+        "last": "[inf, 0.0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmin-3",
+      "api": "nanmin",
+      "call": "np.nanmin(a)",
+      "expected": "1.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 2.0]",
+        "last": "[1.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmin-4",
+      "api": "nanmin",
+      "call": "np.nanmin(a, axis=0)",
+      "expected": "array([1.,  2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 2.0]",
+        "last": "[1.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmin-5",
+      "api": "nanmin",
+      "call": "np.nanmin(a, axis=1)",
+      "expected": "array([1.,  3.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 2.0]",
+        "last": "[1.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmin-6",
+      "api": "nanmin",
+      "call": "np.nanmin([1, 2, np.nan, np.inf])",
+      "expected": "1.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, 2.0, nan, inf]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1.0",
+        "last": "1.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "invalid",
+        "reason": "All-NaN slice encountered"
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0.0, 0.0, 0.0, 0.0]",
+        "last": "[1.0, 0.0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmin-7",
+      "api": "nanmin",
+      "call": "np.nanmin([1, 2, np.nan, -np.inf])",
+      "expected": "-inf",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, 2.0, nan, -inf]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "-inf",
+        "last": "-inf",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "invalid",
+        "reason": "All-NaN slice encountered"
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0.0, 0.0, 0.0, -inf]",
+        "last": "[-inf, 0.0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmean-3",
+      "api": "nanmean",
+      "call": "np.nanmean(a)",
+      "expected": "2.6666666666666665",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 4.0]",
+        "last": "[1.0, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmean-4",
+      "api": "nanmean",
+      "call": "np.nanmean(a, axis=0)",
+      "expected": "array([2.,  4.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 4.0]",
+        "last": "[1.0, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmean-5",
+      "api": "nanmean",
+      "call": "np.nanmean(a, axis=1)",
+      "expected": "array([1.,  3.5]) # may vary",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[2.0, 4.0]",
+        "last": "[1.0, 3.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmedian-6",
+      "api": "nanmedian",
+      "call": "np.nanmedian(a)",
+      "expected": "3.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmedian-7",
+      "api": "nanmedian",
+      "call": "np.nanmedian(a, axis=0)",
+      "expected": "array([6.5, 2. , 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanmedian-10",
+      "api": "nanmedian",
+      "call": "np.nanmedian(b, axis=1, overwrite_input=True)",
+      "expected": "array([7.,  2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanmedian-13",
+      "api": "nanmedian",
+      "call": "np.nanmedian(b, axis=None, overwrite_input=True)",
+      "expected": "3.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanprod-2",
+      "api": "nanprod",
+      "call": "np.nanprod(1)",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "1",
+      "shape": [],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "nanprod-3",
+      "api": "nanprod",
+      "call": "np.nanprod([1])",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1",
+        "last": "1",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[1]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanprod-4",
+      "api": "nanprod",
+      "call": "np.nanprod([1, np.nan])",
+      "expected": "1.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1.0",
+        "last": "1.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "hidden",
+        "first": "[1.0, 1.0]",
+        "last": "[1.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[0.0, 0.0]",
+        "last": "[1.0, 0.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanprod-6",
+      "api": "nanprod",
+      "call": "np.nanprod(a)",
+      "expected": "6.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 2.0]",
+        "last": "[2.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanprod-7",
+      "api": "nanprod",
+      "call": "np.nanprod(a, axis=0)",
+      "expected": "array([3., 2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[3.0, 2.0]",
+        "last": "[2.0, 3.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanstd-3",
+      "api": "nanstd",
+      "call": "np.nanstd(a)",
+      "expected": "1.247219128924647",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanstd-4",
+      "api": "nanstd",
+      "call": "np.nanstd(a, axis=0)",
+      "expected": "array([1., 0.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanstd-5",
+      "api": "nanstd",
+      "call": "np.nanstd(a, axis=1)",
+      "expected": "array([0.,  0.5]) # may vary",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.5]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nansum-2",
+      "api": "nansum",
+      "call": "np.nansum(1)",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "1",
+      "shape": [],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "nansum-3",
+      "api": "nansum",
+      "call": "np.nansum([1])",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1",
+        "last": "1",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[2]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nansum-4",
+      "api": "nansum",
+      "call": "np.nansum([1, np.nan])",
+      "expected": "1.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "1.0",
+        "last": "1.0",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[2.0, 0.0]",
+        "last": "[1.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "hidden",
+        "first": "[1.0, 0.0]",
+        "last": "[1.0, 0.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nansum-6",
+      "api": "nansum",
+      "call": "np.nansum(a)",
+      "expected": "3.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 1.0], [1.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[2.0, 1.0]",
+        "last": "[2.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "no_edit": "already multidimensional"
+    },
+    {
+      "id": "nansum-7",
+      "api": "nansum",
+      "call": "np.nansum(a, axis=0)",
+      "expected": "array([2.,  1.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 1.0], [1.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[2.0, 1.0]",
+        "last": "[2.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "no_edit": "already multidimensional"
+    },
+    {
+      "id": "nansum-8",
+      "api": "nansum",
+      "call": "np.nansum([1, np.nan, np.inf])",
+      "expected": "inf",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan, inf]",
+      "shape": [
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "inf",
+        "last": "inf",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[2.0, 0.0, inf]",
+        "last": "[inf, inf]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1.0, 0.0, inf]",
+        "last": "[inf, 0.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nansum-9",
+      "api": "nansum",
+      "call": "np.nansum([1, np.nan, -np.inf])",
+      "expected": "-inf",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan, -inf]",
+      "shape": [
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "-inf",
+        "last": "-inf",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[2.0, 0.0, -inf]",
+        "last": "[-inf, -inf]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[1.0, 0.0, -inf]",
+        "last": "[-inf, 0.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nansum-11",
+      "api": "nansum",
+      "call": "with np.errstate(invalid=\"ignore\"):\n    np.nansum([1, np.nan, np.inf, -np.inf]) # both +/- infinity present",
+      "expected": "np.float64(nan)",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "nanvar-3",
+      "api": "nanvar",
+      "call": "np.nanvar(a)",
+      "expected": "1.5555555555555554",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanvar-4",
+      "api": "nanvar",
+      "call": "np.nanvar(a, axis=0)",
+      "expected": "array([1.,  0.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanvar-5",
+      "api": "nanvar",
+      "call": "np.nanvar(a, axis=1)",
+      "expected": "array([0.,  0.25])  # may vary",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, nan], [3.0, 4.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1.0, 0.0]",
+        "last": "[0.0, 0.25]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmax-4",
+      "api": "nanargmax",
+      "call": "np.nanargmax(a)",
+      "expected": "1",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 0]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmax-5",
+      "api": "nanargmax",
+      "call": "np.nanargmax(a, axis=0)",
+      "expected": "array([1, 0])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 0]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmax-6",
+      "api": "nanargmax",
+      "call": "np.nanargmax(a, axis=1)",
+      "expected": "array([1, 1])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 0]",
+        "last": "[1, 1]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmin-4",
+      "api": "nanargmin",
+      "call": "np.nanargmin(a)",
+      "expected": "2",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 1]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmin-5",
+      "api": "nanargmin",
+      "call": "np.nanargmin(a, axis=0)",
+      "expected": "array([1, 1])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 1]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanargmin-6",
+      "api": "nanargmin",
+      "call": "np.nanargmin(a, axis=1)",
+      "expected": "array([1, 0])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[nan, 4.0], [2.0, 3.0]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[1, 1]",
+        "last": "[1, 0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumprod-3",
+      "api": "cumprod",
+      "call": "np.cumprod(a) # intermediate results 1, 1*2\n              # total product 1*2*3 = 6",
+      "expected": "array([1, 2, 6])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1, 2, 3]",
+      "shape": [
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1, 2, 6]",
+        "last": "[1, 2, 6]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [1, 4, 9]]",
+        "last": "[[1, 2, 6], [1, 2, 6]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [0, 0, 0]]",
+        "last": "[[1, 2, 6], [0, 0, 0]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumprod-5",
+      "api": "cumprod",
+      "call": "np.cumprod(a, dtype=float) # specify type of output",
+      "expected": "array([   1.,    2.,    6.,   24.,  120.,  720.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0, 3.0], [4.0, 10.0, 18.0]]",
+        "last": "[[1.0, 2.0, 6.0], [4.0, 20.0, 120.0]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumprod-6",
+      "api": "cumprod",
+      "call": "np.cumprod(a, axis=0)",
+      "expected": "array([[ 1,  2,  3],\n       [ 4, 10, 18]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [4, 10, 18]]",
+        "last": "[[1, 2, 6], [4, 20, 120]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumprod-7",
+      "api": "cumprod",
+      "call": "np.cumprod(a,axis=1)",
+      "expected": "array([[  1,   2,   6],\n       [  4,  20, 120]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [4, 10, 18]]",
+        "last": "[[1, 2, 6], [4, 20, 120]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumsum-4",
+      "api": "cumsum",
+      "call": "np.cumsum(a)",
+      "expected": "array([ 1,  3,  6, 10, 15, 21])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [5, 7, 9]]",
+        "last": "[[1, 3, 6], [4, 9, 15]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumsum-5",
+      "api": "cumsum",
+      "call": "np.cumsum(a, dtype=float)     # specifies type of output value(s)",
+      "expected": "array([  1.,   3.,   6.,  10.,  15.,  21.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0, 3.0], [5.0, 7.0, 9.0]]",
+        "last": "[[1.0, 3.0, 6.0], [4.0, 9.0, 15.0]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumsum-6",
+      "api": "cumsum",
+      "call": "np.cumsum(a,axis=0)      # sum over rows for each of the 3 columns",
+      "expected": "array([[1, 2, 3],\n       [5, 7, 9]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [5, 7, 9]]",
+        "last": "[[1, 3, 6], [4, 9, 15]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cumsum-7",
+      "api": "cumsum",
+      "call": "np.cumsum(a,axis=1)      # sum over columns for each of the 2 rows",
+      "expected": "array([[ 1,  3,  6],\n       [ 4,  9, 15]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1, 2, 3], [4, 5, 6]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1, 2, 3], [5, 7, 9]]",
+        "last": "[[1, 3, 6], [4, 9, 15]]",
+        "shapes": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumsum-2",
+      "api": "nancumsum",
+      "call": "np.nancumsum(1)",
+      "expected": "array([1])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "1",
+      "shape": [],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "nancumsum-3",
+      "api": "nancumsum",
+      "call": "np.nancumsum([1])",
+      "expected": "array([1])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1]",
+        "last": "[1]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[[1], [2]]",
+        "last": "[[1], [1]]",
+        "shapes": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[[1], [1]]",
+        "last": "[[1], [0]]",
+        "shapes": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumsum-4",
+      "api": "nancumsum",
+      "call": "np.nancumsum([1, np.nan])",
+      "expected": "array([1.,  1.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1.0, 1.0]",
+        "last": "[1.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "repeat": {
+        "kind": "values",
+        "first": "[[1.0, 0.0], [2.0, 0.0]]",
+        "last": "[[1.0, 1.0], [1.0, 1.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "values",
+        "first": "[[1.0, 0.0], [1.0, 0.0]]",
+        "last": "[[1.0, 1.0], [0.0, 0.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumsum-6",
+      "api": "nancumsum",
+      "call": "np.nancumsum(a)",
+      "expected": "array([1.,  3.,  6.,  6.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [4.0, 2.0]]",
+        "last": "[[1.0, 3.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumsum-7",
+      "api": "nancumsum",
+      "call": "np.nancumsum(a, axis=0)",
+      "expected": "array([[1.,  2.],\n       [4.,  2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [4.0, 2.0]]",
+        "last": "[[1.0, 3.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumsum-8",
+      "api": "nancumsum",
+      "call": "np.nancumsum(a, axis=1)",
+      "expected": "array([[1.,  3.],\n       [3.,  3.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [4.0, 2.0]]",
+        "last": "[[1.0, 3.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumprod-2",
+      "api": "nancumprod",
+      "call": "np.nancumprod(1)",
+      "expected": "array([1])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "1",
+      "shape": [],
+      "checked": true,
+      "skip": "empty or scalar input"
+    },
+    {
+      "id": "nancumprod-3",
+      "api": "nancumprod",
+      "call": "np.nancumprod([1])",
+      "expected": "array([1])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1]",
+      "shape": [
+        1
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1]",
+        "last": "[1]",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "repeat": {
+        "kind": "hidden",
+        "first": "[[1], [1]]",
+        "last": "[[1], [1]]",
+        "shapes": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "hidden",
+        "first": "[[1], [0]]",
+        "last": "[[1], [0]]",
+        "shapes": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumprod-4",
+      "api": "nancumprod",
+      "call": "np.nancumprod([1, np.nan])",
+      "expected": "array([1.,  1.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1.0, nan]",
+      "shape": [
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "[1.0, 1.0]",
+        "last": "[1.0, 1.0]",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "repeat": {
+        "kind": "hidden",
+        "first": "[[1.0, 1.0], [1.0, 1.0]]",
+        "last": "[[1.0, 1.0], [1.0, 1.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "hidden",
+        "first": "[[1.0, 1.0], [0.0, 0.0]]",
+        "last": "[[1.0, 1.0], [0.0, 0.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumprod-6",
+      "api": "nancumprod",
+      "call": "np.nancumprod(a)",
+      "expected": "array([1.,  2.,  6.,  6.])",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [3.0, 2.0]]",
+        "last": "[[1.0, 2.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumprod-7",
+      "api": "nancumprod",
+      "call": "np.nancumprod(a, axis=0)",
+      "expected": "array([[1.,  2.],\n       [3.,  2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [3.0, 2.0]]",
+        "last": "[[1.0, 2.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nancumprod-8",
+      "api": "nancumprod",
+      "call": "np.nancumprod(a, axis=1)",
+      "expected": "array([[1.,  2.],\n       [3.,  3.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[1.0, 2.0], [3.0, nan]]",
+      "shape": [
+        2,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "values",
+        "first": "[[1.0, 2.0], [3.0, 2.0]]",
+        "last": "[[1.0, 2.0], [3.0, 3.0]]",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "percentile-4",
+      "api": "percentile",
+      "call": "np.percentile(a, 50)",
+      "expected": "3.5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "percentile-5",
+      "api": "percentile",
+      "call": "np.percentile(a, 50, axis=0)",
+      "expected": "array([6.5, 4.5, 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "percentile-6",
+      "api": "percentile",
+      "call": "np.percentile(a, 50, axis=1)",
+      "expected": "array([7.,  2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "percentile-7",
+      "api": "percentile",
+      "call": "np.percentile(a, 50, axis=1, keepdims=True)",
+      "expected": "array([[7.],\n       [2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[6.5, 4.5, 2.5]]",
+        "last": "[[7.0], [2.0]]",
+        "shapes": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "percentile-8",
+      "api": "percentile",
+      "call": "m = np.percentile(a, 50, axis=0)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "percentile-10",
+      "api": "percentile",
+      "call": "np.percentile(a, 50, axis=0, out=out)",
+      "expected": "array([6.5, 4.5, 2.5])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "percentile-13",
+      "api": "percentile",
+      "call": "np.percentile(b, 50, axis=1, overwrite_input=True)",
+      "expected": "array([7.,  2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "quantile-4",
+      "api": "quantile",
+      "call": "np.quantile(a, 0.5)",
+      "expected": "3.5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quantile-5",
+      "api": "quantile",
+      "call": "np.quantile(a, 0.5, axis=0)",
+      "expected": "array([6.5, 4.5, 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quantile-6",
+      "api": "quantile",
+      "call": "np.quantile(a, 0.5, axis=1)",
+      "expected": "array([7.,  2.])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 4.5, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quantile-7",
+      "api": "quantile",
+      "call": "np.quantile(a, 0.5, axis=1, keepdims=True)",
+      "expected": "array([[7.],\n       [2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10, 7, 4], [3, 2, 1]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[6.5, 4.5, 2.5]]",
+        "last": "[[7.0], [2.0]]",
+        "shapes": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quantile-8",
+      "api": "quantile",
+      "call": "m = np.quantile(a, 0.5, axis=0)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "quantile-10",
+      "api": "quantile",
+      "call": "np.quantile(a, 0.5, axis=0, out=out)",
+      "expected": "array([6.5, 4.5, 2.5])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "quantile-13",
+      "api": "quantile",
+      "call": "np.quantile(b, 0.5, axis=1, overwrite_input=True)",
+      "expected": "array([7.,  2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanpercentile-6",
+      "api": "nanpercentile",
+      "call": "np.nanpercentile(a, 50)",
+      "expected": "3.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanpercentile-7",
+      "api": "nanpercentile",
+      "call": "np.nanpercentile(a, 50, axis=0)",
+      "expected": "array([6.5, 2. , 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanpercentile-8",
+      "api": "nanpercentile",
+      "call": "np.nanpercentile(a, 50, axis=1, keepdims=True)",
+      "expected": "array([[7.],\n       [2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[6.5, 2.0, 2.5]]",
+        "last": "[[7.0], [2.0]]",
+        "shapes": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanpercentile-9",
+      "api": "nanpercentile",
+      "call": "m = np.nanpercentile(a, 50, axis=0)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "nanpercentile-11",
+      "api": "nanpercentile",
+      "call": "np.nanpercentile(a, 50, axis=0, out=out)",
+      "expected": "array([6.5, 2. , 2.5])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanpercentile-14",
+      "api": "nanpercentile",
+      "call": "np.nanpercentile(b, 50, axis=1, overwrite_input=True)",
+      "expected": "array([7., 2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanquantile-6",
+      "api": "nanquantile",
+      "call": "np.nanquantile(a, 0.5)",
+      "expected": "3.0",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanquantile-7",
+      "api": "nanquantile",
+      "call": "np.nanquantile(a, 0.5, axis=0)",
+      "expected": "array([6.5, 2. , 2.5])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[6.5, 2.0, 2.5]",
+        "last": "[7.0, 2.0]",
+        "shapes": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanquantile-8",
+      "api": "nanquantile",
+      "call": "np.nanquantile(a, 0.5, axis=1, keepdims=True)",
+      "expected": "array([[7.],\n       [2.]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]",
+      "shape": [
+        2,
+        3
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[6.5, 2.0, 2.5]]",
+        "last": "[[7.0], [2.0]]",
+        "shapes": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nanquantile-9",
+      "api": "nanquantile",
+      "call": "m = np.nanquantile(a, 0.5, axis=0)",
+      "expected": "",
+      "verified": false,
+      "skip": "assignment or statement"
+    },
+    {
+      "id": "nanquantile-11",
+      "api": "nanquantile",
+      "call": "np.nanquantile(a, 0.5, axis=0, out=out)",
+      "expected": "array([6.5, 2. , 2.5])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "nanquantile-14",
+      "api": "nanquantile",
+      "call": "np.nanquantile(b, 0.5, axis=1, overwrite_input=True)",
+      "expected": "array([7., 2.])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "average-4",
+      "api": "average",
+      "call": "np.average(data)",
+      "expected": "2.5",
+      "verified": true,
+      "explicit_axis": false,
+      "input": "[1, 2, 3, 4]",
+      "shape": [
+        4
+      ],
+      "checked": true,
+      "base": {
+        "kind": "hidden",
+        "first": "2.5",
+        "last": "2.5",
+        "shapes": [
+          [],
+          []
+        ]
+      },
+      "repeat": {
+        "kind": "length",
+        "first": "[1.0, 2.0, 3.0, 4.0]",
+        "last": "[2.5, 2.5]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "zero": {
+        "kind": "length",
+        "first": "[0.5, 1.0, 1.5, 2.0]",
+        "last": "[2.5, 0.0]",
+        "shapes": [
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "average-5",
+      "api": "average",
+      "call": "np.average(np.arange(1, 11), weights=np.arange(10, 0, -1))",
+      "expected": "4.0",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "average-8",
+      "api": "average",
+      "call": "np.average(data, axis=1, weights=[1./4, 3./4])",
+      "expected": "array([0.75, 2.75, 4.75])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "average-9",
+      "api": "average",
+      "call": "np.average(data, weights=[1./4, 3./4])",
+      "expected": "Traceback (most recent call last):\n    ...\nTypeError: Axis must be specified when shapes of a and weights differ.",
+      "verified": false,
+      "skip": "missing result or expected exception"
+    },
+    {
+      "id": "average-10",
+      "api": "average",
+      "call": "np.average(data, axis=1, keepdims=True)",
+      "expected": "array([[0.5],\n       [2.5],\n       [4.5]])",
+      "verified": true,
+      "explicit_axis": true,
+      "input": "[[0, 1], [2, 3], [4, 5]]",
+      "shape": [
+        3,
+        2
+      ],
+      "checked": true,
+      "base": {
+        "kind": "length",
+        "first": "[[2.0, 3.0]]",
+        "last": "[[0.5], [2.5], [4.5]]",
+        "shapes": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "average-13",
+      "api": "average",
+      "call": "np.average(data, axis=(0, 1), weights=[[1./4, 3./4], [1., 1./2]])",
+      "expected": "array([3.4, 4.4])",
+      "verified": false,
+      "skip": "unsupported option"
+    },
+    {
+      "id": "average-14",
+      "api": "average",
+      "call": "np.average(data, axis=0, weights=[[1./4, 3./4], [1., 1./2]])",
+      "expected": "Traceback (most recent call last):\n    ...\nValueError: Shape of weights must be consistent\nwith shape of a along specified axis.",
+      "verified": false,
+      "skip": "missing result or expected exception"
+    }
+  ]
+}

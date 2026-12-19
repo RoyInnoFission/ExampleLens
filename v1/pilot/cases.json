@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cpython-312-encoding",
+    "source": "https://docs.python.org/3.12/library/json.html",
+    "section": "Encoding basic Python object hierarchies",
+    "origin": "documentation",
+    "target": "sort_keys",
+    "input": {"c": 0, "b": 0, "a": 0},
+    "indent": null
+  },
+  {
+    "id": "cpython-312-formatting",
+    "source": "https://docs.python.org/3.12/library/json.html",
+    "section": "Pretty printing",
+    "origin": "documentation",
+    "target": "indent",
+    "input": {"4": 5, "6": 7},
+    "indent": 4
+  },
+  {
+    "id": "synthetic-sorted",
+    "origin": "synthetic",
+    "target": "sort_keys",
+    "input": {"a": 1, "b": 2},
+    "indent": null
+  }
+]

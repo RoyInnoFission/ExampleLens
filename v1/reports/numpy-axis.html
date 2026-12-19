@@ -1,0 +1,5330 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ExampleLens | Axis study</title><style>
+    *{box-sizing:border-box}body{margin:0 auto;padding:32px 5%;max-width:1080px;color:#172c39;
+    font:16px/1.55 system-ui;background:#fafaf7}small{letter-spacing:.09em;color:#17605b}
+    header{border-top:5px solid #14645d;padding-top:20px}h1{font-size:clamp(32px,5vw,50px);
+    line-height:1.12;margin:14px 0 20px;letter-spacing:-.04em}p{max-width:80ch}
+    section{display:flex;flex-wrap:wrap;gap:10px}article{flex:1 1 180px;background:#e6f1ec;padding:20px}
+    b{display:block;font-size:30px}table{border-collapse:collapse;background:white;width:100%}
+    td,th{text-align:right;padding:10px;border-bottom:1px solid #cadad4}
+    td:first-child,th:first-child{text-align:left}details{border-bottom:1px solid #ccd7d8;padding:11px}
+    summary{cursor:pointer}pre{background:white;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+    select,input{font:inherit;padding:6px;max-width:100%}a{color:#14645d}.wide{overflow:auto}
+    </style></head><body><header><small>EXAMPLELENS / NUMPY 2.2.6 / PYTHON 3.12.10</small>
+    <h1>Does a change of axis show up?</h1>
+    <p>From 197 prompts across 33 functions, we replayed the original call
+    and checked it against the numeric output printed in the documentation wherever possible.</p></header>
+    <section><article>Reference matches<b>143 / 144</b></article>
+    <article>Axis comparisons<b>137 / 197</b></article>
+    <article>No initial difference<b>34 / 137</b></article></section>
+    <h2>One extra row, two ways</h2>
+    <p>On each eligible one-dimensional input, compare axis 0 with axis −1 after appending
+    a copy of the input or an equally long row of zeros. Runtime warnings count as failures.
+    A change in length alone can make outputs easy to tell apart.</p>
+    <div class="wide"><table><tr><th>Input</th><th>Length</th><th>Values*</th>
+    <th>Shape only</th><th>Hidden</th><th>Invalid</th></tr><tr><td>Original</td><td>41</td><td>62</td><td>0</td><td>34</td><td>0</td></tr><tr><td>Append copy</td><td>15</td><td>7</td><td>0</td><td>4</td><td>4</td></tr><tr><td>Append zeros</td><td>19</td><td>8</td><td>0</td><td>3</td><td>0</td></tr></table></div>
+    <p>*Values differ after flattening equal-length outputs. The original row includes all
+    comparable prompts. Each edit row covers only 30 one-dimensional cases.
+    Some prompts reuse inputs. These are exploratory observations, with no test of learner comprehension.</p>
+    <h2>Review the evidence</h2>
+    <p>Skipped prompts include unsupported code, empty and scalar inputs, and reference mismatches.
+    Each entry links to the <a href="https://numpy.org/doc/2.2/reference/">NumPy 2.2 reference</a>
+    for that function. The installed version is the authoritative source for this run.</p>
+    <select id="group" aria-label="Filter calls"><option value="">All prompts</option>
+    <option>compared</option><option>hidden</option><option>edited</option><option>skipped</option>
+    <option>mismatch</option></select> <input id="search" placeholder="Filter by function" aria-label="Function">
+    <span id="amount">197 results</span><details data-group="compared" data-api="all">
+            <summary>all-2 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-2&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;np.all([[True,False],[True,True]])&quot;,
+  &quot;expected&quot;: &quot;False&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[True, False], [True, True]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[True, False]&quot;,
+    &quot;last&quot;: &quot;[False, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="all">
+            <summary>all-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-3&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;np.all([[True,False],[True,True]], axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([ True, False])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[True, False], [True, True]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[True, False]&quot;,
+    &quot;last&quot;: &quot;[False, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="all">
+            <summary>all-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-4&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;np.all([-1, 4, 5])&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[-1, 4, 5]&quot;,
+  &quot;shape&quot;: [
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;True&quot;,
+    &quot;last&quot;: &quot;True&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[True, True, True]&quot;,
+    &quot;last&quot;: &quot;[True, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[False, False, False]&quot;,
+    &quot;last&quot;: &quot;[True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="all">
+            <summary>all-5 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-5&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;np.all([1.0, np.nan])&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;True&quot;,
+    &quot;last&quot;: &quot;True&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[True, True]&quot;,
+    &quot;last&quot;: &quot;[True, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[False, False]&quot;,
+    &quot;last&quot;: &quot;[True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="all">
+            <summary>all-6 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-6&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;np.all([[True, True], [False, True]], where=[[True], [False]])&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="all">
+            <summary>all-8 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.all.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;all-8&quot;,
+  &quot;api&quot;: &quot;all&quot;,
+  &quot;call&quot;: &quot;z=np.all([-1, 4, 5], out=o)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared hidden" data-api="any">
+            <summary>any-2 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-2&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any([[True, False], [True, True]])&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[True, False], [True, True]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[True, True]&quot;,
+    &quot;last&quot;: &quot;[True, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;no_edit&quot;: &quot;already multidimensional&quot;
+}</pre></details><details data-group="compared" data-api="any">
+            <summary>any-3 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-3&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any([[True,  False, True ],\n        [False, False, False]], axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([ True, False, True])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[True, False, True], [False, False, False]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[True, False, True]&quot;,
+    &quot;last&quot;: &quot;[True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="any">
+            <summary>any-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-4&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any([-1, 0, 5])&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[-1, 0, 5]&quot;,
+  &quot;shape&quot;: [
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;True&quot;,
+    &quot;last&quot;: &quot;True&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[True, False, True]&quot;,
+    &quot;last&quot;: &quot;[True, True]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[True, False, True]&quot;,
+    &quot;last&quot;: &quot;[True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="any">
+            <summary>any-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-5&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any([[np.nan], [np.inf]], axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[ True],\n       [ True]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[nan], [inf]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[True]]&quot;,
+    &quot;last&quot;: &quot;[[True], [True]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="any">
+            <summary>any-6 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-6&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any([[True, False], [False, False]], where=[[False], [True]])&quot;,
+  &quot;expected&quot;: &quot;False&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="any">
+            <summary>any-8 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-8&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([ True, False,  True])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 0, 0], [0, 0, 1], [0, 0, 0]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[True, False, True]&quot;,
+    &quot;last&quot;: &quot;[True, True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="any">
+            <summary>any-9 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-9&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;np.any(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([ True,  True, False])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 0, 0], [0, 0, 1], [0, 0, 0]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[True, False, True]&quot;,
+    &quot;last&quot;: &quot;[True, True, False]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="any">
+            <summary>any-11 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.any.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;any-11&quot;,
+  &quot;api&quot;: &quot;any&quot;,
+  &quot;call&quot;: &quot;z=np.any([-1, 4, 5], out=o)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared" data-api="argmax">
+            <summary>argmax-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-4&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;np.argmax(a)&quot;,
+  &quot;expected&quot;: &quot;5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="argmax">
+            <summary>argmax-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-5&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;np.argmax(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1, 1, 1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="argmax">
+            <summary>argmax-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-6&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;np.argmax(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([2, 2])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="argmax">
+            <summary>argmax-7 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-7&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;ind = np.unravel_index(np.argmax(a, axis=None), a.shape)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="argmax">
+            <summary>argmax-13 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-13&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;np.argmax(b)  # Only the first occurrence is returned.&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[0, 5, 2, 3, 4, 5]&quot;,
+  &quot;shape&quot;: [
+    6
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1&quot;,
+    &quot;last&quot;: &quot;1&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0, 0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        6
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0, 0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        6
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="argmax">
+            <summary>argmax-15 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-15&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;index_array = np.argmax(x, axis=-1)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="argmax">
+            <summary>argmax-19 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmax-19&quot;,
+  &quot;api&quot;: &quot;argmax&quot;,
+  &quot;call&quot;: &quot;res = np.argmax(x, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared" data-api="argmin">
+            <summary>argmin-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-4&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;np.argmin(a)&quot;,
+  &quot;expected&quot;: &quot;0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[0, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="argmin">
+            <summary>argmin-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-5&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;np.argmin(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([0, 0, 0])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[0, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="argmin">
+            <summary>argmin-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-6&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;np.argmin(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([0, 0])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 11, 12], [13, 14, 15]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[0, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="argmin">
+            <summary>argmin-7 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-7&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;ind = np.unravel_index(np.argmin(a, axis=None), a.shape)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="argmin">
+            <summary>argmin-13 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-13&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;np.argmin(b)  # Only the first occurrence is returned.&quot;,
+  &quot;expected&quot;: &quot;0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[10, 11, 12, 13, 10, 15]&quot;,
+  &quot;shape&quot;: [
+    6
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;0&quot;,
+    &quot;last&quot;: &quot;0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0, 0, 0, 0]&quot;,
+    &quot;last&quot;: &quot;[0, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        6
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 1, 1, 1, 1]&quot;,
+    &quot;last&quot;: &quot;[0, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        6
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="argmin">
+            <summary>argmin-15 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-15&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;index_array = np.argmin(x, axis=-1)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="argmin">
+            <summary>argmin-19 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.argmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;argmin-19&quot;,
+  &quot;api&quot;: &quot;argmin&quot;,
+  &quot;call&quot;: &quot;res = np.argmin(x, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared" data-api="max">
+            <summary>max-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-4&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(a)           # Maximum of the flattened array&quot;,
+  &quot;expected&quot;: &quot;3&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2, 3]&quot;,
+    &quot;last&quot;: &quot;[1, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="max">
+            <summary>max-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-5&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(a, axis=0)   # Maxima along the first axis&quot;,
+  &quot;expected&quot;: &quot;array([2, 3])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2, 3]&quot;,
+    &quot;last&quot;: &quot;[1, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="max">
+            <summary>max-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-6&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(a, axis=1)   # Maxima along the second axis&quot;,
+  &quot;expected&quot;: &quot;array([1, 3])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2, 3]&quot;,
+    &quot;last&quot;: &quot;[1, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="max">
+            <summary>max-7 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-7&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(a, where=[False, True], initial=-1, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([-1,  3])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="max">
+            <summary>max-10 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-10&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(b)&quot;,
+  &quot;expected&quot;: &quot;np.float64(nan)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[0.0, 1.0, nan, 3.0, 4.0]&quot;,
+  &quot;shape&quot;: [
+    5
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;nan&quot;,
+    &quot;last&quot;: &quot;nan&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 1.0, nan, 3.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[nan, nan]&quot;,
+    &quot;shapes&quot;: [
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 1.0, nan, 3.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[nan, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="max">
+            <summary>max-11 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-11&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max(b, where=~np.isnan(b), initial=-1)&quot;,
+  &quot;expected&quot;: &quot;4.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="max">
+            <summary>max-13 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-13&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max([[-50], [10]], axis=-1, initial=0)&quot;,
+  &quot;expected&quot;: &quot;array([ 0, 10])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[-50], [10]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[10]&quot;,
+    &quot;last&quot;: &quot;[0, 10]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="max">
+            <summary>max-14 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.max.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;max-14&quot;,
+  &quot;api&quot;: &quot;max&quot;,
+  &quot;call&quot;: &quot;np.max([5], initial=6)&quot;,
+  &quot;expected&quot;: &quot;6&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[5]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;6&quot;,
+    &quot;last&quot;: &quot;6&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6]&quot;,
+    &quot;last&quot;: &quot;[6, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6]&quot;,
+    &quot;last&quot;: &quot;[6, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="min">
+            <summary>min-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-4&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(a)           # Minimum of the flattened array&quot;,
+  &quot;expected&quot;: &quot;0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 1]&quot;,
+    &quot;last&quot;: &quot;[0, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="min">
+            <summary>min-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-5&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(a, axis=0)   # Minima along the first axis&quot;,
+  &quot;expected&quot;: &quot;array([0, 1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 1]&quot;,
+    &quot;last&quot;: &quot;[0, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="min">
+            <summary>min-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-6&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(a, axis=1)   # Minima along the second axis&quot;,
+  &quot;expected&quot;: &quot;array([0, 2])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 1]&quot;,
+    &quot;last&quot;: &quot;[0, 2]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="min">
+            <summary>min-7 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-7&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(a, where=[False, True], initial=10, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([10,  1])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="min">
+            <summary>min-10 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-10&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(b)&quot;,
+  &quot;expected&quot;: &quot;np.float64(nan)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[0.0, 1.0, nan, 3.0, 4.0]&quot;,
+  &quot;shape&quot;: [
+    5
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;nan&quot;,
+    &quot;last&quot;: &quot;nan&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 1.0, nan, 3.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[nan, nan]&quot;,
+    &quot;shapes&quot;: [
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 0.0, nan, 0.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[nan, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="min">
+            <summary>min-11 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-11&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min(b, where=~np.isnan(b), initial=10)&quot;,
+  &quot;expected&quot;: &quot;0.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="min">
+            <summary>min-13 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-13&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min([[-50], [10]], axis=-1, initial=0)&quot;,
+  &quot;expected&quot;: &quot;array([-50,   0])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[-50], [10]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[-50]&quot;,
+    &quot;last&quot;: &quot;[-50, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="min">
+            <summary>min-14 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.min.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;min-14&quot;,
+  &quot;api&quot;: &quot;min&quot;,
+  &quot;call&quot;: &quot;np.min([6], initial=5)&quot;,
+  &quot;expected&quot;: &quot;5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[6]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;5&quot;,
+    &quot;last&quot;: &quot;5&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[5]&quot;,
+    &quot;last&quot;: &quot;[5, 5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0]&quot;,
+    &quot;last&quot;: &quot;[5, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="mean">
+            <summary>mean-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-3&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a)&quot;,
+  &quot;expected&quot;: &quot;2.5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;last&quot;: &quot;[1.5, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="mean">
+            <summary>mean-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-4&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([2., 3.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;last&quot;: &quot;[1.5, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="mean">
+            <summary>mean-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-5&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1.5, 3.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;last&quot;: &quot;[1.5, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="mean">
+            <summary>mean-9 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-9&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a)&quot;,
+  &quot;expected&quot;: &quot;np.float32(0.54999924)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="skipped" data-api="mean">
+            <summary>mean-10 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-10&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a, dtype=np.float64)&quot;,
+  &quot;expected&quot;: &quot;0.55000000074505806 # may vary&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="skipped" data-api="mean">
+            <summary>mean-12 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-12&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(b)&quot;,
+  &quot;expected&quot;: &quot;np.timedelta64(2,&#x27;D&#x27;)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="compared" data-api="mean">
+            <summary>mean-14 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-14&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a)&quot;,
+  &quot;expected&quot;: &quot;12.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[5, 9, 13], [14, 10, 12], [11, 15, 19]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[10.0, 11.333333333333334, 14.666666666666666]&quot;,
+    &quot;last&quot;: &quot;[9.0, 12.0, 15.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="mean">
+            <summary>mean-15 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.mean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;mean-15&quot;,
+  &quot;api&quot;: &quot;mean&quot;,
+  &quot;call&quot;: &quot;np.mean(a, where=[[True], [False], [False]])&quot;,
+  &quot;expected&quot;: &quot;9.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="median">
+            <summary>median-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-4&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(a)&quot;,
+  &quot;expected&quot;: &quot;np.float64(3.5)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="median">
+            <summary>median-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-5&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 4.5, 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="median">
+            <summary>median-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-6&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="median">
+            <summary>median-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-7&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(a, axis=(0, 1))&quot;,
+  &quot;expected&quot;: &quot;np.float64(3.5)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="median">
+            <summary>median-8 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-8&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;m = np.median(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="median">
+            <summary>median-10 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-10&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(a, axis=0, out=m)&quot;,
+  &quot;expected&quot;: &quot;array([6.5,  4.5,  2.5])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="median">
+            <summary>median-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-13&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(b, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="median">
+            <summary>median-16 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.median.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;median-16&quot;,
+  &quot;api&quot;: &quot;median&quot;,
+  &quot;call&quot;: &quot;np.median(b, axis=None, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;np.float64(3.5)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="ptp">
+            <summary>ptp-3 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.ptp.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;ptp-3&quot;,
+  &quot;api&quot;: &quot;ptp&quot;,
+  &quot;call&quot;: &quot;np.ptp(x, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([8, 6])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[4, 9, 2, 10], [6, 9, 7, 12]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2, 0, 5, 2]&quot;,
+    &quot;last&quot;: &quot;[8, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="ptp">
+            <summary>ptp-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.ptp.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;ptp-4&quot;,
+  &quot;api&quot;: &quot;ptp&quot;,
+  &quot;call&quot;: &quot;np.ptp(x, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([2, 0, 5, 2])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[4, 9, 2, 10], [6, 9, 7, 12]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2, 0, 5, 2]&quot;,
+    &quot;last&quot;: &quot;[8, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="ptp">
+            <summary>ptp-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.ptp.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;ptp-5&quot;,
+  &quot;api&quot;: &quot;ptp&quot;,
+  &quot;call&quot;: &quot;np.ptp(x)&quot;,
+  &quot;expected&quot;: &quot;10&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[4, 9, 2, 10], [6, 9, 7, 12]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2, 0, 5, 2]&quot;,
+    &quot;last&quot;: &quot;[8, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="ptp">
+            <summary>ptp-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.ptp.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;ptp-7&quot;,
+  &quot;api&quot;: &quot;ptp&quot;,
+  &quot;call&quot;: &quot;np.ptp(y, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([ 126,  127, -128, -127], dtype=int8)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 127], [0, 127], [-1, 127], [-2, 127]]&quot;,
+  &quot;shape&quot;: [
+    4,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[3, 0]&quot;,
+    &quot;last&quot;: &quot;[126, 127, -128, -127]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        4
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="ptp">
+            <summary>ptp-8 · nested call</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.ptp.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;ptp-8&quot;,
+  &quot;api&quot;: &quot;ptp&quot;,
+  &quot;call&quot;: &quot;np.ptp(y, axis=1).view(np.uint8)&quot;,
+  &quot;expected&quot;: &quot;array([126, 127, 128, 129], dtype=uint8)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;nested call&quot;
+}</pre></details><details data-group="compared" data-api="std">
+            <summary>std-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-3&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a)&quot;,
+  &quot;expected&quot;: &quot;1.1180339887498949 # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.5, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="std">
+            <summary>std-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-4&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  1.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.5, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="std">
+            <summary>std-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-5&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([0.5,  0.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.5, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="std">
+            <summary>std-9 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-9&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a)&quot;,
+  &quot;expected&quot;: &quot;np.float32(0.45000005)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="skipped" data-api="std">
+            <summary>std-10 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-10&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a, dtype=np.float64)&quot;,
+  &quot;expected&quot;: &quot;0.44999999925494177 # may vary&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="compared" data-api="std">
+            <summary>std-12 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-12&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a)&quot;,
+  &quot;expected&quot;: &quot;2.614064523559687 # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[14, 8, 11, 10], [7, 9, 10, 11], [10, 15, 5, 10]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2.8674417556808756, 3.0912061651652345, 2.6246692913372702, 0.4714045207910317]&quot;,
+    &quot;last&quot;: &quot;[2.165063509461097, 1.479019945774904, 3.5355339059327378]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="std">
+            <summary>std-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.std.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;std-13&quot;,
+  &quot;api&quot;: &quot;std&quot;,
+  &quot;call&quot;: &quot;np.std(a, where=[[True], [True], [False]])&quot;,
+  &quot;expected&quot;: &quot;2.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="var">
+            <summary>var-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-3&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a)&quot;,
+  &quot;expected&quot;: &quot;1.25&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.25, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="var">
+            <summary>var-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-4&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  1.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.25, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="var">
+            <summary>var-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-5&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([0.25,  0.25])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2], [3, 4]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[0.25, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="var">
+            <summary>var-9 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-9&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a)&quot;,
+  &quot;expected&quot;: &quot;np.float32(0.20250003)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="skipped" data-api="var">
+            <summary>var-10 · unsupported numeric expression</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-10&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a, dtype=np.float64)&quot;,
+  &quot;expected&quot;: &quot;0.20249999932944759 # may vary&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported numeric expression&quot;
+}</pre></details><details data-group="compared" data-api="var">
+            <summary>var-13 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-13&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a)&quot;,
+  &quot;expected&quot;: &quot;6.833333333333333 # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[14, 8, 11, 10], [7, 9, 10, 11], [10, 15, 5, 10]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[8.222222222222221, 9.555555555555555, 6.888888888888888, 0.2222222222222222]&quot;,
+    &quot;last&quot;: &quot;[4.6875, 2.1875, 12.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="var">
+            <summary>var-14 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.var.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;var-14&quot;,
+  &quot;api&quot;: &quot;var&quot;,
+  &quot;call&quot;: &quot;np.var(a, where=[[True], [True], [False]])&quot;,
+  &quot;expected&quot;: &quot;4.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="sum">
+            <summary>sum-1 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-1&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([])&quot;,
+  &quot;expected&quot;: &quot;0.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[]&quot;,
+  &quot;shape&quot;: [
+    0
+  ],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="sum">
+            <summary>sum-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-3&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([0.5, 1.5])&quot;,
+  &quot;expected&quot;: &quot;2.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[0.5, 1.5]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;2.0&quot;,
+    &quot;last&quot;: &quot;2.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 3.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0.5, 1.5]&quot;,
+    &quot;last&quot;: &quot;[2.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="sum">
+            <summary>sum-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-4&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([0.5, 0.7, 0.2, 1.5], dtype=np.int32)&quot;,
+  &quot;expected&quot;: &quot;np.int32(1)&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[0.5, 0.7, 0.2, 1.5]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1&quot;,
+    &quot;last&quot;: &quot;1&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0, 2]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0, 0, 0, 1]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="sum">
+            <summary>sum-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-5&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([[0, 1], [0, 5]])&quot;,
+  &quot;expected&quot;: &quot;6&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[0, 1], [0, 5]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 6]&quot;,
+    &quot;last&quot;: &quot;[1, 5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="sum">
+            <summary>sum-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-6&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([[0, 1], [0, 5]], axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([0, 6])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [0, 5]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 6]&quot;,
+    &quot;last&quot;: &quot;[1, 5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="sum">
+            <summary>sum-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-7&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([[0, 1], [0, 5]], axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1, 5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [0, 5]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 6]&quot;,
+    &quot;last&quot;: &quot;[1, 5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="sum">
+            <summary>sum-8 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-8&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([[0, 1], [np.nan, 5]], where=[False, True], axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1., 5.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="sum">
+            <summary>sum-10 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.sum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;sum-10&quot;,
+  &quot;api&quot;: &quot;sum&quot;,
+  &quot;call&quot;: &quot;np.sum([10], initial=5)&quot;,
+  &quot;expected&quot;: &quot;15&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[10]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;15&quot;,
+    &quot;last&quot;: &quot;15&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[25]&quot;,
+    &quot;last&quot;: &quot;[15, 15]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[15]&quot;,
+    &quot;last&quot;: &quot;[15, 5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped mismatch" data-api="prod">
+            <summary>prod-2 · reference mismatch</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-2&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(x)&quot;,
+  &quot;expected&quot;: &quot;16 # may vary&quot;,
+  &quot;verified&quot;: false,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[536870910, 536870910, 536870910, 536870910]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;observed&quot;: &quot;6917529010461212688&quot;,
+  &quot;skip&quot;: &quot;reference mismatch&quot;
+}</pre></details><details data-group="skipped" data-api="prod">
+            <summary>prod-3 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-3&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod([])&quot;,
+  &quot;expected&quot;: &quot;1.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[]&quot;,
+  &quot;shape&quot;: [
+    0
+  ],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="prod">
+            <summary>prod-5 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-5&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod([1.,2.])&quot;,
+  &quot;expected&quot;: &quot;2.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, 2.0]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;2.0&quot;,
+    &quot;last&quot;: &quot;2.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="prod">
+            <summary>prod-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-7&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(a)&quot;,
+  &quot;expected&quot;: &quot;24.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 8.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 12.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="prod">
+            <summary>prod-8 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-8&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([  2.,  12.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 8.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 12.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="prod">
+            <summary>prod-9 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-9&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([3., 8.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 8.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 12.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="prod">
+            <summary>prod-10 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-10&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod([1., np.nan, 3.], where=[True, False, True])&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="prod">
+            <summary>prod-12 · nested call</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-12&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(x).dtype == np.uint&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;nested call&quot;
+}</pre></details><details data-group="skipped" data-api="prod">
+            <summary>prod-14 · nested call</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-14&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod(x).dtype == int&quot;,
+  &quot;expected&quot;: &quot;True&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;nested call&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="prod">
+            <summary>prod-15 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.prod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;prod-15&quot;,
+  &quot;api&quot;: &quot;prod&quot;,
+  &quot;call&quot;: &quot;np.prod([1, 2], initial=5)&quot;,
+  &quot;expected&quot;: &quot;10&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1, 2]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;10&quot;,
+    &quot;last&quot;: &quot;10&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[5, 20]&quot;,
+    &quot;last&quot;: &quot;[10, 10]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0, 0]&quot;,
+    &quot;last&quot;: &quot;[10, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden" data-api="count_nonzero">
+            <summary>count_nonzero-2 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.count_nonzero.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;count_nonzero-2&quot;,
+  &quot;api&quot;: &quot;count_nonzero&quot;,
+  &quot;call&quot;: &quot;np.count_nonzero(np.eye(4))&quot;,
+  &quot;expected&quot;: &quot;4&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    4,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1, 1, 1, 1]&quot;,
+    &quot;last&quot;: &quot;[1, 1, 1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  &quot;no_edit&quot;: &quot;already multidimensional&quot;
+}</pre></details><details data-group="compared" data-api="count_nonzero">
+            <summary>count_nonzero-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.count_nonzero.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;count_nonzero-4&quot;,
+  &quot;api&quot;: &quot;count_nonzero&quot;,
+  &quot;call&quot;: &quot;np.count_nonzero(a)&quot;,
+  &quot;expected&quot;: &quot;5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[0, 1, 7, 0], [3, 0, 2, 19]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 2, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="count_nonzero">
+            <summary>count_nonzero-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.count_nonzero.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;count_nonzero-5&quot;,
+  &quot;api&quot;: &quot;count_nonzero&quot;,
+  &quot;call&quot;: &quot;np.count_nonzero(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1, 1, 2, 1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1, 7, 0], [3, 0, 2, 19]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 2, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="count_nonzero">
+            <summary>count_nonzero-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.count_nonzero.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;count_nonzero-6&quot;,
+  &quot;api&quot;: &quot;count_nonzero&quot;,
+  &quot;call&quot;: &quot;np.count_nonzero(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([2, 3])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1, 7, 0], [3, 0, 2, 19]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1, 1, 2, 1]&quot;,
+    &quot;last&quot;: &quot;[2, 3]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="count_nonzero">
+            <summary>count_nonzero-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.count_nonzero.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;count_nonzero-7&quot;,
+  &quot;api&quot;: &quot;count_nonzero&quot;,
+  &quot;call&quot;: &quot;np.count_nonzero(a, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[2],\n       [3]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1, 7, 0], [3, 0, 2, 19]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[1, 1, 2, 1]]&quot;,
+    &quot;last&quot;: &quot;[[2], [3]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmax">
+            <summary>nanmax-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmax-3&quot;,
+  &quot;api&quot;: &quot;nanmax&quot;,
+  &quot;call&quot;: &quot;np.nanmax(a)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmax">
+            <summary>nanmax-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmax-4&quot;,
+  &quot;api&quot;: &quot;nanmax&quot;,
+  &quot;call&quot;: &quot;np.nanmax(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([3.,  2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmax">
+            <summary>nanmax-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmax-5&quot;,
+  &quot;api&quot;: &quot;nanmax&quot;,
+  &quot;call&quot;: &quot;np.nanmax(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([2.,  3.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nanmax">
+            <summary>nanmax-6 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmax-6&quot;,
+  &quot;api&quot;: &quot;nanmax&quot;,
+  &quot;call&quot;: &quot;np.nanmax([1, 2, np.nan, -np.inf])&quot;,
+  &quot;expected&quot;: &quot;2.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, 2.0, nan, -inf]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;2.0&quot;,
+    &quot;last&quot;: &quot;2.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;invalid&quot;,
+    &quot;reason&quot;: &quot;All-NaN slice encountered&quot;
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0, 0.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nanmax">
+            <summary>nanmax-7 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmax-7&quot;,
+  &quot;api&quot;: &quot;nanmax&quot;,
+  &quot;call&quot;: &quot;np.nanmax([1, 2, np.nan, np.inf])&quot;,
+  &quot;expected&quot;: &quot;inf&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, 2.0, nan, inf]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;inf&quot;,
+    &quot;last&quot;: &quot;inf&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;invalid&quot;,
+    &quot;reason&quot;: &quot;All-NaN slice encountered&quot;
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0, 0.0, inf]&quot;,
+    &quot;last&quot;: &quot;[inf, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmin">
+            <summary>nanmin-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmin-3&quot;,
+  &quot;api&quot;: &quot;nanmin&quot;,
+  &quot;call&quot;: &quot;np.nanmin(a)&quot;,
+  &quot;expected&quot;: &quot;1.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmin">
+            <summary>nanmin-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmin-4&quot;,
+  &quot;api&quot;: &quot;nanmin&quot;,
+  &quot;call&quot;: &quot;np.nanmin(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmin">
+            <summary>nanmin-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmin-5&quot;,
+  &quot;api&quot;: &quot;nanmin&quot;,
+  &quot;call&quot;: &quot;np.nanmin(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  3.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nanmin">
+            <summary>nanmin-6 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmin-6&quot;,
+  &quot;api&quot;: &quot;nanmin&quot;,
+  &quot;call&quot;: &quot;np.nanmin([1, 2, np.nan, np.inf])&quot;,
+  &quot;expected&quot;: &quot;1.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, 2.0, nan, inf]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1.0&quot;,
+    &quot;last&quot;: &quot;1.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;invalid&quot;,
+    &quot;reason&quot;: &quot;All-NaN slice encountered&quot;
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 0.0, 0.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nanmin">
+            <summary>nanmin-7 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmin-7&quot;,
+  &quot;api&quot;: &quot;nanmin&quot;,
+  &quot;call&quot;: &quot;np.nanmin([1, 2, np.nan, -np.inf])&quot;,
+  &quot;expected&quot;: &quot;-inf&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, 2.0, nan, -inf]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;-inf&quot;,
+    &quot;last&quot;: &quot;-inf&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;invalid&quot;,
+    &quot;reason&quot;: &quot;All-NaN slice encountered&quot;
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.0, 0.0, 0.0, -inf]&quot;,
+    &quot;last&quot;: &quot;[-inf, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmean">
+            <summary>nanmean-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmean-3&quot;,
+  &quot;api&quot;: &quot;nanmean&quot;,
+  &quot;call&quot;: &quot;np.nanmean(a)&quot;,
+  &quot;expected&quot;: &quot;2.6666666666666665&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmean">
+            <summary>nanmean-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmean-4&quot;,
+  &quot;api&quot;: &quot;nanmean&quot;,
+  &quot;call&quot;: &quot;np.nanmean(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([2.,  4.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmean">
+            <summary>nanmean-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmean.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmean-5&quot;,
+  &quot;api&quot;: &quot;nanmean&quot;,
+  &quot;call&quot;: &quot;np.nanmean(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  3.5]) # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 3.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmedian">
+            <summary>nanmedian-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmedian.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmedian-6&quot;,
+  &quot;api&quot;: &quot;nanmedian&quot;,
+  &quot;call&quot;: &quot;np.nanmedian(a)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanmedian">
+            <summary>nanmedian-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmedian.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmedian-7&quot;,
+  &quot;api&quot;: &quot;nanmedian&quot;,
+  &quot;call&quot;: &quot;np.nanmedian(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 2. , 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nanmedian">
+            <summary>nanmedian-10 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmedian.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmedian-10&quot;,
+  &quot;api&quot;: &quot;nanmedian&quot;,
+  &quot;call&quot;: &quot;np.nanmedian(b, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="nanmedian">
+            <summary>nanmedian-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanmedian.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanmedian-13&quot;,
+  &quot;api&quot;: &quot;nanmedian&quot;,
+  &quot;call&quot;: &quot;np.nanmedian(b, axis=None, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="nanprod">
+            <summary>nanprod-2 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanprod-2&quot;,
+  &quot;api&quot;: &quot;nanprod&quot;,
+  &quot;call&quot;: &quot;np.nanprod(1)&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;1&quot;,
+  &quot;shape&quot;: [],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="nanprod">
+            <summary>nanprod-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanprod-3&quot;,
+  &quot;api&quot;: &quot;nanprod&quot;,
+  &quot;call&quot;: &quot;np.nanprod([1])&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1&quot;,
+    &quot;last&quot;: &quot;1&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nanprod">
+            <summary>nanprod-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanprod-4&quot;,
+  &quot;api&quot;: &quot;nanprod&quot;,
+  &quot;call&quot;: &quot;np.nanprod([1, np.nan])&quot;,
+  &quot;expected&quot;: &quot;1.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1.0&quot;,
+    &quot;last&quot;: &quot;1.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[0.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanprod">
+            <summary>nanprod-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanprod-6&quot;,
+  &quot;api&quot;: &quot;nanprod&quot;,
+  &quot;call&quot;: &quot;np.nanprod(a)&quot;,
+  &quot;expected&quot;: &quot;6.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanprod">
+            <summary>nanprod-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanprod-7&quot;,
+  &quot;api&quot;: &quot;nanprod&quot;,
+  &quot;call&quot;: &quot;np.nanprod(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([3., 2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[3.0, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 3.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanstd">
+            <summary>nanstd-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanstd.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanstd-3&quot;,
+  &quot;api&quot;: &quot;nanstd&quot;,
+  &quot;call&quot;: &quot;np.nanstd(a)&quot;,
+  &quot;expected&quot;: &quot;1.247219128924647&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanstd">
+            <summary>nanstd-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanstd.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanstd-4&quot;,
+  &quot;api&quot;: &quot;nanstd&quot;,
+  &quot;call&quot;: &quot;np.nanstd(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1., 0.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanstd">
+            <summary>nanstd-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanstd.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanstd-5&quot;,
+  &quot;api&quot;: &quot;nanstd&quot;,
+  &quot;call&quot;: &quot;np.nanstd(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([0.,  0.5]) # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nansum">
+            <summary>nansum-2 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-2&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum(1)&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;1&quot;,
+  &quot;shape&quot;: [],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="nansum">
+            <summary>nansum-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-3&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum([1])&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1&quot;,
+    &quot;last&quot;: &quot;1&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nansum">
+            <summary>nansum-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-4&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum([1, np.nan])&quot;,
+  &quot;expected&quot;: &quot;1.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;1.0&quot;,
+    &quot;last&quot;: &quot;1.0&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[2.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden" data-api="nansum">
+            <summary>nansum-6 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-6&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum(a)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 1.0], [1.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[2.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;no_edit&quot;: &quot;already multidimensional&quot;
+}</pre></details><details data-group="compared hidden" data-api="nansum">
+            <summary>nansum-7 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-7&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([2.,  1.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 1.0], [1.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[2.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[2.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;no_edit&quot;: &quot;already multidimensional&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="nansum">
+            <summary>nansum-8 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-8&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum([1, np.nan, np.inf])&quot;,
+  &quot;expected&quot;: &quot;inf&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan, inf]&quot;,
+  &quot;shape&quot;: [
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;inf&quot;,
+    &quot;last&quot;: &quot;inf&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2.0, 0.0, inf]&quot;,
+    &quot;last&quot;: &quot;[inf, inf]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0, inf]&quot;,
+    &quot;last&quot;: &quot;[inf, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nansum">
+            <summary>nansum-9 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-9&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;np.nansum([1, np.nan, -np.inf])&quot;,
+  &quot;expected&quot;: &quot;-inf&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan, -inf]&quot;,
+  &quot;shape&quot;: [
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;-inf&quot;,
+    &quot;last&quot;: &quot;-inf&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[2.0, 0.0, -inf]&quot;,
+    &quot;last&quot;: &quot;[-inf, -inf]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0, -inf]&quot;,
+    &quot;last&quot;: &quot;[-inf, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nansum">
+            <summary>nansum-11 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nansum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nansum-11&quot;,
+  &quot;api&quot;: &quot;nansum&quot;,
+  &quot;call&quot;: &quot;with np.errstate(invalid=\&quot;ignore\&quot;):\n    np.nansum([1, np.nan, np.inf, -np.inf]) # both +/- infinity present&quot;,
+  &quot;expected&quot;: &quot;np.float64(nan)&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="compared" data-api="nanvar">
+            <summary>nanvar-3 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanvar.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanvar-3&quot;,
+  &quot;api&quot;: &quot;nanvar&quot;,
+  &quot;call&quot;: &quot;np.nanvar(a)&quot;,
+  &quot;expected&quot;: &quot;1.5555555555555554&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanvar">
+            <summary>nanvar-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanvar.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanvar-4&quot;,
+  &quot;api&quot;: &quot;nanvar&quot;,
+  &quot;call&quot;: &quot;np.nanvar(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  0.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanvar">
+            <summary>nanvar-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanvar.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanvar-5&quot;,
+  &quot;api&quot;: &quot;nanvar&quot;,
+  &quot;call&quot;: &quot;np.nanvar(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([0.,  0.25])  # may vary&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, nan], [3.0, 4.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1.0, 0.0]&quot;,
+    &quot;last&quot;: &quot;[0.0, 0.25]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmax">
+            <summary>nanargmax-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmax-4&quot;,
+  &quot;api&quot;: &quot;nanargmax&quot;,
+  &quot;call&quot;: &quot;np.nanargmax(a)&quot;,
+  &quot;expected&quot;: &quot;1&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 0]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmax">
+            <summary>nanargmax-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmax-5&quot;,
+  &quot;api&quot;: &quot;nanargmax&quot;,
+  &quot;call&quot;: &quot;np.nanargmax(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1, 0])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 0]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmax">
+            <summary>nanargmax-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmax.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmax-6&quot;,
+  &quot;api&quot;: &quot;nanargmax&quot;,
+  &quot;call&quot;: &quot;np.nanargmax(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1, 1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 0]&quot;,
+    &quot;last&quot;: &quot;[1, 1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmin">
+            <summary>nanargmin-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmin-4&quot;,
+  &quot;api&quot;: &quot;nanargmin&quot;,
+  &quot;call&quot;: &quot;np.nanargmin(a)&quot;,
+  &quot;expected&quot;: &quot;2&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 1]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmin">
+            <summary>nanargmin-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmin-5&quot;,
+  &quot;api&quot;: &quot;nanargmin&quot;,
+  &quot;call&quot;: &quot;np.nanargmin(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([1, 1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 1]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanargmin">
+            <summary>nanargmin-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanargmin.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanargmin-6&quot;,
+  &quot;api&quot;: &quot;nanargmin&quot;,
+  &quot;call&quot;: &quot;np.nanargmin(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([1, 0])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[nan, 4.0], [2.0, 3.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[1, 1]&quot;,
+    &quot;last&quot;: &quot;[1, 0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="cumprod">
+            <summary>cumprod-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumprod-3&quot;,
+  &quot;api&quot;: &quot;cumprod&quot;,
+  &quot;call&quot;: &quot;np.cumprod(a) # intermediate results 1, 1*2\n              # total product 1*2*3 = 6&quot;,
+  &quot;expected&quot;: &quot;array([1, 2, 6])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1, 2, 3]&quot;,
+  &quot;shape&quot;: [
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1, 2, 6]&quot;,
+    &quot;last&quot;: &quot;[1, 2, 6]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [1, 4, 9]]&quot;,
+    &quot;last&quot;: &quot;[[1, 2, 6], [1, 2, 6]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [0, 0, 0]]&quot;,
+    &quot;last&quot;: &quot;[[1, 2, 6], [0, 0, 0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumprod">
+            <summary>cumprod-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumprod-5&quot;,
+  &quot;api&quot;: &quot;cumprod&quot;,
+  &quot;call&quot;: &quot;np.cumprod(a, dtype=float) # specify type of output&quot;,
+  &quot;expected&quot;: &quot;array([   1.,    2.,    6.,   24.,  120.,  720.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0, 3.0], [4.0, 10.0, 18.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 2.0, 6.0], [4.0, 20.0, 120.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumprod">
+            <summary>cumprod-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumprod-6&quot;,
+  &quot;api&quot;: &quot;cumprod&quot;,
+  &quot;call&quot;: &quot;np.cumprod(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([[ 1,  2,  3],\n       [ 4, 10, 18]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [4, 10, 18]]&quot;,
+    &quot;last&quot;: &quot;[[1, 2, 6], [4, 20, 120]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumprod">
+            <summary>cumprod-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumprod-7&quot;,
+  &quot;api&quot;: &quot;cumprod&quot;,
+  &quot;call&quot;: &quot;np.cumprod(a,axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([[  1,   2,   6],\n       [  4,  20, 120]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [4, 10, 18]]&quot;,
+    &quot;last&quot;: &quot;[[1, 2, 6], [4, 20, 120]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumsum">
+            <summary>cumsum-4 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumsum-4&quot;,
+  &quot;api&quot;: &quot;cumsum&quot;,
+  &quot;call&quot;: &quot;np.cumsum(a)&quot;,
+  &quot;expected&quot;: &quot;array([ 1,  3,  6, 10, 15, 21])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [5, 7, 9]]&quot;,
+    &quot;last&quot;: &quot;[[1, 3, 6], [4, 9, 15]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumsum">
+            <summary>cumsum-5 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumsum-5&quot;,
+  &quot;api&quot;: &quot;cumsum&quot;,
+  &quot;call&quot;: &quot;np.cumsum(a, dtype=float)     # specifies type of output value(s)&quot;,
+  &quot;expected&quot;: &quot;array([  1.,   3.,   6.,  10.,  15.,  21.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0, 3.0], [5.0, 7.0, 9.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 3.0, 6.0], [4.0, 9.0, 15.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumsum">
+            <summary>cumsum-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumsum-6&quot;,
+  &quot;api&quot;: &quot;cumsum&quot;,
+  &quot;call&quot;: &quot;np.cumsum(a,axis=0)      # sum over rows for each of the 3 columns&quot;,
+  &quot;expected&quot;: &quot;array([[1, 2, 3],\n       [5, 7, 9]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [5, 7, 9]]&quot;,
+    &quot;last&quot;: &quot;[[1, 3, 6], [4, 9, 15]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="cumsum">
+            <summary>cumsum-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.cumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;cumsum-7&quot;,
+  &quot;api&quot;: &quot;cumsum&quot;,
+  &quot;call&quot;: &quot;np.cumsum(a,axis=1)      # sum over columns for each of the 2 rows&quot;,
+  &quot;expected&quot;: &quot;array([[ 1,  3,  6],\n       [ 4,  9, 15]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1, 2, 3], [4, 5, 6]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1, 2, 3], [5, 7, 9]]&quot;,
+    &quot;last&quot;: &quot;[[1, 3, 6], [4, 9, 15]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nancumsum">
+            <summary>nancumsum-2 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-2&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum(1)&quot;,
+  &quot;expected&quot;: &quot;array([1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;1&quot;,
+  &quot;shape&quot;: [],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="nancumsum">
+            <summary>nancumsum-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-3&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum([1])&quot;,
+  &quot;expected&quot;: &quot;array([1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1]&quot;,
+    &quot;last&quot;: &quot;[1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1], [2]]&quot;,
+    &quot;last&quot;: &quot;[[1], [1]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1], [1]]&quot;,
+    &quot;last&quot;: &quot;[[1], [0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nancumsum">
+            <summary>nancumsum-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-4&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum([1, np.nan])&quot;,
+  &quot;expected&quot;: &quot;array([1.,  1.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 0.0], [2.0, 0.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 1.0], [1.0, 1.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 0.0], [1.0, 0.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 1.0], [0.0, 0.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumsum">
+            <summary>nancumsum-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-6&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum(a)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  3.,  6.,  6.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [4.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 3.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumsum">
+            <summary>nancumsum-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-7&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([[1.,  2.],\n       [4.,  2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [4.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 3.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumsum">
+            <summary>nancumsum-8 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumsum.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumsum-8&quot;,
+  &quot;api&quot;: &quot;nancumsum&quot;,
+  &quot;call&quot;: &quot;np.nancumsum(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([[1.,  3.],\n       [3.,  3.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [4.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 3.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nancumprod">
+            <summary>nancumprod-2 · empty or scalar input</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-2&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod(1)&quot;,
+  &quot;expected&quot;: &quot;array([1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;1&quot;,
+  &quot;shape&quot;: [],
+  &quot;checked&quot;: true,
+  &quot;skip&quot;: &quot;empty or scalar input&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="nancumprod">
+            <summary>nancumprod-3 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-3&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod([1])&quot;,
+  &quot;expected&quot;: &quot;array([1])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1]&quot;,
+  &quot;shape&quot;: [
+    1
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1]&quot;,
+    &quot;last&quot;: &quot;[1]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[[1], [1]]&quot;,
+    &quot;last&quot;: &quot;[[1], [1]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[[1], [0]]&quot;,
+    &quot;last&quot;: &quot;[[1], [0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared hidden edited" data-api="nancumprod">
+            <summary>nancumprod-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-4&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod([1, np.nan])&quot;,
+  &quot;expected&quot;: &quot;array([1.,  1.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1.0, nan]&quot;,
+  &quot;shape&quot;: [
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;last&quot;: &quot;[1.0, 1.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[[1.0, 1.0], [1.0, 1.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 1.0], [1.0, 1.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;[[1.0, 1.0], [0.0, 0.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 1.0], [0.0, 0.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumprod">
+            <summary>nancumprod-6 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-6&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod(a)&quot;,
+  &quot;expected&quot;: &quot;array([1.,  2.,  6.,  6.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [3.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 2.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumprod">
+            <summary>nancumprod-7 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-7&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod(a, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([[1.,  2.],\n       [3.,  2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [3.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 2.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nancumprod">
+            <summary>nancumprod-8 · values</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nancumprod.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nancumprod-8&quot;,
+  &quot;api&quot;: &quot;nancumprod&quot;,
+  &quot;call&quot;: &quot;np.nancumprod(a, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([[1.,  2.],\n       [3.,  3.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[1.0, 2.0], [3.0, nan]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;values&quot;,
+    &quot;first&quot;: &quot;[[1.0, 2.0], [3.0, 2.0]]&quot;,
+    &quot;last&quot;: &quot;[[1.0, 2.0], [3.0, 3.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="percentile">
+            <summary>percentile-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-4&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(a, 50)&quot;,
+  &quot;expected&quot;: &quot;3.5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="percentile">
+            <summary>percentile-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-5&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(a, 50, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 4.5, 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="percentile">
+            <summary>percentile-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-6&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(a, 50, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="percentile">
+            <summary>percentile-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-7&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(a, 50, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[7.],\n       [2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[6.5, 4.5, 2.5]]&quot;,
+    &quot;last&quot;: &quot;[[7.0], [2.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="percentile">
+            <summary>percentile-8 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-8&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;m = np.percentile(a, 50, axis=0)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="percentile">
+            <summary>percentile-10 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-10&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(a, 50, axis=0, out=out)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 4.5, 2.5])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="percentile">
+            <summary>percentile-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.percentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;percentile-13&quot;,
+  &quot;api&quot;: &quot;percentile&quot;,
+  &quot;call&quot;: &quot;np.percentile(b, 50, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="quantile">
+            <summary>quantile-4 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-4&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(a, 0.5)&quot;,
+  &quot;expected&quot;: &quot;3.5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="quantile">
+            <summary>quantile-5 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-5&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(a, 0.5, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 4.5, 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="quantile">
+            <summary>quantile-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-6&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(a, 0.5, axis=1)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 4.5, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="quantile">
+            <summary>quantile-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-7&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(a, 0.5, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[7.],\n       [2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10, 7, 4], [3, 2, 1]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[6.5, 4.5, 2.5]]&quot;,
+    &quot;last&quot;: &quot;[[7.0], [2.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="quantile">
+            <summary>quantile-8 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-8&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;m = np.quantile(a, 0.5, axis=0)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="quantile">
+            <summary>quantile-10 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-10&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(a, 0.5, axis=0, out=out)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 4.5, 2.5])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="quantile">
+            <summary>quantile-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.quantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;quantile-13&quot;,
+  &quot;api&quot;: &quot;quantile&quot;,
+  &quot;call&quot;: &quot;np.quantile(b, 0.5, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7.,  2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="nanpercentile">
+            <summary>nanpercentile-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-6&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;np.nanpercentile(a, 50)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanpercentile">
+            <summary>nanpercentile-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-7&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;np.nanpercentile(a, 50, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 2. , 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanpercentile">
+            <summary>nanpercentile-8 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-8&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;np.nanpercentile(a, 50, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[7.],\n       [2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[6.5, 2.0, 2.5]]&quot;,
+    &quot;last&quot;: &quot;[[7.0], [2.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nanpercentile">
+            <summary>nanpercentile-9 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-9&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;m = np.nanpercentile(a, 50, axis=0)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="nanpercentile">
+            <summary>nanpercentile-11 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-11&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;np.nanpercentile(a, 50, axis=0, out=out)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 2. , 2.5])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="nanpercentile">
+            <summary>nanpercentile-14 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanpercentile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanpercentile-14&quot;,
+  &quot;api&quot;: &quot;nanpercentile&quot;,
+  &quot;call&quot;: &quot;np.nanpercentile(b, 50, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7., 2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared" data-api="nanquantile">
+            <summary>nanquantile-6 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-6&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;np.nanquantile(a, 0.5)&quot;,
+  &quot;expected&quot;: &quot;3.0&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanquantile">
+            <summary>nanquantile-7 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-7&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;np.nanquantile(a, 0.5, axis=0)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 2. , 2.5])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[6.5, 2.0, 2.5]&quot;,
+    &quot;last&quot;: &quot;[7.0, 2.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="compared" data-api="nanquantile">
+            <summary>nanquantile-8 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-8&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;np.nanquantile(a, 0.5, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[7.],\n       [2.]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[10.0, nan, 4.0], [3.0, 2.0, 1.0]]&quot;,
+  &quot;shape&quot;: [
+    2,
+    3
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[6.5, 2.0, 2.5]]&quot;,
+    &quot;last&quot;: &quot;[[7.0], [2.0]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="nanquantile">
+            <summary>nanquantile-9 · assignment or statement</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-9&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;m = np.nanquantile(a, 0.5, axis=0)&quot;,
+  &quot;expected&quot;: &quot;&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;assignment or statement&quot;
+}</pre></details><details data-group="skipped" data-api="nanquantile">
+            <summary>nanquantile-11 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-11&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;np.nanquantile(a, 0.5, axis=0, out=out)&quot;,
+  &quot;expected&quot;: &quot;array([6.5, 2. , 2.5])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="nanquantile">
+            <summary>nanquantile-14 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.nanquantile.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;nanquantile-14&quot;,
+  &quot;api&quot;: &quot;nanquantile&quot;,
+  &quot;call&quot;: &quot;np.nanquantile(b, 0.5, axis=1, overwrite_input=True)&quot;,
+  &quot;expected&quot;: &quot;array([7., 2.])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="compared hidden edited" data-api="average">
+            <summary>average-4 · hidden</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-4&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data)&quot;,
+  &quot;expected&quot;: &quot;2.5&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: false,
+  &quot;input&quot;: &quot;[1, 2, 3, 4]&quot;,
+  &quot;shape&quot;: [
+    4
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;hidden&quot;,
+    &quot;first&quot;: &quot;2.5&quot;,
+    &quot;last&quot;: &quot;2.5&quot;,
+    &quot;shapes&quot;: [
+      [],
+      []
+    ]
+  },
+  &quot;repeat&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[1.0, 2.0, 3.0, 4.0]&quot;,
+    &quot;last&quot;: &quot;[2.5, 2.5]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  &quot;zero&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[0.5, 1.0, 1.5, 2.0]&quot;,
+    &quot;last&quot;: &quot;[2.5, 0.0]&quot;,
+    &quot;shapes&quot;: [
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="average">
+            <summary>average-5 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-5&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(np.arange(1, 11), weights=np.arange(10, 0, -1))&quot;,
+  &quot;expected&quot;: &quot;4.0&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="average">
+            <summary>average-8 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-8&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data, axis=1, weights=[1./4, 3./4])&quot;,
+  &quot;expected&quot;: &quot;array([0.75, 2.75, 4.75])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="average">
+            <summary>average-9 · missing result or expected exception</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-9&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data, weights=[1./4, 3./4])&quot;,
+  &quot;expected&quot;: &quot;Traceback (most recent call last):\n    ...\nTypeError: Axis must be specified when shapes of a and weights differ.&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;missing result or expected exception&quot;
+}</pre></details><details data-group="compared" data-api="average">
+            <summary>average-10 · length</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-10&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data, axis=1, keepdims=True)&quot;,
+  &quot;expected&quot;: &quot;array([[0.5],\n       [2.5],\n       [4.5]])&quot;,
+  &quot;verified&quot;: true,
+  &quot;explicit_axis&quot;: true,
+  &quot;input&quot;: &quot;[[0, 1], [2, 3], [4, 5]]&quot;,
+  &quot;shape&quot;: [
+    3,
+    2
+  ],
+  &quot;checked&quot;: true,
+  &quot;base&quot;: {
+    &quot;kind&quot;: &quot;length&quot;,
+    &quot;first&quot;: &quot;[[2.0, 3.0]]&quot;,
+    &quot;last&quot;: &quot;[[0.5], [2.5], [4.5]]&quot;,
+    &quot;shapes&quot;: [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  }
+}</pre></details><details data-group="skipped" data-api="average">
+            <summary>average-13 · unsupported option</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-13&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data, axis=(0, 1), weights=[[1./4, 3./4], [1., 1./2]])&quot;,
+  &quot;expected&quot;: &quot;array([3.4, 4.4])&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;unsupported option&quot;
+}</pre></details><details data-group="skipped" data-api="average">
+            <summary>average-14 · missing result or expected exception</summary>
+            <a href="https://numpy.org/doc/2.2/reference/generated/numpy.average.html">API documentation</a>
+            <pre>{
+  &quot;id&quot;: &quot;average-14&quot;,
+  &quot;api&quot;: &quot;average&quot;,
+  &quot;call&quot;: &quot;np.average(data, axis=0, weights=[[1./4, 3./4], [1., 1./2]])&quot;,
+  &quot;expected&quot;: &quot;Traceback (most recent call last):\n    ...\nValueError: Shape of weights must be consistent\nwith shape of a along specified axis.&quot;,
+  &quot;verified&quot;: false,
+  &quot;skip&quot;: &quot;missing result or expected exception&quot;
+}</pre></details><script>
+    const g=document.querySelector('#group'), q=document.querySelector('#search');
+    function filter(){let count=0;for (const item of document.querySelectorAll('details')){
+      item.hidden=!(item.dataset.group.includes(g.value)&&item.dataset.api.includes(q.value.toLowerCase()));
+      if(!item.hidden) count++;
+    }document.querySelector('#amount').textContent=count+' results'}
+    g.onchange=filter;q.oninput=filter;
+    </script></body></html>

@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ExampleLens local assets and private drafts
+**/.sources/
+**/.proposals/
+*.gguf
+*.safetensors
+*.docx
+*.pdf
+*.zip
+!v1/reports/holdout/banknote.zip
+**/paper.md
+**/manuscript*/
+**/submission/
+Author-review.md
+Graphical-*
+.env.*

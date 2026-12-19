@@ -1,0 +1,122 @@
+{
+  "permute": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "361180e44f52604802a5ca655db7fc07ec29188a",
+    "title": "fix: do not mutate input array in permutationsHeap (#903)",
+    "file": "src/permutations_heap.js",
+    "api": "permutationsHeap",
+    "test": "test/permutations_heap.test.js"
+  },
+  "overflow": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+    "title": "Avoid overflow when interpolating finite quantile endpoints (#893)",
+    "file": "src/quantile_sorted.js",
+    "api": "quantileSorted",
+    "test": "test/quantilesorted.test.js"
+  },
+  "weighted": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "d3e92a67b37c846afc38a7236edcf9fa0b1fc2b1",
+    "title": "fix(weighted-mean): sum through the compensated sum (#865)",
+    "file": "src/weighted_mean.js",
+    "api": "weightedMean",
+    "test": "test/weighted_mean.test.js"
+  },
+  "choose": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+    "title": "Fix combinations when choosing zero objects (#869)",
+    "file": "src/combinations.js",
+    "api": "combinations",
+    "test": "test/combinations.test.js"
+  },
+  "minimum": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "f52890d1649f45a7e7614803eac29b0e85985af3",
+    "title": "fix(minmax): return NaN from min, max and extent wherever NaN appears (#873)",
+    "file": "src/min.js",
+    "api": "min",
+    "test": "test/minmax.test.js"
+  },
+  "quantiles": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "d571a60a66a95c761d347eed077a2bf770dbd7ca",
+    "title": "Fix quantile() returning wrong values for some requested quantile sets (#805)",
+    "file": "src/quantile.js",
+    "api": "quantile",
+    "test": "test/quantile.test.js"
+  },
+  "quartiles": {
+    "repo": "simple-statistics/simple-statistics",
+    "fix": "e9d007ec58afc4bef0c3c9a221455e94f30d6c3c",
+    "title": "fix: array quantile on certain kinds of input (#334)",
+    "file": "src/quantile.js",
+    "api": "quantile",
+    "test": "test/quantile.test.js"
+  },
+  "rank": {
+    "repo": "d3/d3-array",
+    "fix": "f005cf8581fd23b1e98be69a84f6535873df10c4",
+    "title": "fix quantileIndex (#276)",
+    "file": "src/quantile.js",
+    "api": "quantileIndex",
+    "test": "test/quantile-test.js"
+  },
+  "threshold": {
+    "repo": "d3/d3-array",
+    "fix": "57cdbddf04143f9feeda612c71248157404d8a42",
+    "title": "Fix boundary case when filtering histogram thresholds.",
+    "file": "src/histogram.js",
+    "api": "histogram",
+    "test": "test/histogram-test.js"
+  },
+  "histogram": {
+    "repo": "d3/d3-array",
+    "fix": "db517b49894082451f8493e853bf22c4ec3bda6f",
+    "title": "Fix histogram(iterable).",
+    "file": "src/histogram.js",
+    "api": "histogram",
+    "test": "test/histogram-test.js"
+  },
+  "assoc": {
+    "repo": "ramda/ramda",
+    "fix": "c1bb88aea3b132cd69819ad29d1f54b9ec62ad8b",
+    "title": "fix(lensPath) works with negative indexes (#3479)",
+    "file": "source/assoc.js",
+    "api": "assoc",
+    "test": "test/assoc.js"
+  },
+  "drop": {
+    "repo": "ramda/ramda",
+    "fix": "cd47cbd2c4debbb188ff8a165de610d325aac674",
+    "title": "fix(3245): fix R.dropLasr with negative and zero param when used as transducer (#3246)",
+    "file": "source/into.js",
+    "api": "dropLast",
+    "test": "test/dropLast.js"
+  },
+  "index": {
+    "repo": "jashkenas/underscore",
+    "fix": "eade422174c8eaf5f54af68f48bce701cf7674cc",
+    "title": "Fix _.indexOf with NaN and startIndex",
+    "file": "underscore.js",
+    "api": "indexOf",
+    "test": "test/arrays.js"
+  },
+  "unique": {
+    "repo": "jashkenas/underscore",
+    "fix": "e98c44e335cd64c9734edb65d6c025331bed737f",
+    "title": "Make _.uniq work with sorted = true and an iteratee. Fixes #1866",
+    "file": "underscore.js",
+    "api": "uniq",
+    "test": "test/arrays.js"
+  },
+  "slice": {
+    "repo": "lodash/lodash",
+    "fix": "60c44910df845da160577d6e5a84e8106eba5efd",
+    "title": "Fix lazy `slice` when used after `filter`. [closes #955]",
+    "file": "lodash.src.js",
+    "api": "slice",
+    "test": "test/test.js"
+  }
+}

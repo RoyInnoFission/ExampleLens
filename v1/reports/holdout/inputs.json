@@ -1,0 +1,774 @@
+{
+  "protocol_sha256": "69937ee7fc4ffe20896ffd207bdb5831aa2593fdde79d16611add050ae8d481d",
+  "archive_sha256": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+  "rows": [
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        31.41,
+        53.09
+      ],
+      "key": "61a8cdc39f34"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        10.51,
+        60.84
+      ],
+      "key": "d5cc82855eff"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        88.84,
+        -29.81
+      ],
+      "key": "83471f8ebe28"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        19.35,
+        0.0
+      ],
+      "key": "de51660916af"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        -2.53
+      ],
+      "key": "07550d6a9a05"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        13.93
+      ],
+      "key": "f4a158610686"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        35.23,
+        35.23
+      ],
+      "key": "79436f564fba"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -74.79,
+        -74.79
+      ],
+      "key": "8bbbd17aa8bc"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        61.68,
+        61.68
+      ],
+      "key": "1247eb3d39d4"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        -82.26,
+        -47.95
+      ],
+      "key": "a09170354217"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        65.63,
+        66.54
+      ],
+      "key": "7142aee48d44"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        -84.13,
+        -94.83
+      ],
+      "key": "63d6a515b5ec"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -47.13,
+        12.25,
+        25.82
+      ],
+      "key": "ff5ab5208969"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        3.09,
+        23.49,
+        63.72
+      ],
+      "key": "4a98631da248"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -12.09,
+        -11.43,
+        -46.87
+      ],
+      "key": "72b746e3ed81"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        23.47,
+        0.0
+      ],
+      "key": "4b475cb6a111"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        51.64,
+        0.0
+      ],
+      "key": "4e9be8bda053"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        0.0,
+        -61.3
+      ],
+      "key": "aa866387d089"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        81.21,
+        81.21,
+        81.21
+      ],
+      "key": "c96643d32e36"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -0.29,
+        -0.29,
+        -0.29
+      ],
+      "key": "7a6c1e7c07d6"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        21.69,
+        21.69,
+        21.69
+      ],
+      "key": "c1be4a4d19cc"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        69.79,
+        69.79,
+        49.4
+      ],
+      "key": "c5ee4fadd8a0"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        8.08,
+        65.54,
+        65.54
+      ],
+      "key": "0f558e5e9a1a"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        36.78,
+        -93.1,
+        -93.1
+      ],
+      "key": "7c8b7ff4330d"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -87.32,
+        84.63,
+        -61.78,
+        95.05
+      ],
+      "key": "e473531d6630"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -37.89,
+        24.95,
+        -12.15,
+        -88.08
+      ],
+      "key": "10ff07ff5342"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        65.94,
+        62.63,
+        -43.58,
+        -56.1
+      ],
+      "key": "e5335492539d"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        94.27,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "key": "104a53c815b6"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        15.24
+      ],
+      "key": "eb9ac8b849bf"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        89.29,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "key": "5c3311fc020d"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        10.14,
+        10.14,
+        10.14,
+        10.14
+      ],
+      "key": "f100d670f780"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -47.85,
+        -47.85,
+        -47.85,
+        -47.85
+      ],
+      "key": "4f4a2d69ed64"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        16.75,
+        16.75,
+        16.75,
+        16.75
+      ],
+      "key": "e0bbba30b232"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        36.13,
+        -8.34,
+        36.13,
+        -8.34
+      ],
+      "key": "0877f82efaaa"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        23.83,
+        23.83,
+        -40.53,
+        -40.53
+      ],
+      "key": "cd81fb856a1e"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        -39.19,
+        -39.19,
+        -30.39,
+        -30.39
+      ],
+      "key": "c12b70e271fa"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        41.47,
+        -86.27,
+        80.24,
+        -95.22,
+        -23.41
+      ],
+      "key": "80e31533b821"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -27.28,
+        -28.14,
+        34.18,
+        93.38,
+        30.66
+      ],
+      "key": "1f1aaf1aab4d"
+    },
+    {
+      "dataset": "fresh",
+      "group": "dense",
+      "input": [
+        -64.41,
+        97.04,
+        -98.7,
+        -63.24,
+        61.64
+      ],
+      "key": "f719aba9ff8f"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        61.1,
+        0.0
+      ],
+      "key": "bcd42146b501"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        -78.14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "key": "9dc8abbb4ee7"
+    },
+    {
+      "dataset": "fresh",
+      "group": "sparse",
+      "input": [
+        0.0,
+        -48.12,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "key": "fbf1cdf3c492"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -50.69,
+        -50.69,
+        -50.69,
+        -50.69,
+        -50.69
+      ],
+      "key": "05ad16a886e9"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -6.53,
+        -6.53,
+        -6.53,
+        -6.53,
+        -6.53
+      ],
+      "key": "f2afedc03480"
+    },
+    {
+      "dataset": "fresh",
+      "group": "constant",
+      "input": [
+        -31.29,
+        -31.29,
+        -31.29,
+        -31.29,
+        -31.29
+      ],
+      "key": "ad3419e6d92a"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        -38.08,
+        -38.08,
+        24.22,
+        -38.08,
+        24.22
+      ],
+      "key": "813037dbdef8"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        -82.89,
+        -82.89,
+        -82.89,
+        -63.61,
+        -63.61
+      ],
+      "key": "ea13e0286d5e"
+    },
+    {
+      "dataset": "fresh",
+      "group": "repeated",
+      "input": [
+        6.7,
+        -59.23,
+        6.7,
+        -59.23,
+        6.7
+      ],
+      "key": "f03e21ff5957"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1123,
+      "input": [
+        -2.0285,
+        3.8468,
+        -0.63435,
+        -1.175
+      ],
+      "key": "9cbb3f8276e5"
+    },
+    {
+      "dataset": "banknote",
+      "group": 833,
+      "input": [
+        -1.522,
+        -6.6383,
+        5.7491,
+        -0.10691
+      ],
+      "key": "85fa13c85a1a"
+    },
+    {
+      "dataset": "banknote",
+      "group": 808,
+      "input": [
+        -4.2932,
+        3.3419,
+        0.77258,
+        -0.99785
+      ],
+      "key": "3b2eb2aaf17b"
+    },
+    {
+      "dataset": "banknote",
+      "group": 350,
+      "input": [
+        -4.2859,
+        8.5234,
+        3.1392,
+        -0.91639
+      ],
+      "key": "56763745197c"
+    },
+    {
+      "dataset": "banknote",
+      "group": 343,
+      "input": [
+        4.0329,
+        0.23175,
+        0.89082,
+        1.1823
+      ],
+      "key": "20e36ac0760b"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1166,
+      "input": [
+        -3.8053,
+        2.4273,
+        0.6809,
+        -1.0871
+      ],
+      "key": "7bb3298770b7"
+    },
+    {
+      "dataset": "banknote",
+      "group": 328,
+      "input": [
+        4.2164,
+        9.4607,
+        -4.9288,
+        -5.2366
+      ],
+      "key": "41a61689460f"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1320,
+      "input": [
+        0.66365,
+        -0.045533,
+        -0.18794,
+        0.23447
+      ],
+      "key": "ac2ab67b42cc"
+    },
+    {
+      "dataset": "banknote",
+      "group": 222,
+      "input": [
+        2.4196,
+        6.4665,
+        -0.75688,
+        0.228
+      ],
+      "key": "15246f0fb3ae"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1333,
+      "input": [
+        0.90407,
+        3.3708,
+        -4.4987,
+        -3.6965
+      ],
+      "key": "eb98a6ac3bfb"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1316,
+      "input": [
+        -2.9498,
+        -8.273,
+        10.2646,
+        1.1629
+      ],
+      "key": "152de1c7471f"
+    },
+    {
+      "dataset": "banknote",
+      "group": 444,
+      "input": [
+        3.6702,
+        2.9942,
+        0.85141,
+        0.30688
+      ],
+      "key": "5433719e97be"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1078,
+      "input": [
+        -1.6001,
+        -9.5828,
+        9.4044,
+        0.081882
+      ],
+      "key": "f4a8872710f7"
+    },
+    {
+      "dataset": "banknote",
+      "group": 640,
+      "input": [
+        3.8846,
+        -3.0336,
+        2.5334,
+        0.20214
+      ],
+      "key": "b551d3f36660"
+    },
+    {
+      "dataset": "banknote",
+      "group": 809,
+      "input": [
+        -3.0265,
+        -0.062088,
+        0.68604,
+        -0.055186
+      ],
+      "key": "2158fc1071aa"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1255,
+      "input": [
+        -3.8894,
+        -7.8322,
+        9.8208,
+        0.47498
+      ],
+      "key": "583bd1f6b196"
+    },
+    {
+      "dataset": "banknote",
+      "group": 352,
+      "input": [
+        0.5195,
+        -3.2633,
+        3.0895,
+        -0.9849
+      ],
+      "key": "26543c6307bf"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1097,
+      "input": [
+        -4.3667,
+        6.0692,
+        0.57208,
+        -5.4668
+      ],
+      "key": "ed355bd2b122"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1129,
+      "input": [
+        -2.1802,
+        3.3791,
+        -1.2256,
+        -2.6621
+      ],
+      "key": "eb8a5e1e7cde"
+    },
+    {
+      "dataset": "banknote",
+      "group": 1214,
+      "input": [
+        -2.62,
+        -6.8555,
+        6.2169,
+        -0.62285
+      ],
+      "key": "a030ea08b830"
+    },
+    {
+      "dataset": "banknote",
+      "group": 100,
+      "input": [
+        -2.7419,
+        11.4038,
+        2.5394,
+        -5.5793
+      ],
+      "key": "ac3b750b49df"
+    },
+    {
+      "dataset": "banknote",
+      "group": 543,
+      "input": [
+        2.8232,
+        10.8513,
+        -3.1466,
+        -3.9784
+      ],
+      "key": "e4fd5f605192"
+    },
+    {
+      "dataset": "banknote",
+      "group": 938,
+      "input": [
+        -2.902,
+        -7.6563,
+        11.8318,
+        -0.84268
+      ],
+      "key": "50610ec02876"
+    },
+    {
+      "dataset": "banknote",
+      "group": 348,
+      "input": [
+        3.3299,
+        0.91254,
+        1.5806,
+        0.39352
+      ],
+      "key": "fab301bbb723"
+    }
+  ]
+}

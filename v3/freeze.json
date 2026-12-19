@@ -1,0 +1,11 @@
+{
+  "v3/protocol.md": "ca118332b18b0213917ff142cc1a5c9416e7e59cb78deab37da08f2853391a84",
+  "v3/lens3.py": "682fb7d9095b661b5a39089e477140237d4a042ed8cf73c8fd5fcc2281a0df90",
+  "v3/evaluate.py": "a8fb651196b2820c9a9536fbea5ce9d2d87a7e883cafd9a6b5d104e695bf154c",
+  "v3/development.json": "e098b0e6e8245acb231b2892a363e3937d42d187be47a4900c8e081510d33607",
+  "v3/lock.py": "07983d138bfba239bc24dd874ba27b4d005ccafe68ddd228a8321158338b45a4",
+  "v2/search.py": "223cc81d2e6fca711dbd01659fc0834f41a6e0b07e536d7d68791a54fd88251e",
+  "v2/targets.py": "7f2478217a6c7eb6b105b9cc3a67b2b4c8205ecddf0687f4c3339765716530dd",
+  "v2/validation/paired/frozen.py": "62188fbe6a68bad02bac6a551b1ad7710b6dd0f3c961c5ce5abb86895030902f",
+  "v2/validation/paired/paired-results.json": "d4dc341823224cf82367db496ec25c5b9d19fae915b6aed84ac00369e1946aaf"
+}

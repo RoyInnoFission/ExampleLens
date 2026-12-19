@@ -1,0 +1,146 @@
+{
+ "tree": {
+  "old": {
+   "regression": "AssertionError",
+   "fixed_seeds0": "AssertionError",
+   "parent_inputs0": "AssertionError",
+   "parent_inputs1": "AssertionError",
+   "parent_inputs2": "AssertionError",
+   "parent_inputs3": "AssertionError",
+   "parent_inputs4": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass",
+   "fixed_seeds0": "pass",
+   "parent_inputs0": "pass",
+   "parent_inputs1": "pass",
+   "parent_inputs2": "pass",
+   "parent_inputs3": "pass",
+   "parent_inputs4": "pass"
+  }
+ },
+ "comb": {
+  "old": {
+   "regression": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "flash": {
+  "old": {
+   "regression": "IndexError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "wiggle": {
+  "old": {
+   "regression": "pass"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "range": {
+  "old": {
+   "regression": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "radix": {
+  "old": {
+   "regression": "AssertionError",
+   "remaining_defect": "pass"
+  },
+  "fix": {
+   "regression": "pass",
+   "remaining_defect": "AssertionError"
+  }
+ },
+ "stack": {
+  "old": {
+   "regression": "AssertionError",
+   "fixed_seeds2": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass",
+   "fixed_seeds2": "pass"
+  }
+ },
+ "last": {
+  "old": {
+   "regression": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "mean": {
+  "old": {
+   "regression": "TypeError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "median": {
+  "old": {
+   "regression": "TypeError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "scale": {
+  "old": {
+   "regression": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "split0": {
+  "old": {
+   "regression": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "pull": {
+  "old": {
+   "regression": "IndexError"
+  },
+  "fix": {
+   "regression": "pass"
+  }
+ },
+ "indexed": {
+  "old": {
+   "regression": "AssertionError",
+   "fixed_seeds0": "AssertionError",
+   "parent_inputs2": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass",
+   "fixed_seeds0": "pass",
+   "parent_inputs2": "pass"
+  }
+ },
+ "splitneg": {
+  "old": {
+   "regression": "AssertionError",
+   "fixed_seeds0": "AssertionError",
+   "fixed_seeds1": "AssertionError"
+  },
+  "fix": {
+   "regression": "pass",
+   "fixed_seeds0": "pass",
+   "fixed_seeds1": "pass"
+  }
+ }
+}

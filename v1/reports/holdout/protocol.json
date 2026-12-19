@@ -1,0 +1,16 @@
+{
+  "files": {
+    "examplelens/adaptive.py": "9ccb75699a8938535d56c9cea64de094e6178c8e3325a0a110be42942e1397ff",
+    "examplelens/holdout_data.py": "16c77698749ef99d1ed42e441c3009ad335bd0897358631b1966e348b1f237a1",
+    "examplelens/holdout.py": "45c7d15c65817508c44ca6bad575fa0dd4703af72944512a9a08f133ba703d17",
+    "examplelens/model_trial.py": "54926ecf32e7104756a3aa50217205139b3c1abea974c27e914055c1f3af41cb",
+    "examplelens/transfer.py": "411c8e9d5014ee12ab8b5ed024002a500a06b70df0a5782e28dd316eeb9c2f2a",
+    "examplelens/baseline_audit.py": "4cc452795d1cb9ec9704c17ed101adcb2cb48ea1ffe9f85887832b8a7144dfef",
+    "examplelens/numpy_study.py": "983dec828868c67b984edc1a4a60b8f8b41c1f6eaeb21dd086f6869d7fae1b0a",
+    "examplelens/model_report.py": "c7c7dc049d3b870bae5e67840cdb0b3d387772938554eb64ed0e44ecd180768e",
+    "reports/numpy-axis.json": "8844c942a89cc75f38e2ef19afd94c639e232dc6ec84699bf7746dc94594d632",
+    "reports/axis-transfer.json": "94913e0eb03ac45b8049b1ffb832d3cf3e80dbb8e0f2583a49c9b8cfc2ddfc06",
+    "holdout-plan.md": "06c24196d5e5a9575217ce14df72a62e2420fbbe3ef747c3309c8cb7257e85a6"
+  },
+  "source": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip"
+}

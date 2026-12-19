@@ -1,0 +1,7 @@
+-r requirements-transfer.txt
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.2
+diskcache==5.6.4
+typing-extensions==4.16.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4

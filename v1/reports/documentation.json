@@ -1,0 +1,720 @@
+[
+  {
+    "id": "json-32",
+    "call": "json.dumps(['foo', {'bar': ('baz', None, 1.0, 2)}])",
+    "target": "indent",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L32",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "None",
+      "2"
+    ],
+    "outputs": [
+      "'[\"foo\", {\"bar\": [\"baz\", null, 1.0, 2]}]'",
+      "'[\\n  \"foo\",\\n  {\\n    \"bar\": [\\n      \"baz\",\\n      null,\\n      1.0,\\n      2\\n    ]\\n  }\\n]'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "json-34",
+    "call": "print(json.dumps(\"\\\"foo\\bar\"))",
+    "target": "ensure_ascii",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L34",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "'\"\\\\\"foo\\\\bar\"'",
+      "'\"\\\\\"foo\\\\bar\"'"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['\"foo\\x08ar\u00e9']",
+      "settings": [
+        "True",
+        "False"
+      ],
+      "outputs": [
+        "'\"\\\\\"foo\\\\bar\\\\u00e9\"'",
+        "'\"\\\\\"foo\\\\bar\u00e9\"'"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "json-36",
+    "call": "print(json.dumps('\\u1234'))",
+    "target": "ensure_ascii",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L36",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "'\"\\\\u1234\"'",
+      "'\"\u1234\"'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "json-38",
+    "call": "print(json.dumps('\\\\'))",
+    "target": "ensure_ascii",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L38",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "'\"\\\\\\\\\"'",
+      "'\"\\\\\\\\\"'"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['\\\\\u00e9']",
+      "settings": [
+        "True",
+        "False"
+      ],
+      "outputs": [
+        "'\"\\\\\\\\\\\\u00e9\"'",
+        "'\"\\\\\\\\\u00e9\"'"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "json-40",
+    "call": "print(json.dumps({\"c\": 0, \"b\": 0, \"a\": 0}, sort_keys=True))",
+    "target": "sort_keys",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L40",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "'{\"a\": 0, \"b\": 0, \"c\": 0}'",
+      "'{\"c\": 0, \"b\": 0, \"a\": 0}'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "json-51",
+    "call": "json.dumps([1, 2, 3, {'4': 5, '6': 7}], separators=(',', ':'))",
+    "target": "separators",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L51",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "(',', ':')",
+      "None"
+    ],
+    "outputs": [
+      "'[1,2,3,{\"4\":5,\"6\":7}]'",
+      "'[1, 2, 3, {\"4\": 5, \"6\": 7}]'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "json-57",
+    "call": "print(json.dumps({'4': 5, '6': 7}, sort_keys=True, indent=4))",
+    "target": "indent",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L57",
+    "blob": "7c4d9bb518ea16ad23dc7e6db9c3d73eef8f5bfa",
+    "adapted": false,
+    "api": "json.dumps",
+    "settings": [
+      "4",
+      "None"
+    ],
+    "outputs": [
+      "'{\\n    \"4\": 5,\\n    \"6\": 7\\n}'",
+      "'{\"4\": 5, \"6\": 7}'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "textwrap-65",
+    "call": "textwrap.shorten(\"Hello  world!\", width=12)",
+    "target": "placeholder",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L65",
+    "blob": "a58b460fef409c6921d6819322b846c75c20883b",
+    "adapted": false,
+    "api": "textwrap.shorten",
+    "settings": [
+      "' [...]'",
+      "'...'"
+    ],
+    "outputs": [
+      "'Hello world!'",
+      "'Hello world!'"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['Hello  world! more more more']",
+      "settings": [
+        "' [...]'",
+        "'...'"
+      ],
+      "outputs": [
+        "'Hello [...]'",
+        "'Hello...'"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "textwrap-67",
+    "call": "textwrap.shorten(\"Hello  world!\", width=11)",
+    "target": "placeholder",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L67",
+    "blob": "a58b460fef409c6921d6819322b846c75c20883b",
+    "adapted": false,
+    "api": "textwrap.shorten",
+    "settings": [
+      "' [...]'",
+      "'...'"
+    ],
+    "outputs": [
+      "'Hello [...]'",
+      "'Hello...'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "textwrap-69",
+    "call": "textwrap.shorten(\"Hello world\", width=10, placeholder=\"...\")",
+    "target": "placeholder",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L69",
+    "blob": "a58b460fef409c6921d6819322b846c75c20883b",
+    "adapted": false,
+    "api": "textwrap.shorten",
+    "settings": [
+      "'...'",
+      "' [...]'"
+    ],
+    "outputs": [
+      "'Hello...'",
+      "'[...]'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-963",
+    "call": "re.split(r'\\W+', 'Words, words, words.')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L963",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['Words', 'words', 'words', '']",
+      "['Words', 'words, words.']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-965",
+    "call": "re.split(r'(\\W+)', 'Words, words, words.')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L965",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['Words', ', ', 'words', ', ', 'words', '.', '']",
+      "['Words', ', ', 'words, words.']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-967",
+    "call": "re.split(r'\\W+', 'Words, words, words.', 1)",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L967",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "1",
+      "0"
+    ],
+    "outputs": [
+      "['Words', 'words, words.']",
+      "['Words', 'words', 'words', '']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-969",
+    "call": "re.split('[a-f]+', '0a3B9', flags=re.IGNORECASE)",
+    "target": "flags",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L969",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "re.IGNORECASE",
+      "0"
+    ],
+    "outputs": [
+      "['0', '3', '9']",
+      "['0', '3B9']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-976",
+    "call": "re.split(r'(\\W+)', '...words, words...')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L976",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['', '...', 'words', ', ', 'words', '...', '']",
+      "['', '...', 'words, words...']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-987",
+    "call": "re.split(r'\\b', 'Words, words, words.')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L987",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['', 'Words', ', ', 'words', ', ', 'words', '.']",
+      "['', 'Words, words, words.']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-989",
+    "call": "re.split(r'\\W*', '...words...')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L989",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['', '', 'w', 'o', 'r', 'd', 's', '', '']",
+      "['', 'words...']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-991",
+    "call": "re.split(r'(\\W*)', '...words...')",
+    "target": "maxsplit",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L991",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.split",
+    "settings": [
+      "0",
+      "1"
+    ],
+    "outputs": [
+      "['', '...', '', '', 'w', '', 'o', '', 'r', '', 'd', '', 's', '...', '', '', '']",
+      "['', '...', 'words...']"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "re-1018",
+    "call": "re.findall(r'\\bf[a-z]*', 'which foot or hand fell fastest')",
+    "target": "flags",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1018",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.findall",
+    "settings": [
+      "0",
+      "re.IGNORECASE"
+    ],
+    "outputs": [
+      "['foot', 'fell', 'fastest']",
+      "['foot', 'fell', 'fastest']"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['\\\\bf[a-z]*', 'WHICH FOOT OR HAND FELL FASTEST']",
+      "settings": [
+        "0",
+        "re.IGNORECASE"
+      ],
+      "outputs": [
+        "[]",
+        "['FOOT', 'FELL', 'FASTEST']"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "re-1020",
+    "call": "re.findall(r'(\\w+)=(\\d+)', 'set width=20 and height=10')",
+    "target": "flags",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1020",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.findall",
+    "settings": [
+      "0",
+      "re.IGNORECASE"
+    ],
+    "outputs": [
+      "[('width', '20'), ('height', '10')]",
+      "[('width', '20'), ('height', '10')]"
+    ],
+    "visible": false,
+    "trials": 3,
+    "suggestion": null
+  },
+  {
+    "id": "re-1074",
+    "call": "re.sub(r'\\sAND\\s', ' & ', 'Baked Beans And Spam', flags=re.IGNORECASE)",
+    "target": "flags",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1074",
+    "blob": "0a8391a0c0c882d478ebdb833869e78010f2fcc6",
+    "adapted": false,
+    "api": "re.sub",
+    "settings": [
+      "re.IGNORECASE",
+      "0"
+    ],
+    "outputs": [
+      "'Baked Beans & Spam'",
+      "'Baked Beans And Spam'"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "csv-618",
+    "call": "csv.reader([\"one,two,three\"])",
+    "target": "skipinitialspace",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/csv.rst#L618",
+    "blob": "8e432078e1949adb1fe52bb86dbd304d67e7bc9d",
+    "adapted": true,
+    "api": "csv.reader",
+    "settings": [
+      "False",
+      "True"
+    ],
+    "outputs": [
+      "[['one', 'two', 'three']]",
+      "[['one', 'two', 'three']]"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "[[' one,two,three']]",
+      "settings": [
+        "False",
+        "True"
+      ],
+      "outputs": [
+        "[[' one', 'two', 'three']]",
+        "[['one', 'two', 'three']]"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "pprint-169",
+    "call": "pprint.pformat([['spam','eggs','lumberjack','knights','ni'],'spam','eggs','lumberjack','knights','ni'], indent=4)",
+    "target": "indent",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L169",
+    "blob": "2985f31bacb47a59c97d9b9f88455f30778cb2a3",
+    "adapted": true,
+    "api": "pprint.pformat",
+    "settings": [
+      "4",
+      "1"
+    ],
+    "outputs": [
+      "\"[   ['spam', 'eggs', 'lumberjack', 'knights', 'ni'],\\n    'spam',\\n    'eggs',\\n    'lumberjack',\\n    'knights',\\n    'ni']\"",
+      "\"[['spam', 'eggs', 'lumberjack', 'knights', 'ni'],\\n 'spam',\\n 'eggs',\\n 'lumberjack',\\n 'knights',\\n 'ni']\""
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "pprint-177",
+    "call": "pprint.pformat([['spam','eggs','lumberjack','knights','ni'],'spam','eggs','lumberjack','knights','ni'], width=41, compact=True)",
+    "target": "compact",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L177",
+    "blob": "2985f31bacb47a59c97d9b9f88455f30778cb2a3",
+    "adapted": true,
+    "api": "pprint.pformat",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "\"[['spam', 'eggs', 'lumberjack',\\n  'knights', 'ni'],\\n 'spam', 'eggs', 'lumberjack', 'knights',\\n 'ni']\"",
+      "\"[['spam',\\n  'eggs',\\n  'lumberjack',\\n  'knights',\\n  'ni'],\\n 'spam',\\n 'eggs',\\n 'lumberjack',\\n 'knights',\\n 'ni']\""
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "pprint-185",
+    "call": "pprint.pformat(('spam',('eggs',('lumberjack',('knights',('ni',('dead',('parrot',('fresh fruit',)))))))), depth=6)",
+    "target": "depth",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L185",
+    "blob": "2985f31bacb47a59c97d9b9f88455f30778cb2a3",
+    "adapted": true,
+    "api": "pprint.pformat",
+    "settings": [
+      "6",
+      "None"
+    ],
+    "outputs": [
+      "\"('spam', ('eggs', ('lumberjack', ('knights', ('ni', ('dead', (...)))))))\"",
+      "\"('spam',\\n ('eggs',\\n  ('lumberjack', ('knights', ('ni', ('dead', ('parrot', ('fresh fruit',))))))))\""
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "urllib.parse-60",
+    "call": "urlparse(\"scheme://netloc/path;parameters?query#fragment\")",
+    "target": "allow_fragments",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L60",
+    "blob": "b32b4af1aa84bf022ac1c5f0acfabfed841d233c",
+    "adapted": false,
+    "api": "urllib.parse.urlparse",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "ParseResult(scheme='scheme', netloc='netloc', path='/path;parameters', params='', query='query', fragment='fragment')",
+      "ParseResult(scheme='scheme', netloc='netloc', path='/path;parameters', params='', query='query#fragment', fragment='')"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  },
+  {
+    "id": "urllib.parse-89",
+    "call": "urlparse('//www.cwi.nl:80/%7Eguido/Python.html')",
+    "target": "allow_fragments",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L89",
+    "blob": "b32b4af1aa84bf022ac1c5f0acfabfed841d233c",
+    "adapted": false,
+    "api": "urllib.parse.urlparse",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "ParseResult(scheme='', netloc='www.cwi.nl:80', path='/%7Eguido/Python.html', params='', query='', fragment='')",
+      "ParseResult(scheme='', netloc='www.cwi.nl:80', path='/%7Eguido/Python.html', params='', query='', fragment='')"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['//www.cwi.nl:80/%7Eguido/Python.html#section']",
+      "settings": [
+        "True",
+        "False"
+      ],
+      "outputs": [
+        "ParseResult(scheme='', netloc='www.cwi.nl:80', path='/%7Eguido/Python.html', params='', query='', fragment='section')",
+        "ParseResult(scheme='', netloc='www.cwi.nl:80', path='/%7Eguido/Python.html#section', params='', query='', fragment='')"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "urllib.parse-92",
+    "call": "urlparse('www.cwi.nl/%7Eguido/Python.html')",
+    "target": "allow_fragments",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L92",
+    "blob": "b32b4af1aa84bf022ac1c5f0acfabfed841d233c",
+    "adapted": false,
+    "api": "urllib.parse.urlparse",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "ParseResult(scheme='', netloc='', path='www.cwi.nl/%7Eguido/Python.html', params='', query='', fragment='')",
+      "ParseResult(scheme='', netloc='', path='www.cwi.nl/%7Eguido/Python.html', params='', query='', fragment='')"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['www.cwi.nl/%7Eguido/Python.html#section']",
+      "settings": [
+        "True",
+        "False"
+      ],
+      "outputs": [
+        "ParseResult(scheme='', netloc='', path='www.cwi.nl/%7Eguido/Python.html', params='', query='', fragment='section')",
+        "ParseResult(scheme='', netloc='', path='www.cwi.nl/%7Eguido/Python.html#section', params='', query='', fragment='')"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "urllib.parse-95",
+    "call": "urlparse('help/Python.html')",
+    "target": "allow_fragments",
+    "expected_visible": false,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L95",
+    "blob": "b32b4af1aa84bf022ac1c5f0acfabfed841d233c",
+    "adapted": false,
+    "api": "urllib.parse.urlparse",
+    "settings": [
+      "True",
+      "False"
+    ],
+    "outputs": [
+      "ParseResult(scheme='', netloc='', path='help/Python.html', params='', query='', fragment='')",
+      "ParseResult(scheme='', netloc='', path='help/Python.html', params='', query='', fragment='')"
+    ],
+    "visible": false,
+    "trials": 1,
+    "suggestion": {
+      "arguments": "['help/Python.html#section']",
+      "settings": [
+        "True",
+        "False"
+      ],
+      "outputs": [
+        "ParseResult(scheme='', netloc='', path='help/Python.html', params='', query='', fragment='section')",
+        "ParseResult(scheme='', netloc='', path='help/Python.html#section', params='', query='', fragment='')"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "id": "difflib-212",
+    "call": "get_close_matches('appel', ['ape', 'apple', 'peach', 'puppy'])",
+    "target": "cutoff",
+    "expected_visible": true,
+    "source": "https://github.com/python/cpython/blob/v3.12.10/Doc/library/difflib.rst#L212",
+    "blob": "ce948a6860f02c18f9e4dd34eb95ec19196d7000",
+    "adapted": false,
+    "api": "difflib.get_close_matches",
+    "settings": [
+      "0.6",
+      "0.99"
+    ],
+    "outputs": [
+      "['apple', 'ape']",
+      "[]"
+    ],
+    "visible": true,
+    "trials": 0,
+    "suggestion": null
+  }
+]

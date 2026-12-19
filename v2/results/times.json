@@ -1,0 +1,61 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "results": [
+    {
+      "method": "lens",
+      "iteration": 0,
+      "seconds": 0.6661629999871366,
+      "calls": 1220,
+      "hits": 842
+    },
+    {
+      "method": "random",
+      "iteration": 0,
+      "seconds": 0.8107080000045244,
+      "calls": 1662,
+      "hits": 829
+    },
+    {
+      "method": "random",
+      "iteration": 1,
+      "seconds": 0.6930666000116616,
+      "calls": 1662,
+      "hits": 829
+    },
+    {
+      "method": "lens",
+      "iteration": 1,
+      "seconds": 0.6633886999916285,
+      "calls": 1220,
+      "hits": 842
+    },
+    {
+      "method": "lens",
+      "iteration": 2,
+      "seconds": 0.6425262999837287,
+      "calls": 1220,
+      "hits": 842
+    },
+    {
+      "method": "random",
+      "iteration": 2,
+      "seconds": 0.6384778999781702,
+      "calls": 1662,
+      "hits": 829
+    },
+    {
+      "method": "random",
+      "iteration": 3,
+      "seconds": 0.5914407999953255,
+      "calls": 1662,
+      "hits": 829
+    },
+    {
+      "method": "lens",
+      "iteration": 3,
+      "seconds": 0.47713899999507703,
+      "calls": 1220,
+      "hits": 842
+    }
+  ]
+}

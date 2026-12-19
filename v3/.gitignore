@@ -1,0 +1,5 @@
+.sources/
+.proposals/
+.hypothesis/
+__pycache__/
+*.tmp

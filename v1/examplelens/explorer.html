@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ExampleLens · Axis experiments</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#192e30;font:15px/1.55 "Segoe UI",sans-serif}
+header{background:#112e31;color:white}nav,main{width:min(1152px,92%);margin:auto}
+nav,.bar,.spread,.picker,.key{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav{padding:14px 0}nav strong{font-size:20px;letter-spacing:-.6px}nav span{margin-left:auto;font:12px Consolas,monospace;color:#c8ded9}
+main{padding:30px 0 48px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.5vw,42px);letter-spacing:-1.6px;line-height:1.24}
+h2{font-size:21px;letter-spacing:-.5px}h3{font-size:16px}.spread{justify-content:space-between}
+p,small,.hint{color:#526769}p{margin:6px 0 12px}small{font-size:13px}
+label,.cap{font-weight:600;font-size:13px;color:#425c5b}button,select{font:inherit;color:#133536;border:1px solid #cbd6d0;background:white;border-radius:7px;padding:7px 12px;cursor:pointer;max-width:100%}
+button:hover{background:#e1ede6}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true]{color:white;background:#155b53;border-color:#155b53}
+select{display:block;margin-top:4px;font-weight:500;font-size:15px}
+#group{min-width:195px}.switch{display:flex;gap:4px}.switch button{font-variant-numeric:tabular-nums}
+.board{background:white;border:1px solid #d9e0dc;border-radius:14px;overflow:hidden;margin-top:15px}
+.top{display:grid;grid-template-columns:1fr 1.16fr}.top>div,article{padding:22px 25px}.top>div+div,article+article{border-left:1px solid #e3e7e3}
+.numbers{display:flex;gap:32px;margin:14px 0 12px}.numbers strong{display:block;letter-spacing:-1.6px;font-size:38px;line-height:1.2}
+.green{color:#007164}.blue{color:#4d58a4}.pill{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12px;font-weight:600;background:#dff4e9;color:#0a634e}
+.warn{background:#fcebd5;color:#8a450c}.caption{font-size:12px;letter-spacing:1.25px;font-weight:700;text-transform:uppercase}
+.chart{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}
+.chart button{display:flex;flex-direction:column;align-items:center;padding:6px;border:1px solid transparent;background:#f8f9f7}
+.chart button[aria-pressed=true]{color:#163c3b;border-color:#799e94;background:#eef7f4}
+.sticks{height:90px;display:flex;align-items:flex-end;gap:6px;margin-top:4px}
+.sticks i{width:clamp(14px,2vw,25px);background:#00796c;border-radius:3px 3px 0 0}.sticks i+i{background:#6871bb}
+.chart b{font:13px Consolas,monospace}.chart small{font-size:12px}.chartscores{display:flex;gap:9px}
+.mini{font-size:13px}.picker{margin:12px 0;align-items:flex-end}.picker label:first-child{flex:1 1 265px;min-width:0}.picker select{width:100%}
+#pos{padding:7px 0;font-variant-numeric:tabular-nums;font-size:14px}
+.explore{margin-top:25px}#origin{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+.twins{display:grid;grid-template-columns:1fr 1fr}article{min-width:0}
+.tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1;font-size:13px;padding:5px 1px}
+.dot{display:inline-block;width:7px;height:7px;background:#c47b32;border-radius:50%;margin-right:5px}.dot.ok{background:#1c987c}
+.tabs [aria-pressed=true] .dot.ok{background:#82efd0}.tabs [aria-pressed=true] .dot:not(.ok){background:#ffba77}
+.grid{overflow:auto;margin:9px 0 12px;max-height:325px}table{border-collapse:separate;border-spacing:4px;width:100%;table-layout:auto}
+td{padding:6px 10px;font:14px Consolas,monospace;text-align:center;border-radius:4px;background:#f1f3f1;color:#34484a}
+tr:first-child td{background:#d9ede6;color:#14594f;font-weight:bold}
+.mono{font:14px/1.45 Consolas,monospace;overflow-wrap:anywhere;margin:2px 0 8px}
+details{border-top:1px solid #cdd8d0;margin-top:24px;padding-top:14px}summary{font-weight:600;cursor:pointer}
+details p{max-width:90ch}.k{color:#007164;font-weight:600}.intro{max-width:800px}
+@media(max-width:810px){.top,.twins{grid-template-columns:1fr}.top>div+div,article+article{border-left:0;border-top:1px solid #e3e7e3}.numbers{gap:24px}.top>div,article{padding:17px}.numbers strong{font-size:32px}nav span{font-size:11px}main{padding-top:18px}.picker{gap:8px}.picker label{width:100%}.chart{gap:3px}}
+</style></head>
+<body>
+<header><nav><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="2" y="2" width="10" height="10" rx="2" fill="#71d7b3"/><rect x="16" y="2" width="10" height="10" rx="2" fill="#eef5ed"/><rect x="2" y="16" width="10" height="10" rx="2" fill="#eef5ed"/><circle cx="21" cy="21" r="5" fill="#71d7b3"/></svg><strong>ExampleLens</strong><span id="ver"></span></nav></header>
+<main>
+<div class="spread"><h1>Rows or columns?</h1>
+<div class="bar"><label>Dataset<select id="group"><option value="transfer">pandas · 432 cases</option><option value="original">NumPy · 30 cases</option></select></label>
+<label>Operation<select id="op"></select></label></div></div>
+<p class="intro">Compare edits that make a change of axis visible. A case succeeds if at least one edit changes a finite value while keeping the output shape identical.</p>
+<section class="board top">
+<div><div class="spread"><h2>Case success</h2><div class="switch" id="budget" aria-label="Attempt limit"></div></div>
+<div class="numbers" id="scores" aria-live="polite"></div><div class="hint mini" id="takeaway"></div></div>
+<div><div class="spread"><h3>Cases solved by attempt limit</h3><small class="mini">Cumulative %</small></div>
+<div id="chart" class="chart"></div><small id="population"></small></div></section>
+<div class="spread explore"><h2>Inspect a case</h2><button id="miss"></button></div>
+<div class="picker"><label>Operation and input<select id="case"></select></label>
+<label>Result at selected limit<select id="filter"><option value="all">All outcomes</option><option value="miss">Structured miss</option><option value="s">Only structured succeeded</option><option value="r">Only random succeeded</option><option value="both">Both succeeded</option><option value="neither">Neither succeeded</option></select></label>
+<div class="bar"><button id="prev" aria-label="Previous case">←</button><span id="pos"></span><button id="next" aria-label="Next case">→</button></div></div>
+<div id="origin"></div><div class="board twins" id="twins"></div>
+<p class="mini">The shaded first row preserves the input. A single value receives one trailing zero. Select a numbered attempt to see its matrix and both outputs. A green dot marks a successful attempt.</p>
+<details><summary>How to interpret the results</summary>
+<p>The overview compares structured edits with the mean of ten random runs, seeds 7219–7228. A case counts once, at its first successful attempt. The case browser and outcome filters use seed 7219. Each method gets up to four edits.</p>
+<p>The pandas sample combines 36 unique numeric vectors from Series documentation with 12 DataFrame operations. Of 274 candidate lines, 75 met the parser and size criteria. These 432 constructed cases share inputs. The NumPy sample reuses 30 one-dimensional inputs from the earlier pilot.</p>
+<p>To make the two axes comparable, the program expands each vector into a square matrix. It fills added rows with zeros, a positive constant, a negative constant or a stripe. Random trials draw individual cells from a small alphabet. Both methods add a missing value on the fourth trial for floating inputs.</p>
+<p>Differences confined to missing or infinite values do not count. Numeric comparisons use relative tolerance 1e-7 and absolute tolerance 1e-10 for floats. The results measure output contrasts. No participants were tested.</p>
+</details>
+</main>
+<script type="application/json" id="data"><!--BENCHMARK--></script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let N=4, chosen='sum-e1a9ca5936b9', list=[], index=0;
+const percent=(x,n)=>(x*100/n).toFixed(1)+'%';
+const win=(r,k,n)=>r[k].slice(0,n).some(t=>t.kind==='values');
+function stats(rows,n){
+ const structured=rows.filter(r=>win(r,'structured',n)).length;
+ const seeds=Array.from({length:10},(_,s)=>rows.filter(r=>r.hits[s]!=null&&r.hits[s]<=n).length);
+ return {structured,seeds,avg:seeds.reduce((a,b)=>a+b,0)/seeds.length};
+}
+function operations(){
+ const names=[...new Set(data[$('group').value].map(r=>r.api))].sort();
+ $('op').replaceChildren(new Option('All operations',''),...names.map(name=>new Option(name,name)));
+}
+function summary(){
+ const rows=data[$('group').value].filter(r=>!$('op').value||r.api===$('op').value);
+ const size=rows.length, s=stats(rows,N), diff=(s.structured-s.avg)*100/size;
+ const boxes=[['Structured',s.structured,'green',s.structured+' / '+size+' cases'],['Random mean',s.avg,'blue',Math.min(...s.seeds)+'–'+Math.max(...s.seeds)+' / '+size+' cases']];
+ $('scores').innerHTML=boxes.map(([name,x,c,info])=>'<div><span class="caption '+c+'">'+name+'</span><strong class="'+c+'">'+percent(x,size)+'</strong><small>'+info+'</small></div>').join('');
+ $('takeaway').textContent='With '+N+' attempt'+(N===1?'':'s')+', '+(Math.abs(diff)<0.00001?'the methods tie.':(diff>0?'structured edits':'random edits')+' lead by '+Math.abs(diff).toFixed(1)+' percentage points.')+' Random range across 10 seeds.';
+ $('budget').innerHTML='';$('chart').innerHTML='';
+ for(let i=1;i<=4;i++){
+   const {structured,avg}=stats(rows,i);
+   for(const id of ['budget','chart']){
+     const el=document.createElement('button');
+     el.setAttribute('aria-pressed',String(i===N));el.onclick=()=>{N=i;summary();$(id).children[i-1].focus()};
+     el.setAttribute('aria-label',i+' attempts, structured '+percent(structured,size)+', random '+percent(avg,size));
+     if(id==='budget')el.textContent=i;
+     else el.innerHTML='<div class="chartscores"><b class="green">'+percent(structured,size).slice(0,-1)+'</b><b class="blue">'+percent(avg,size).slice(0,-1)+'</b></div><div class="sticks"><i style="height:'+percent(structured,size)+'"></i><i style="height:'+percent(avg,size)+'"></i></div><small>'+i+' tr'+(i===1?'y':'ies')+'</small>';
+     $(id).append(el);
+   }
+ }
+ $('population').textContent=$('group').value==='transfer'?'pandas · 36 source vectors reused across operations':'NumPy · cases drawn from the original pilot';
+ const misses=size-s.structured;
+ $('miss').textContent='Inspect structured misses ('+misses+')';$('miss').disabled=!misses;
+ list=rows.filter(r=>{
+  const a=win(r,'structured',N), b=win(r,'random',N);
+  return {all:true,miss:!a,r:!a&&b,s:a&&!b,both:a&&b,neither:!a&&!b}[$('filter').value];
+ });
+ $('case').replaceChildren(...list.map(r=>new Option(r.api+'   '+r.input,r.id)));
+ $('case').disabled=!list.length;
+ pick(Math.max(0,list.findIndex(r=>r.id===chosen)));
+}
+function pick(i){
+ index=i;const row=list[i];
+ $('prev').disabled=i===0;$('next').disabled=i>=list.length-1;
+ $('pos').textContent=(row?i+1:0)+' / '+list.length;
+ $('twins').replaceChildren();
+ if(!row){$('origin').textContent='No matching cases. Select another outcome or change the attempt limit.';return}
+ chosen=row.id;$('case').value=chosen;
+ $('origin').textContent=row.id+'  ·  '+(row.source.length?'Input from '+row.source[0]:'NumPy pilot');
+ if(row.source.length>1){
+   const more=document.createElement('button');more.className='mini';more.style='margin-left:6px;padding:1px 6px';
+   const rest=document.createElement('span');rest.textContent=' '+row.source.slice(1).join(', ');rest.hidden=true;
+   const label='Show '+(row.source.length-1)+' more sources';more.textContent=label;
+   more.onclick=()=>{rest.hidden=!rest.hidden;more.textContent=rest.hidden?label:'Hide additional sources'};
+   $('origin').append(more,rest);
+ }
+ for(const k of ['structured','random']){
+    const article=document.createElement('article');$('twins').append(article);
+    const trials=row[k].slice(0,N);
+    const render=i=>{
+      const a=trials[i], worked=trials.filter(t=>t.kind==='values').length;
+      const label=k==='structured'?'Structured':'Random · 7219';
+      article.innerHTML='<div class="spread"><h3 class="'+(k==='structured'?'green':'blue')+'">'+label+'</h3><span class="pill '+(worked?'':'warn')+'">'+worked+' of '+N+' successful</span></div><div class="tabs"></div>';
+      trials.forEach((t,j)=>{
+        const b=document.createElement('button'); b.innerHTML='<span class="dot '+(t.kind==='values'?'ok':'')+'"></span>Try '+(j+1);
+        b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>{render(j);article.querySelectorAll('button')[j].focus()};article.querySelector('.tabs').append(b);
+      });
+      const titles={values:'Values differ',hidden:'Same output',nonfinite:'Only nonfinite differences',invalid:'Invalid attempt',shape:'Output shapes differ'};
+      const table=a.matrix.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('');
+      const output=a.kind==='invalid'?'<p>'+esc(a.reason)+'</p>':'<small>Across rows · axis 0</small><div class="mono">'+esc(a.columns)+'</div><small>Across columns · axis '+($('group').value==='transfer'?'1':'−1')+'</small><div class="mono">'+esc(a.rows)+'</div>';
+      article.insertAdjacentHTML('beforeend','<div class="mini">'+titles[a.kind]+'</div><div class="grid"><table aria-label="'+label+' input"><tbody>'+table+'</tbody></table></div>'+output);
+    };
+    render(Math.max(0,trials.findIndex(t=>t.kind==='values')));
+ }
+}
+$('ver').textContent='NumPy '+data.versions.numpy+'   /   pandas '+data.versions.pandas;
+$('prev').onclick=()=>pick(index-1);$('next').onclick=()=>pick(index+1);
+$('case').onchange=()=>pick($('case').selectedIndex);
+$('filter').onchange=summary;$('miss').onclick=()=>{$('filter').value='miss';summary()};
+$('group').onchange=()=>{operations();$('filter').value='all';summary()};
+$('op').onchange=()=>{$('filter').value='all';summary()};
+operations();summary();
+</script></body></html>

@@ -1,0 +1,11 @@
+.bench/
+.typed/
+.pygen/
+.sources/
+.tools/
+*.parquet
+*.tmp
+*.zip
+__pycache__/
+.pytest_cache/
+.hypothesis/

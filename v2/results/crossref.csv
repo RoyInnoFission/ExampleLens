@@ -1,0 +1,237 @@
+doi,title,type,year,filter,query_rank
+10.1002/stvr.1593,Behaviour abstraction adequacy criteria for API call protocol testing,journal-article,2015,no method in title,Q1.1
+10.2139/ssrn.5294994,Suitable Software Automation Testing Tools for Microservices Architectures API Testing,posted-content,2025,other venue type,Q1.2
+10.1201/9781003145110-16,Cypress-based API Testing,book-chapter,2021,other venue type,Q1.3
+10.1109/icstw72326.2026.00047,Combinatorial Test Generation Tool for REST API with Variable-Length Arrays,proceedings-article,2026,screen,Q1.4
+10.1109/apsec57359.2022.00036,Two-Stage Patch Synthesis for API Migration from Single API Usage Example,proceedings-article,2022,screen,Q1.5
+10.1109/icst.2017.19,Private API Access and Functional Mocking in Automated Unit Test Generation,proceedings-article,2017,screen,Q1.6
+10.1109/icsea.2010.28,CoDocent: Support API Usage with Code Example and API Documentation,proceedings-article,2010,screen,Q1.7
+10.1017/cbo9780511997310.038,Pairwise Testing Example,other,2010,other venue type,Q1.8
+10.1002/stvr.1848,Adversarial example‐based test case generation for black‐box speech recognition systems,journal-article,2023,screen,Q1.9
+10.1109/icst69053.2026.00064,Automated REST API Black-box Test Generation in Practice: An Experience Report from Industry,proceedings-article,2026,screen,Q1.10
+10.1017/cbo9780511547041.034,Boundary Analysis Example,other,2001,other venue type,Q1.11
+10.1017/cbo9780511997310.037,State Transition Example,other,2010,other venue type,Q1.12
+10.1017/cbo9780511997310.035,Equivalence Partition Example,other,2010,other venue type,Q1.13
+10.1017/cbo9780511547041.033,Equivalence Partition Example,other,2001,other venue type,Q1.14
+10.1017/cbo9780511547041.035,State Transition Example,other,2001,other venue type,Q1.15
+10.1002/stvr.4370020103,An example of testing versus verification,journal-article,1992,screen,Q1.16
+10.1017/cbo9780511997310.036,Boundary Value Analysis Example,other,2010,other venue type,Q1.17
+10.1145/2632168.2638828,Automated test generation for API proxy code (invited talk abstract),proceedings-article,2014,screen,Q1.18
+10.34218/ijcsa_04_03_002,SUITABLE SOFTWARE AUTOMATION TESTING TOOLS FOR MICROSERVICES ARCHITECTURES API TESTING,journal-article,2025,no method in title,Q1.19
+10.5220/0010973600003119,Code Generation by Example,proceedings-article,2022,outside title scope,Q1.20
+10.1109/icstw.2017.71,Cloud API Testing,proceedings-article,2017,no method in title,Q1.21
+10.4018/978-1-6684-3702-5.ch055,Framework for Reusable Test Case Generation in Software Systems Testing,book-chapter,2022,other venue type,Q1.22
+10.1007/s10664-021-10000-w,FACER: An API usage-based code-example recommender for opportunistic reuse,journal-article,2021,screen,Q1.23
+10.1109/icse-seip.2017.11,Automated example oriented REST API documentation at Cisco,proceedings-article,2017,screen,Q1.24
+10.1109/saner.2016.79,Towards Building API Usage Example Metrics,proceedings-article,2016,screen,Q1.25
+10.1017/cbo9780511997310.043,Pragmatic Test Process Adoption – a Real-World Example,other,2010,other venue type,Q1.26
+10.1007/978-1-4419-7148-7_9,Tutorial Example – SYN Tools for Stateless Components,book-chapter,2010,other venue type,Q1.27
+10.1109/icst69053.2026.00060,Systematic API Testing Through Model Checking and Executable Contracts,proceedings-article,2026,no method in title,Q1.28
+10.1109/qrs.2017.11,RESTful API Automated Test Case Generation,proceedings-article,2017,screen,Q1.29
+10.1115/1.859803.ch11,Hydrostatic Testing and Brittle Fracture,book-chapter,2011,other venue type,Q1.30
+10.1002/stvr.4370020405,Dynamic method for software test data generation,journal-article,1992,screen,Q1.31
+10.1515/9783111677798-202,Preface,book-chapter,2025,other venue type,Q1.32
+10.1515/9783111677798-toc,Contents,book-chapter,2025,other venue type,Q1.33
+10.1515/9783111677798-fm,Frontmatter,book-chapter,2025,other venue type,Q1.34
+10.1515/9783111677798-013,Index,book-chapter,2025,other venue type,Q1.35
+10.1002/stvr.1913,DSKIPP: A Prompt Method to Enhance the Reliability in LLMs for Java API Recommendation Task,journal-article,2025,no method in title,Q1.36
+10.46610/jocses.2024.v10i03.004,Automating API Performance Testing with CI/CD Pipelines,journal-article,2024,no method in title,Q1.37
+10.2139/ssrn.5263658,Optiattack: Optimization-Based Adversarial Example Generation Software,posted-content,2025,other venue type,Q1.38
+10.4028/www.scientific.net/amr.264-265.60,Mathematical Modeling of Flow Behaviour of API-X70 during Hot Torsion Testing,journal-article,2011,no method in title,Q1.39
+10.1109/tse.2021.3093246,Assisting Example-Based API Misuse Detection via Complementary Artificial Examples,journal-article,2022,screen,Q1.40
+10.1002/smr.2490,AmPyfier: Test amplification in Python,journal-article,2022,screen,Q2.1
+10.1109/saner53432.2022.00136,Type Profiling to the Rescue: Test Amplification in Python and Smalltalk,proceedings-article,2022,screen,Q2.2
+10.5753/eres.2020.13722,Search-based Test Data Generation for Mutation Testing: a tool for Python programs,proceedings-article,2020,screen,Q2.3 Q6.16
+10.5220/0010481103970404,Using Type Analysis for Dealing with Incompetent Mutants in Mutation Testing of Python Programs,proceedings-article,2021,screen,Q2.4 Q6.9
+10.1145/3744916.3787804,Hybrid Fault-Driven Mutation Testing for Python,proceedings-article,2026,screen,Q2.5
+10.1007/s10664-022-10248-w,An empirical study of automated unit test generation for Python,journal-article,2023,screen,Q2.6
+10.1109/msr.2019.00027,Test Coverage in Python Programs,proceedings-article,2019,no method in title,Q2.7
+10.1109/taicpart.2007.4344101,On Test Data Generation of Object-Oriented Software,proceedings-article,2007,screen,Q2.8 Q3.16
+10.1109/icstw.2014.24,Experimental Evaluation of Mutation Testing Approaches to Python Programs,proceedings-article,2014,screen,Q2.9 Q6.22
+10.1007/s10664-021-10094-2,Developer-centric test amplification,journal-article,2022,screen,Q2.10
+10.1016/j.jpi.2025.100442,ARMSprimer3: An open-source primer design Python program for amplification refractory mutation system PCR (ARMS-PCR),journal-article,2025,screen,Q2.11
+10.1145/1138929.1138938,Testing software modelling tools using data mutation,proceedings-article,2006,screen,Q2.12
+10.4018/978-1-59140-851-2.ch007,Test-Case Mutation,book-chapter,2007,other venue type,Q2.13
+10.1145/3555228.3555280,TEMPY: Test Smell Detector for Python,proceedings-article,2022,no method in title,Q2.14
+10.1109/taic.part.2007.11,On Test Data Generation of Object-Oriented Software,proceedings-article,2007,screen,Q2.15 Q3.24
+10.21105/joss.04433,"BTE: a Python module for pandemic-scale
+mutation-annotated phylogenetic trees",journal-article,2022,screen,Q2.16
+10.1007/s10664-022-10169-8,Small-Amp: Test amplification in a dynamically typed language,journal-article,2022,screen,Q2.17
+10.1109/issre.2015.7381798,Mutation-based test-case prioritization in software evolution,proceedings-article,2015,screen,Q2.18
+10.1017/cbo9780511813832.002,Python for Software Design,book-chapter,2009,other venue type,Q2.19
+10.5220/0012698600003687,Security Testing of RESTful APIs with Test Case Mutation,proceedings-article,2024,screen,Q2.20
+10.1145/3474624.3477066,Handling Test Smells in Python: Results from a Mixed-Method Study,proceedings-article,2021,no method in title,Q2.21
+10.1016/j.infsof.2013.07.004,Mutation-oriented test data augmentation for GUI software fault localization,journal-article,2013,screen,Q2.22
+10.17504/protocols.io.3byl4jb78lo5/v1,DNA - Ball Python DNA Amplification with TFEC primers v1,posted-content,2022,other venue type,Q2.23
+10.1109/iwast.2013.6595801,Automatic test generation for mutation testing on database applications,proceedings-article,2013,screen,Q2.24 Q3.31
+10.1016/0027-5107(94)90166-x,Fluctuation test for two-stage mutations: application to gene amplification,journal-article,1994,screen,Q2.25
+10.1109/saner-c62648.2024.00029,Test Case Generation for Python Libraries Using Dependent Projects' Test-Suites,proceedings-article,2024,screen,Q2.26
+10.1109/asiancon51346.2021.9544984,Software Integration Test Report Analysis Automation Using Python,proceedings-article,2021,no method in title,Q2.27
+10.1002/stvr.1871,Test case prioritization and mutation testing,journal-article,2023,screen,Q2.28
+10.1109/icse-companion55297.2022.9793730,Pynguin: Automated Unit Test Generation for Python,proceedings-article,2022,screen,Q2.29
+10.1016/j.jss.2009.06.031,Should software testers use mutation analysis to augment a test set?,journal-article,2009,screen,Q2.30
+10.1007/s11219-020-09534-x,Test-driven development with mutation testing – an experimental study,journal-article,2020,screen,Q2.31
+10.1007/s10664-013-9299-z,Achieving scalable mutation-based generation of whole test suites,journal-article,2014,screen,Q2.32
+10.1002/stvr.1877,Test code evolution and mutation testing,journal-article,2024,screen,Q2.33
+10.1145/3510454.3516829,Pynguin,proceedings-article,2022,outside title scope,Q2.34
+10.21105/joss.04377,"PyCUTEst: an open source Python package of optimization
+test problems",journal-article,2022,no method in title,Q2.35
+10.1016/j.infsof.2012.02.004,Mutation based test case generation via a path selection strategy,journal-article,2012,screen,Q2.36
+10.1145/3644032.3644443,Using GitHub Copilot for Test Generation in Python: An Empirical Study,proceedings-article,2024,screen,Q2.37
+10.1145/1982595.1982606,Using conditional mutation to increase the efficiency of mutation analysis,proceedings-article,2011,outside title scope,Q2.38
+10.1109/seaa60479.2023.00054,A Trend Analysis of Test Smells in Python Test Code Over Commit History,proceedings-article,2023,no method in title,Q2.39
+10.5334/jors.427,pyHomogeneity: A Python Package for Homogeneity Test of Time Series Data,journal-article,2023,no method in title,Q2.40
+10.1145/1831708.1831728,Mutation-driven generation of unit tests and oracles,proceedings-article,2010,screen,Q3.1
+10.1109/tse.2011.93,Mutation-Driven Generation of Unit Tests and Oracles,journal-article,2012,screen,Q3.2
+10.1016/j.infsof.2012.08.009,Automated generation of test oracles using a model-driven approach,journal-article,2013,screen,Q3.3
+10.1109/icstw.2016.11,Test Oracles and Test Script Generation in Combinatorial Testing,proceedings-article,2016,screen,Q3.4
+10.1145/2591062.2591078,Automatic generation of cost-effective test oracles,proceedings-article,2014,screen,Q3.5
+10.1007/978-3-319-25964-2_5,Metaheuristic Optimisation and Mutation-Driven Test Data Generation,book-chapter,2016,other venue type,Q3.6
+10.3233/978-1-61499-800-6-480,Leveraging Test Case Generation in the Testing Process &ndash; An Integration of Human Oracles with Derived Oracles,book-chapter,2017,other venue type,Q3.7
+10.1109/confluence.2014.6949311,Generation of test oracles using neural network and decision tree model,proceedings-article,2014,screen,Q3.8
+10.1145/3472675.3473974,Using machine learning to generate test oracles: a systematic literature review,proceedings-article,2021,screen,Q3.9
+10.23940/ijpe.25.05.p1.235248,Fusion Mutation-Based Test Generation and XGBoost-Driven Prioritization for Image Classification DNNs,journal-article,2025,screen,Q3.10
+10.1109/mc.2025.3625694,"LLM-Powered Security Test Generation: Oracles, Vulnerability Probes, and Adversarial Inputs",journal-article,2026,screen,Q3.11
+10.1023/a:1008711707946,Automatic Generation of Test Oracles—From Pilot Studies to Application,journal-article,2001,screen,Q3.12
+10.1142/s0218194013500113,USING TEST ORACLES AND FORMAL SPECIFICATIONS WITH TEST-DRIVEN DEVELOPMENT,journal-article,2013,screen,Q3.13
+10.1109/taicpart.2007.4344102,Automatic Test-Data Generation: An Immunological Approach,proceedings-article,2007,screen,Q3.14
+10.1109/csse.2008.774,Artificial Neural Network for Automatic Test Oracles Generation,proceedings-article,2008,screen,Q3.15
+10.1145/3472675,Proceedings of the 1st International Workshop on Test Oracles,proceedings,2021,other venue type,Q3.17
+10.1109/taic.part.2007.24,Automatic Test-Data Generation: An Immunological Approach,proceedings-article,2007,screen,Q3.18
+10.1109/taicpart.2007.4344120,Mutant Minimization for Model-Checker Based Test-Case Generation,proceedings-article,2007,screen,Q3.19
+10.1145/3540250.3559080,Automated generation of test oracles for RESTful APIs,proceedings-article,2022,screen,Q3.20
+10.21275/sr25916082410,AI-Driven Test Case Generation for Continuous Integration of Software Development,journal-article,2025,screen,Q3.21
+10.1109/seaa60479.2023.00058,Towards Automatic Generation of Amplified Regression Test Oracles,proceedings-article,2023,screen,Q3.22
+10.1145/3597926.3598114,AGORA: Automated Generation of Test Oracles for REST APIs,proceedings-article,2023,screen,Q3.23
+10.21203/rs.3.rs-5380954/v1,Improving Test-Driven Development with Automated Test Case Generation from Use Case Specifications,posted-content,2024,other venue type,Q3.25
+10.1109/test.2010.5699307,Mutation-based diagnostic test generation for hardware design error diagnosis,proceedings-article,2010,screen,Q3.26
+10.1109/taic.part.2007.30,Mutant Minimization for Model-Checker Based Test-Case Generation,proceedings-article,2007,screen,Q3.27
+10.1007/978-1-4757-5939-6_5,Mutation of Model Checker Specifications for Test Generation and Evaluation,book-chapter,2001,other venue type,Q3.28
+10.1145/3127041.3127049,"Model-based, mutation-driven test case generation via heuristic-guided branching search",proceedings-article,2017,screen,Q3.29
+10.1145/3289256,"Model-based, Mutation-driven Test-case Generation Via Heuristic-guided Branching Search",journal-article,2019,screen,Q3.30
+10.1016/j.chb.2024.108493,Enhancing software quality assurance in ubiquitous learning environments through mutation testing and diverse test oracles,journal-article,2025,screen,Q3.32
+10.3724/sp.j.1016.2008.01025,A New Approach to Automated Test Data Generation in Mutation Testing,journal-article,2009,screen,Q3.33
+10.1109/ikt65497.2024.10892655,Enhancing Mutation Testing Through Grammar Fuzzing and Parse Tree-Driven Mutation Generation,proceedings-article,2024,screen,Q3.34
+10.2139/ssrn.6143746,Security Unit Test Generation for LLM-Produced Code Using Constraint-Based Mutation Authors,posted-content,2026,other venue type,Q3.35
+10.1109/ccece.2010.5575202,Specification-based test oracles with JUnit,proceedings-article,2010,screen,Q3.36
+10.1109/taicpart.2007.4344093,Kiasan/KUnit: Automatic Test Case Generation and Analysis Feedback for Open Object-oriented Systems,proceedings-article,2007,screen,Q3.37
+10.1109/ast.2015.8,Building Test Oracles by Clustering Failures,proceedings-article,2015,screen,Q3.38
+10.1016/b978-0-12-800160-8.00001-2,Automated Test Oracles,book-chapter,2014,other venue type,Q3.39
+10.1007/978-3-031-22057-9_2,Unit Testing and Test-Driven Development (TDD),book-chapter,2023,other venue type,Q3.40
+10.1145/2610384.2610401,Semantic differential repair for input validation and sanitization,proceedings-article,2014,outside title scope,Q4.1
+10.1017/cbo9780511809163.005,Input Space Partitioning,book-chapter,2008,other venue type,Q4.2
+10.1145/3808162,LLM-Assisted Input-Requirement-Aware Differential Testing of Array Programming Frameworks,journal-article,2026,screen,Q4.3
+10.1002/stvr.388,Generating input data structures for automated program testing,journal-article,2008,screen,Q4.4
+10.1002/0471722324.ch9,Input Domain Partitioning and Boundary Testing,other,2005,other venue type,Q4.5
+10.1002/stvr.1627,Evaluating code‐based test input generator tools,journal-article,2017,screen,Q4.6
+10.1002/stvr.453,A test purpose‐based approach for testing timed input output automata,journal-article,2011,no method in title,Q4.7
+10.1515/9783110816006.111,Chapter 6 Test Input Generation,book-chapter,1996,other venue type,Q4.8
+10.1109/icstw.2009.25,Checking Sequence Generation Using State Distinguishing Subsequences,proceedings-article,2009,outside title scope,Q4.9
+10.1007/s10664-006-9025-1,Input validation analysis and testing,journal-article,2006,no method in title,Q4.10
+10.1145/2338965.2336760,ViewPoints: differential string analysis for discovering client- and server-side input validation inconsistencies,proceedings-article,2012,outside title scope,Q4.11
+10.1002/stvr.1796,GPU acceleration of finite state machine input execution: Improving scale and performance,journal-article,2021,outside title scope,Q4.12
+10.1109/icst.2009.26,Penetration Testing with Improved Input Vector Identification,proceedings-article,2009,no method in title,Q4.13
+10.1002/stvr.1912,Metamorphic Testing on Scientific Programs for Solving Second‐Order Elliptic Differential Equations,journal-article,2024,screen,Q4.14
+10.1109/icst69053.2026.00010,Analyzing the Latent Input Space of LLMs for Systematic Prompt Testing,proceedings-article,2026,no method in title,Q4.15
+10.1023/a:1018931214684,Feasible input domain partitioning in software testing: RCS case study,journal-article,1997,no method in title,Q4.16
+10.1002/stvr.1498,Sound and mechanised compositional verification of input‐output conformance,journal-article,2013,outside title scope,Q4.17
+10.1007/978-3-030-83128-8_9,Hybrid Differential Software Testing,book-chapter,2022,other venue type,Q4.18
+10.1109/tse.2003.1166585,Optimal transfer trees and distinguishing trees for testing observable nondeterministic finite-state machines,journal-article,2003,screen,Q4.19
+10.1109/icst.2011.40,On the Improvement of the Mutation Score Using Distinguishing Test Cases,proceedings-article,2011,screen,Q4.20
+10.1007/978-1-4471-0937-2_12,Modeling Software Dependability Growth under Input Partition Testing,book-chapter,1997,other venue type,Q4.21
+10.1145/2483760.2483787,Semi-valid input coverage for fuzz testing,proceedings-article,2013,no method in title,Q4.22
+10.1109/icst62969.2025.10989027,Differential Testing of Concurrent Classes,proceedings-article,2025,screen,Q4.23
+10.1109/compsac.2009.194,Asynchronous Input-Output Conformance Testing,proceedings-article,2009,no method in title,Q4.24
+10.1002/stvr.1754,Comparing the effectiveness of capture and replay against automatic input generation for Android graphical user interface testing,journal-article,2020,screen,Q4.25
+10.1109/icst53961.2022.00035,Automating Differential Testing with Overapproximate Symbolic Execution,proceedings-article,2022,screen,Q4.26
+10.1145/3254363,Session details: Technical session 8: concurrency and differential testing,proceedings-article,2010,screen,Q4.27
+10.1109/icst62969.2025.10988959,A Tale from the Trenches: Applying Metamorphic and Differential Testing to Bioinformatics Software,proceedings-article,2025,screen,Q4.28
+10.1109/icstw.2010.11,Generating Distinguishing Tests Using the Minion Constraint Solver,proceedings-article,2010,screen,Q4.29
+10.5220/0007807400150026,Test Input Partitioning for Automated Testing of Satellite On-board Image Processing Algorithms,proceedings-article,2019,no method in title,Q4.30
+10.1016/j.infsof.2008.07.001,Covering code behavior on input validation in functional testing,journal-article,2009,no method in title,Q4.31
+10.1109/icst60714.2024.00024,Assessing Quality Metrics for Neural Reality Gap Input Mitigation in Autonomous Driving Testing,proceedings-article,2024,no method in title,Q4.32
+10.1002/stvr.1766,Performance assessment based on stochastic differential equation and effort data for edge computing,journal-article,2021,outside title scope,Q4.33
+10.1145/2950290.2983953,Input-sensitive performance testing,proceedings-article,2016,no method in title,Q4.34
+10.1109/icstw.2019.00050,Crucial Tool Features for Successful Combinatorial Input Parameter Testing in an Industrial Application,proceedings-article,2019,screen,Q4.35
+10.1109/hicss.1996.495407,Input domain partitioning in software testing,proceedings-article,1996,no method in title,Q4.36
+10.1109/icst57152.2023.00059,Mining Attributed Input Grammars and their Applications in Fuzzing,proceedings-article,2023,outside title scope,Q4.37
+10.1109/icst62969.2025.10989044,Towards Cross-Build Differential Testing,proceedings-article,2025,screen,Q4.38
+10.1109/qsic.2006.8,Adaptive Random Testing with Enlarged Input Domain,proceedings-article,2006,no method in title,Q4.39
+10.1145/347324.348938,Simplifying failure-inducing input,proceedings-article,2000,outside title scope,Q4.40
+10.5220/0005983400480058,A New Approach to Feature-based Test Suite Reduction in Software Product Line Testing,proceedings-article,2016,screen,Q5.1
+10.1002/stvr.275,Test suite minimization for testing in context,journal-article,2003,screen,Q5.2
+10.5220/0007842502260237,Test Suite Minimization of Evolving Software Systems: A Case Study,proceedings-article,2019,screen,Q5.3
+10.1360/jos181287,An Approach for Optimizing Test Suite Based on Testing Requirement Reduction,journal-article,2007,screen,Q5.4
+10.1360/jos180821,An Approach for Optimizing Test Suite Based on Testing Requirement Reduction,journal-article,2007,screen,Q5.5
+10.1201/9781003079996-7,Nature-Inspired Approaches to Test Suite Minimization for Regression Testing,book-chapter,2020,other venue type,Q5.6
+10.4304/jsw.6.2.314-321,A Constraint-based Test Suite Reduction Method for Conservative Regression Testing,journal-article,2011,screen,Q5.7
+10.1049/iet-sen.2017.0130,DIV‐TBAT algorithm for test suite reduction in software testing,journal-article,2018,screen,Q5.8
+10.1109/sate.2017.12,Test Suite Minimization with Mutation Testing-Based Many-Objective Evolutionary Optimization,proceedings-article,2017,screen,Q5.9
+10.1109/icst53961.2022.00052,Summary of An Effective Formulation of the Multi-Criteria Test Suite Minimization Problem,proceedings-article,2022,screen,Q5.10
+10.1145/2931037.2931067,Energy-aware test-suite minimization for Android apps,proceedings-article,2016,screen,Q5.11
+10.15514/syrcose-2007-1-13,Test Suite Reduction for Regression Testing of Simple Interactions between Two Software Modules,proceedings-article,2007,screen,Q5.12
+10.1109/sera57763.2023.10197757,A Test Suite Minimization Technique for Testing Numerical Programs,proceedings-article,2023,screen,Q5.13
+10.1002/stvr.256,Empirical studies of test‐suite reduction,journal-article,2002,screen,Q5.14
+10.1007/978-0-387-35381-4_9,Test suite minimization for testing in context,book-chapter,1998,other venue type,Q5.15
+10.1002/stvr.1626,Test suite completeness and black box testing,journal-article,2017,no method in title,Q5.16
+10.1109/icstw50294.2020.00043,Toward an Encoding Approach to Interaction-based Test Suite Minimization,proceedings-article,2020,screen,Q5.17
+10.4018/978-1-6684-3702-5.ch056,An Effective Approach to Test Suite Reduction and Fault Detection Using Data Mining Techniques,book-chapter,2022,other venue type,Q5.18
+10.5220/0015051900004015,Temporal Modeling of Change History for Black-Box Test Suite Minimization,proceedings-article,2026,screen,Q5.19
+10.1166/asl.2016.7074,A Test Suite Reduction Approach for Software Unit Testing,journal-article,2016,screen,Q5.20
+10.2139/ssrn.3351061,A New Technique for Test Suite Minimization in Regression Testing,posted-content,2019,other venue type,Q5.21
+10.1109/icst69053.2026.00093,An Adaptive Hybrid Quantum-Classical Framework for Test Suite Minimization via Quantum Approximate Optimization Algorithm,proceedings-article,2026,screen,Q5.22
+10.1017/cbo9781139196185.008,"Selection, Minimization and Prioritization of Test Cases for Regression Testing",book-chapter,2011,other venue type,Q5.23
+10.1145/2610384.2610416,FLOWER: optimal test suite reduction as a network maximum flow,proceedings-article,2014,screen,Q5.24
+10.1109/iccons.2017.8250554,DDF: Diversity Dragonfly Algorithm for cost-aware test suite minimization approach for software testing,proceedings-article,2017,screen,Q5.25
+10.1007/978-3-031-07297-0_1,NGA-II-Based Test Suite Minimization in Software,book-chapter,2022,other venue type,Q5.26
+10.1145/3213846.3213875,Evaluating test-suite reduction in real software evolution,proceedings-article,2018,screen,Q5.27
+10.1134/s0361768809050041,A method of test-suite reduction for regression integration testing,journal-article,2009,screen,Q5.28
+10.1007/s40012-013-0023-3,Software testing optimization through test suite reduction using fuzzy clustering,journal-article,2013,screen,Q5.29
+10.1016/j.infsof.2012.01.007,Improving the effectiveness of test suite reduction for user-session-based testing of web applications,journal-article,2012,screen,Q5.30
+10.1109/sate.2016.21,Distance-Based Test-Suite Reduction for Efficient Testing-Based Fault Localization,proceedings-article,2016,screen,Q5.31
+10.1109/icst46399.2020.00031,STICCER: Fast and Effective Database Test Suite Reduction Through Merging of Similar Test Cases,proceedings-article,2020,screen,Q5.32
+10.1109/icstw50294.2020.00084,Regression Test Suite Reduction for Cloud Systems,proceedings-article,2020,screen,Q5.33
+10.1109/icstw.2014.14,Test Suite Reduction by Combinatorial-Based Coverage of Event Sequences,proceedings-article,2014,screen,Q5.34
+10.1109/icstw50294.2020.00068,On Using k-means Clustering for Test Suite Reduction,proceedings-article,2020,screen,Q5.35
+10.1109/icst53961.2022.00028,TESRAC: A Framework for Test Suite Reduction Assessment at Scale,proceedings-article,2022,screen,Q5.36
+10.1007/978-3-642-41707-8_10,Variations over Test Suite Reduction,book-chapter,2013,other venue type,Q5.37
+10.1016/j.infsof.2014.04.013,Test suite reduction methods that decrease regression testing costs by identifying irreplaceable tests,journal-article,2014,screen,Q5.38
+10.35940/ijrte.d6885.118419,Importance of an Effective Test Suite Minimization Technique in Software Testing,journal-article,2019,screen,Q5.39
+10.1109/icse.2013.6606564,Interaction-based test-suite minimization,proceedings-article,2013,screen,Q5.40
+10.1201/9780123785794-6,Chapter2 Python Data Basics,book-chapter,2011,other venue type,Q6.1
+10.25080/majora-7ddc1dd1-007,pyjanitor: A Cleaner API for Cleaning Data,proceedings-article,2019,no method in title,Q6.2
+10.25080/gerudo-f2bc6f59-029,Python Array API Standard: Toward Array Interoperability in the Scientific Python Ecosystem,dataset,2023,other venue type,Q6.3
+10.1145/3728945,Identifying Multi-parameter Constraint Errors in Python Data Science Library API Documentation,journal-article,2025,screen,Q6.4
+10.1201/9780123785794-17,Data Flow in Maya,book-chapter,2011,other venue type,Q6.5
+10.25080/majora-212e5952-016,A New Python API for Webots Robotics Simulations,proceedings-article,2022,no method in title,Q6.6
+10.1201/9780123785794-15,Understanding C++ and the API Documentation,book-chapter,2011,other venue type,Q6.7
+10.1201/9781003324997-9,"Expected Value, Parameter Estimation, and Hypothesis Tests on Sample Means",book-chapter,2024,other venue type,Q6.8
+10.1007/978-3-030-25943-3_24,Python DB-API,book-chapter,2019,other venue type,Q6.10
+10.1007/978-3-031-40336-1_33,Python DB-API,book-chapter,2023,other venue type,Q6.11
+10.1007/978-981-19-7702-2_1,Python and Data Science,book-chapter,2023,other venue type,Q6.12
+10.15460/apimagazin.2021.2.2.77,Einführung in die Datenvisualisierung mit Python,journal-article,2021,no method in title,Q6.13
+10.2514/6.2023-1225,Python based API to post-process CFD data,proceedings-article,2023,no method in title,Q6.14
+10.1093/bioinformatics/btv543,PyPDB: a Python API for the Protein Data Bank,journal-article,2015,no method in title,Q6.15
+10.1007/978-981-19-7702-2_2,Basic Python Programming for Data Science,book-chapter,2023,other venue type,Q6.17
+10.36463/idw.2022.0733,JAXA Earth API for Python : Open-Source API for Efficient and Effective Satellite Data Distribution,journal-article,2022,no method in title,Q6.18
+10.1007/978-981-19-7702-2_3,Advanced Python Programming for Data Science,book-chapter,2023,other venue type,Q6.19
+10.25080/majora-7ddc1dd1-00d,Parameter Estimation Using the Python Package pymcmcstat,proceedings-article,2019,screen,Q6.20
+10.1201/9780123785794-7,Writing Python Programs in Maya,book-chapter,2011,other venue type,Q6.21
+10.1007/978-1-4842-2802-9,The Blender Python API,book,2017,other venue type,Q6.23
+10.5220/0013944200004919,"Kite Connect, Uplink and Smart API: A Comprehensive Study of Python API Libraries",proceedings-article,2025,no method in title,Q6.24
+10.1007/978-981-19-7702-2_5,Data analysis with Python,book-chapter,2023,other venue type,Q6.25
+10.1007/978-981-19-7702-2_4,Data wrangling with Python,book-chapter,2023,other venue type,Q6.26
+10.1201/9780123785794-8,Modules,book-chapter,2011,other venue type,Q6.27
+10.1007/978-1-4842-6942-8_8,Python and ibm_db,book-chapter,2021,other venue type,Q6.28
+10.25080/majora-ebaa42b7-008,PyModel: Model-based testing in Python,proceedings-article,2011,no method in title,Q6.29
+10.6019/tol.impcsolrapi-t.2024.00001.1,Accessing Mouse Phenotypes and Disease Associations with the IMPC Solr API: A complete Python guide,posted-content,2024,other venue type,Q6.30
+10.1201/9780123785794,Maya Python for Games and Film,reference-book,2011,other venue type,Q6.31
+10.1007/978-1-4842-6942-8,Foundation Db2 and Python,book,2021,other venue type,Q6.32
+10.32614/cran.package.pysd2r,pysd2r: API to 'Python' Library 'pysd',dataset,2018,other venue type,Q6.33
+10.1109/msr.2012.6224275,Discovering complete API rules with mutation testing,proceedings-article,2012,screen,Q6.34
+10.1007/978-1-4842-5829-3_6,Reading Data into the Power BI Data Model via an API,book-chapter,2020,other venue type,Q6.35
+10.1007/978-3-030-29141-9_3,Using FRED® API for Economic Indicators and Data (Example),book-chapter,2021,other venue type,Q6.36
+10.25080/majora-629e541a-00c,PyTeCK: a Python-based automatic testing package for chemical kinetic models,proceedings-article,2016,no method in title,Q6.37
+10.25080/majora-342d178e-004,"HOOMD-blue version 3.0 A Modern, Extensible, Flexible, Object-Oriented API for Molecular Simulations",proceedings-article,2020,no method in title,Q6.38
+10.1002/9781119126805.ch1,Introduction to Python R and Data Science,other,2017,other venue type,Q6.39
+10.71443/9789349552074-15,Model Deployment and API Integration Using FastAPI and Docker for AI Services,book-chapter,2026,other venue type,Q6.40

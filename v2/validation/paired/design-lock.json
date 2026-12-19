@@ -1,0 +1,11 @@
+{
+ "freeze.json": "c2cc60b10580d93c4bb1ced8e403ef43fe17dea183af82c8bb52328a1e7844e8",
+ "sources.json": "bc9776b9bf5a990069bcafe2ec68ec10d1eda5a5b9bfa5174254b3a5a493c33d",
+ "selection.json": "ec3bbbcf70ed6d79c2894022fd5cc4df66b4c9d6f9db7ddd0bde52625a94d7ef",
+ "examples.json": "e8ea8b5a7702fec3f5cf720cb80b662d6cc577cd59288bb7906da69c097c9f68",
+ "examples.py": "f98ee81daa0fc5640c2d67eb798743b0ec840e421348adfb638d809768c720ba",
+ "checks.py": "cde1ec8c95e0b0fcf6c94215410092446a9ddd1eb9762336f21d5c15745ce9f8",
+ "worker.py": "1475aab6e8ca1294d73eddcad7d1e2ea0f45a9626ef816f82d2358ae934af595",
+ "paired.py": "5e4f8a7de295b3082966219a18f15daa00a62fef225c706b305fe04a2bb4de24",
+ "design.md": "d2e22a74ae7ecd645d046d0d9d10ea3f63189301f0092842aa2de2f000e726e8"
+}

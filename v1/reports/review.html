@@ -1,0 +1,162 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ExampleLens · Evidence review</title><style>
+*{box-sizing:border-box}body{margin:auto;padding:36px 5%;max-width:1080px;background:#f7f8f5;
+color:#192d36;font:16px/1.5 system-ui}header{border-top:4px solid #04796a;padding:22px 0}
+h1{letter-spacing:-.04em;font-size:clamp(30px,6vw,50px);margin:4px 0}
+small,a{color:#05685d}small{letter-spacing:.1em;font-weight:bold}
+p{max-width:78ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+article,details{background:white;border:1px solid #dce2df;border-radius:9px;padding:16px;margin:8px 0}
+b{font-size:30px;display:block}summary{cursor:pointer;overflow-wrap:anywhere}
+summary span{float:right;color:#086250}details[data-state=unresolved] span{color:#ac400b}
+code,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+pre{background:#f3f6f5;padding:10px}select{font:inherit;padding:7px}h2{margin-bottom:6px}
+@media(max-width:500px){summary span{float:none;display:block}}
+</style>
+    <header><small>EXAMPLELENS &nbsp; / &nbsp; PILOT 01 &nbsp; / &nbsp; PYTHON 3.12.10</small>
+    <h1>Which options change the output?</h1>
+    <p>Each comparison changes one option and holds the input fixed. An invisible
+    effect can be perfectly appropriate for the original example's purpose.</p></header>
+    <section><article>Documentation calls<b>30</b></article>
+    <article>Effect already visible<b>21</b></article>
+    <article>Revealed by an edit<b>8 / 9</b></article>
+    <article>Still unresolved<b>1</b></article></section>
+    <p>Agreement with provisional labels was 100.0%. In a separate
+    set of 700 generated checks, agreement with rule-based references
+    was 100.0%. Neither score measures developer learning.</p>
+    <h2>Review individual calls</h2>
+    <p>Expand a row to compare outputs. Links open the original CPython documentation source.</p>
+    <label>Show <select id="pick"><option value="">All calls</option>
+    <option>visible</option><option>revealed</option><option>unresolved</option></select></label>
+<details data-state="unresolved"><summary><span>unresolved</span>
+        re-1020 · <strong>flags</strong></summary>
+        <pre>re.findall(r&#x27;(\w+)=(\d+)&#x27;, &#x27;set width=20 and height=10&#x27;)</pre>Original input<pre>0  →  [(&#x27;width&#x27;, &#x27;20&#x27;), (&#x27;height&#x27;, &#x27;10&#x27;)]</pre><pre>re.IGNORECASE  →  [(&#x27;width&#x27;, &#x27;20&#x27;), (&#x27;height&#x27;, &#x27;10&#x27;)]</pre>
+<p>No tested edit revealed a difference. This does not prove equivalence.</p>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1020">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        json-34 · <strong>ensure_ascii</strong></summary>
+        <pre>print(json.dumps(&quot;\&quot;foo\bar&quot;))</pre>Original input<pre>True  →  &#x27;&quot;\\&quot;foo\\bar&quot;&#x27;</pre><pre>False  →  &#x27;&quot;\\&quot;foo\\bar&quot;&#x27;</pre>
+Revised arguments<pre>[&#x27;&quot;foo\x08aré&#x27;]</pre><pre>True  →  &#x27;&quot;\\&quot;foo\\bar\\u00e9&quot;&#x27;</pre><pre>False  →  &#x27;&quot;\\&quot;foo\\baré&quot;&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L34">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        json-38 · <strong>ensure_ascii</strong></summary>
+        <pre>print(json.dumps(&#x27;\\&#x27;))</pre>Original input<pre>True  →  &#x27;&quot;\\\\&quot;&#x27;</pre><pre>False  →  &#x27;&quot;\\\\&quot;&#x27;</pre>
+Revised arguments<pre>[&#x27;\\é&#x27;]</pre><pre>True  →  &#x27;&quot;\\\\\\u00e9&quot;&#x27;</pre><pre>False  →  &#x27;&quot;\\\\é&quot;&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L38">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        textwrap-65 · <strong>placeholder</strong></summary>
+        <pre>textwrap.shorten(&quot;Hello  world!&quot;, width=12)</pre>Original input<pre>&#x27; [...]&#x27;  →  &#x27;Hello world!&#x27;</pre><pre>&#x27;...&#x27;  →  &#x27;Hello world!&#x27;</pre>
+Revised arguments<pre>[&#x27;Hello  world! more more more&#x27;]</pre><pre>&#x27; [...]&#x27;  →  &#x27;Hello [...]&#x27;</pre><pre>&#x27;...&#x27;  →  &#x27;Hello...&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L65">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        re-1018 · <strong>flags</strong></summary>
+        <pre>re.findall(r&#x27;\bf[a-z]*&#x27;, &#x27;which foot or hand fell fastest&#x27;)</pre>Original input<pre>0  →  [&#x27;foot&#x27;, &#x27;fell&#x27;, &#x27;fastest&#x27;]</pre><pre>re.IGNORECASE  →  [&#x27;foot&#x27;, &#x27;fell&#x27;, &#x27;fastest&#x27;]</pre>
+Revised arguments<pre>[&#x27;\\bf[a-z]*&#x27;, &#x27;WHICH FOOT OR HAND FELL FASTEST&#x27;]</pre><pre>0  →  []</pre><pre>re.IGNORECASE  →  [&#x27;FOOT&#x27;, &#x27;FELL&#x27;, &#x27;FASTEST&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1018">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        csv-618 · <strong>skipinitialspace</strong></summary>
+        <pre>csv.reader([&quot;one,two,three&quot;])</pre>Original input<pre>False  →  [[&#x27;one&#x27;, &#x27;two&#x27;, &#x27;three&#x27;]]</pre><pre>True  →  [[&#x27;one&#x27;, &#x27;two&#x27;, &#x27;three&#x27;]]</pre>
+Revised arguments<pre>[[&#x27; one,two,three&#x27;]]</pre><pre>False  →  [[&#x27; one&#x27;, &#x27;two&#x27;, &#x27;three&#x27;]]</pre><pre>True  →  [[&#x27;one&#x27;, &#x27;two&#x27;, &#x27;three&#x27;]]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/csv.rst#L618">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        urllib.parse-89 · <strong>allow_fragments</strong></summary>
+        <pre>urlparse(&#x27;//www.cwi.nl:80/%7Eguido/Python.html&#x27;)</pre>Original input<pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;www.cwi.nl:80&#x27;, path=&#x27;/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;www.cwi.nl:80&#x27;, path=&#x27;/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+Revised arguments<pre>[&#x27;//www.cwi.nl:80/%7Eguido/Python.html#section&#x27;]</pre><pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;www.cwi.nl:80&#x27;, path=&#x27;/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;section&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;www.cwi.nl:80&#x27;, path=&#x27;/%7Eguido/Python.html#section&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L89">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        urllib.parse-92 · <strong>allow_fragments</strong></summary>
+        <pre>urlparse(&#x27;www.cwi.nl/%7Eguido/Python.html&#x27;)</pre>Original input<pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;www.cwi.nl/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;www.cwi.nl/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+Revised arguments<pre>[&#x27;www.cwi.nl/%7Eguido/Python.html#section&#x27;]</pre><pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;www.cwi.nl/%7Eguido/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;section&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;www.cwi.nl/%7Eguido/Python.html#section&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L92">Source example</a></details>
+<details data-state="revealed"><summary><span>revealed</span>
+        urllib.parse-95 · <strong>allow_fragments</strong></summary>
+        <pre>urlparse(&#x27;help/Python.html&#x27;)</pre>Original input<pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;help/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;help/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+Revised arguments<pre>[&#x27;help/Python.html#section&#x27;]</pre><pre>True  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;help/Python.html&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;section&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;&#x27;, netloc=&#x27;&#x27;, path=&#x27;help/Python.html#section&#x27;, params=&#x27;&#x27;, query=&#x27;&#x27;, fragment=&#x27;&#x27;)</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L95">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        json-32 · <strong>indent</strong></summary>
+        <pre>json.dumps([&#x27;foo&#x27;, {&#x27;bar&#x27;: (&#x27;baz&#x27;, None, 1.0, 2)}])</pre>Original input<pre>None  →  &#x27;[&quot;foo&quot;, {&quot;bar&quot;: [&quot;baz&quot;, null, 1.0, 2]}]&#x27;</pre><pre>2  →  &#x27;[\n  &quot;foo&quot;,\n  {\n    &quot;bar&quot;: [\n      &quot;baz&quot;,\n      null,\n      1.0,\n      2\n    ]\n  }\n]&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L32">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        json-36 · <strong>ensure_ascii</strong></summary>
+        <pre>print(json.dumps(&#x27;\u1234&#x27;))</pre>Original input<pre>True  →  &#x27;&quot;\\u1234&quot;&#x27;</pre><pre>False  →  &#x27;&quot;ሴ&quot;&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L36">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        json-40 · <strong>sort_keys</strong></summary>
+        <pre>print(json.dumps({&quot;c&quot;: 0, &quot;b&quot;: 0, &quot;a&quot;: 0}, sort_keys=True))</pre>Original input<pre>True  →  &#x27;{&quot;a&quot;: 0, &quot;b&quot;: 0, &quot;c&quot;: 0}&#x27;</pre><pre>False  →  &#x27;{&quot;c&quot;: 0, &quot;b&quot;: 0, &quot;a&quot;: 0}&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L40">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        json-51 · <strong>separators</strong></summary>
+        <pre>json.dumps([1, 2, 3, {&#x27;4&#x27;: 5, &#x27;6&#x27;: 7}], separators=(&#x27;,&#x27;, &#x27;:&#x27;))</pre>Original input<pre>(&#x27;,&#x27;, &#x27;:&#x27;)  →  &#x27;[1,2,3,{&quot;4&quot;:5,&quot;6&quot;:7}]&#x27;</pre><pre>None  →  &#x27;[1, 2, 3, {&quot;4&quot;: 5, &quot;6&quot;: 7}]&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L51">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        json-57 · <strong>indent</strong></summary>
+        <pre>print(json.dumps({&#x27;4&#x27;: 5, &#x27;6&#x27;: 7}, sort_keys=True, indent=4))</pre>Original input<pre>4  →  &#x27;{\n    &quot;4&quot;: 5,\n    &quot;6&quot;: 7\n}&#x27;</pre><pre>None  →  &#x27;{&quot;4&quot;: 5, &quot;6&quot;: 7}&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/json.rst#L57">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        textwrap-67 · <strong>placeholder</strong></summary>
+        <pre>textwrap.shorten(&quot;Hello  world!&quot;, width=11)</pre>Original input<pre>&#x27; [...]&#x27;  →  &#x27;Hello [...]&#x27;</pre><pre>&#x27;...&#x27;  →  &#x27;Hello...&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L67">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        textwrap-69 · <strong>placeholder</strong></summary>
+        <pre>textwrap.shorten(&quot;Hello world&quot;, width=10, placeholder=&quot;...&quot;)</pre>Original input<pre>&#x27;...&#x27;  →  &#x27;Hello...&#x27;</pre><pre>&#x27; [...]&#x27;  →  &#x27;[...]&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/textwrap.rst#L69">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-963 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;\W+&#x27;, &#x27;Words, words, words.&#x27;)</pre>Original input<pre>0  →  [&#x27;Words&#x27;, &#x27;words&#x27;, &#x27;words&#x27;, &#x27;&#x27;]</pre><pre>1  →  [&#x27;Words&#x27;, &#x27;words, words.&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L963">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-965 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;(\W+)&#x27;, &#x27;Words, words, words.&#x27;)</pre>Original input<pre>0  →  [&#x27;Words&#x27;, &#x27;, &#x27;, &#x27;words&#x27;, &#x27;, &#x27;, &#x27;words&#x27;, &#x27;.&#x27;, &#x27;&#x27;]</pre><pre>1  →  [&#x27;Words&#x27;, &#x27;, &#x27;, &#x27;words, words.&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L965">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-967 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;\W+&#x27;, &#x27;Words, words, words.&#x27;, 1)</pre>Original input<pre>1  →  [&#x27;Words&#x27;, &#x27;words, words.&#x27;]</pre><pre>0  →  [&#x27;Words&#x27;, &#x27;words&#x27;, &#x27;words&#x27;, &#x27;&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L967">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-969 · <strong>flags</strong></summary>
+        <pre>re.split(&#x27;[a-f]+&#x27;, &#x27;0a3B9&#x27;, flags=re.IGNORECASE)</pre>Original input<pre>re.IGNORECASE  →  [&#x27;0&#x27;, &#x27;3&#x27;, &#x27;9&#x27;]</pre><pre>0  →  [&#x27;0&#x27;, &#x27;3B9&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L969">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-976 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;(\W+)&#x27;, &#x27;...words, words...&#x27;)</pre>Original input<pre>0  →  [&#x27;&#x27;, &#x27;...&#x27;, &#x27;words&#x27;, &#x27;, &#x27;, &#x27;words&#x27;, &#x27;...&#x27;, &#x27;&#x27;]</pre><pre>1  →  [&#x27;&#x27;, &#x27;...&#x27;, &#x27;words, words...&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L976">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-987 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;\b&#x27;, &#x27;Words, words, words.&#x27;)</pre>Original input<pre>0  →  [&#x27;&#x27;, &#x27;Words&#x27;, &#x27;, &#x27;, &#x27;words&#x27;, &#x27;, &#x27;, &#x27;words&#x27;, &#x27;.&#x27;]</pre><pre>1  →  [&#x27;&#x27;, &#x27;Words, words, words.&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L987">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-989 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;\W*&#x27;, &#x27;...words...&#x27;)</pre>Original input<pre>0  →  [&#x27;&#x27;, &#x27;&#x27;, &#x27;w&#x27;, &#x27;o&#x27;, &#x27;r&#x27;, &#x27;d&#x27;, &#x27;s&#x27;, &#x27;&#x27;, &#x27;&#x27;]</pre><pre>1  →  [&#x27;&#x27;, &#x27;words...&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L989">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-991 · <strong>maxsplit</strong></summary>
+        <pre>re.split(r&#x27;(\W*)&#x27;, &#x27;...words...&#x27;)</pre>Original input<pre>0  →  [&#x27;&#x27;, &#x27;...&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;w&#x27;, &#x27;&#x27;, &#x27;o&#x27;, &#x27;&#x27;, &#x27;r&#x27;, &#x27;&#x27;, &#x27;d&#x27;, &#x27;&#x27;, &#x27;s&#x27;, &#x27;...&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;]</pre><pre>1  →  [&#x27;&#x27;, &#x27;...&#x27;, &#x27;words...&#x27;]</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L991">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        re-1074 · <strong>flags</strong></summary>
+        <pre>re.sub(r&#x27;\sAND\s&#x27;, &#x27; &amp; &#x27;, &#x27;Baked Beans And Spam&#x27;, flags=re.IGNORECASE)</pre>Original input<pre>re.IGNORECASE  →  &#x27;Baked Beans &amp; Spam&#x27;</pre><pre>0  →  &#x27;Baked Beans And Spam&#x27;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/re.rst#L1074">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        pprint-169 · <strong>indent</strong></summary>
+        <pre>pprint.pformat([[&#x27;spam&#x27;,&#x27;eggs&#x27;,&#x27;lumberjack&#x27;,&#x27;knights&#x27;,&#x27;ni&#x27;],&#x27;spam&#x27;,&#x27;eggs&#x27;,&#x27;lumberjack&#x27;,&#x27;knights&#x27;,&#x27;ni&#x27;], indent=4)</pre>Original input<pre>4  →  &quot;[   [&#x27;spam&#x27;, &#x27;eggs&#x27;, &#x27;lumberjack&#x27;, &#x27;knights&#x27;, &#x27;ni&#x27;],\n    &#x27;spam&#x27;,\n    &#x27;eggs&#x27;,\n    &#x27;lumberjack&#x27;,\n    &#x27;knights&#x27;,\n    &#x27;ni&#x27;]&quot;</pre><pre>1  →  &quot;[[&#x27;spam&#x27;, &#x27;eggs&#x27;, &#x27;lumberjack&#x27;, &#x27;knights&#x27;, &#x27;ni&#x27;],\n &#x27;spam&#x27;,\n &#x27;eggs&#x27;,\n &#x27;lumberjack&#x27;,\n &#x27;knights&#x27;,\n &#x27;ni&#x27;]&quot;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L169">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        pprint-177 · <strong>compact</strong></summary>
+        <pre>pprint.pformat([[&#x27;spam&#x27;,&#x27;eggs&#x27;,&#x27;lumberjack&#x27;,&#x27;knights&#x27;,&#x27;ni&#x27;],&#x27;spam&#x27;,&#x27;eggs&#x27;,&#x27;lumberjack&#x27;,&#x27;knights&#x27;,&#x27;ni&#x27;], width=41, compact=True)</pre>Original input<pre>True  →  &quot;[[&#x27;spam&#x27;, &#x27;eggs&#x27;, &#x27;lumberjack&#x27;,\n  &#x27;knights&#x27;, &#x27;ni&#x27;],\n &#x27;spam&#x27;, &#x27;eggs&#x27;, &#x27;lumberjack&#x27;, &#x27;knights&#x27;,\n &#x27;ni&#x27;]&quot;</pre><pre>False  →  &quot;[[&#x27;spam&#x27;,\n  &#x27;eggs&#x27;,\n  &#x27;lumberjack&#x27;,\n  &#x27;knights&#x27;,\n  &#x27;ni&#x27;],\n &#x27;spam&#x27;,\n &#x27;eggs&#x27;,\n &#x27;lumberjack&#x27;,\n &#x27;knights&#x27;,\n &#x27;ni&#x27;]&quot;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L177">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        pprint-185 · <strong>depth</strong></summary>
+        <pre>pprint.pformat((&#x27;spam&#x27;,(&#x27;eggs&#x27;,(&#x27;lumberjack&#x27;,(&#x27;knights&#x27;,(&#x27;ni&#x27;,(&#x27;dead&#x27;,(&#x27;parrot&#x27;,(&#x27;fresh fruit&#x27;,)))))))), depth=6)</pre>Original input<pre>6  →  &quot;(&#x27;spam&#x27;, (&#x27;eggs&#x27;, (&#x27;lumberjack&#x27;, (&#x27;knights&#x27;, (&#x27;ni&#x27;, (&#x27;dead&#x27;, (...)))))))&quot;</pre><pre>None  →  &quot;(&#x27;spam&#x27;,\n (&#x27;eggs&#x27;,\n  (&#x27;lumberjack&#x27;, (&#x27;knights&#x27;, (&#x27;ni&#x27;, (&#x27;dead&#x27;, (&#x27;parrot&#x27;, (&#x27;fresh fruit&#x27;,))))))))&quot;</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/pprint.rst#L185">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        urllib.parse-60 · <strong>allow_fragments</strong></summary>
+        <pre>urlparse(&quot;scheme://netloc/path;parameters?query#fragment&quot;)</pre>Original input<pre>True  →  ParseResult(scheme=&#x27;scheme&#x27;, netloc=&#x27;netloc&#x27;, path=&#x27;/path;parameters&#x27;, params=&#x27;&#x27;, query=&#x27;query&#x27;, fragment=&#x27;fragment&#x27;)</pre><pre>False  →  ParseResult(scheme=&#x27;scheme&#x27;, netloc=&#x27;netloc&#x27;, path=&#x27;/path;parameters&#x27;, params=&#x27;&#x27;, query=&#x27;query#fragment&#x27;, fragment=&#x27;&#x27;)</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/urllib.parse.rst#L60">Source example</a></details>
+<details data-state="visible"><summary><span>visible</span>
+        difflib-212 · <strong>cutoff</strong></summary>
+        <pre>get_close_matches(&#x27;appel&#x27;, [&#x27;ape&#x27;, &#x27;apple&#x27;, &#x27;peach&#x27;, &#x27;puppy&#x27;])</pre>Original input<pre>0.6  →  [&#x27;apple&#x27;, &#x27;ape&#x27;]</pre><pre>0.99  →  []</pre>
+<a href="https://github.com/python/cpython/blob/v3.12.10/Doc/library/difflib.rst#L212">Source example</a></details>
+<script>document.querySelector('#pick').onchange=function(){
+    document.querySelectorAll('details').forEach(d=>d.hidden=!!this.value&&d.dataset.state!==this.value)
+    }</script></html>

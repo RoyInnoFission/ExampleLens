@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExampleLens · Held-out evaluation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#152d32;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:1060px;margin:auto;padding:36px 24px 52px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c3cfca;padding-bottom:15px;color:#20615e;letter-spacing:.1em;font-size:12px;font-weight:700}
+h1{font:normal clamp(34px,5vw,55px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:32px 0 12px}
+h2{font-size:21px;margin:0 0 10px;letter-spacing:-.02em}p{margin:6px 0 14px;max-width:84ch}
+section{background:white;border:1px solid #d6dfda;padding:24px;border-radius:12px;margin:18px 0}
+.filters,.group{display:flex;flex-wrap:wrap;gap:9px;align-items:center}.filters{justify-content:space-between;margin:24px 0 14px}
+button,select{font:inherit;font-size:15px;padding:8px 12px;border:1px solid #b9c9c4;border-radius:7px;color:inherit;background:white;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:#125a56;color:white;border-color:#125a56}
+button:hover,select:hover{border-color:#125a56}label,.sub,footer{font-size:14px;color:#4d6366}footer a{color:#135d58}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stats div{background:#123d40;border-radius:10px;color:white;padding:18px 22px}
+.stats span,.stats small{display:block;color:#c6e0db;font-size:14px}.stats strong{font-size:34px;font-weight:550;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #e4eae6}th{font-size:13px;color:#516764}th:first-child,td:first-child{text-align:left}
+td.bar{width:30%;min-width:110px}i{display:block;height:11px;background:#b8c6ca;border-radius:2px}
+tr:first-child i{background:#08786b}tr:nth-child(2) i{background:#61ad9f}tr:nth-child(4) i{background:#cd8443}
+tr:first-child td{font-weight:650}tr:last-child td{border:none}.note{border-left:3px solid #cb873c;padding-left:14px;margin:18px 0 2px}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.detail div{padding:14px;background:#f1f5f3;border-radius:8px}pre{font:14px/1.7 Consolas,monospace;margin:9px 0;overflow:auto}
+@media(max-width:700px){.stats,.detail{grid-template-columns:1fr}.stats div{padding:10px 14px}.stats strong{font-size:25px}main{padding:18px 12px}section{padding:15px}header{font-size:10px}.bar{display:none}}
+</style>
+<main><header><span>EXAMPLELENS &nbsp; / &nbsp; HELD-OUT STUDY</span><span>PANDAS &nbsp; 2.2.3</span></header>
+<h1>Does feedback help?</h1>
+<p id="verdict"></p>
+<p class="sub">A case succeeds when changing the axis changes a finite output value while preserving shape. Each proposed matrix is used for 12 operations.</p>
+<div class="filters"><div class="group" id="datasets"><button data-value="fresh">Fresh synthetic</button><button data-value="banknote">UCI banknotes</button></div>
+<div class="group" id="limits"><label>Attempt limit</label><button data-value="1">1</button><button data-value="2">2</button><button data-value="3">3</button><button data-value="4">4</button></div></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+<section><h2>Cases solved within the limit</h2>
+<p class="sub">Ten-seed means for random methods. Other rows show a single run. One-shot controls keep their first score at every limit.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th class="bar"></th><th>Cases</th><th>Rate</th><th>Over 4 tries</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p id="interval" class="note"></p></section>
+<section><h2>Where did feedback change an edit?</h2><p id="changed"></p>
+<div class="group"><label for="example">Input</label><select id="example"></select></div>
+<div id="exampleDetail" class="detail"></div><p class="sub">The first row preserves the selected input. The second attempt uses the outcomes observed on the first. The fourth attempt always inserts one missing value, which guarantees the count contrast.</p></section>
+<section><h2>Four-attempt comparison by operation</h2>
+<p class="sub" id="opcaption"></p><div class="scroll"><table id="opTable"></table></div></section>
+<footer><p id="foot"></p><p>The UCI sample uses four measurements from 24 rows, omitting class labels. Source data by Volker Lohweg, 2012, <a href="https://doi.org/10.24432/C55P57">Banknote Authentication</a>, UCI Machine Learning Repository, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>Inputs were selected after the code was locked. All operations were already known. Results concern this axis task only. Model exposure to public UCI data during training is unknown.</p></footer></main>
+<script>
+const d=/*DATA*/;
+let group="fresh",limit=4;
+const el=x=>document.getElementById(x),entries=Object.entries(d.labels),num=x=>Number(x.toFixed(1)),pct=x=>(x*100).toFixed(2)+"%";
+const diff=Object.values(d.groups).reduce((n,g)=>n+g.different_hits,0);
+el("verdict").textContent=diff?"The first successful attempt differed on "+diff+" cases.":"The adaptive method and the same opening edit without feedback solved every case at exactly the same attempt. The simpler version performed just as well on both sets.";
+function showExample(){
+ const i=Number(el("example").value),r=d.rows[i],a=d.adaptive[i],n=r.input.length;
+ el("exampleDetail").innerHTML=a.attempts.slice(0,2).map((t,k)=>{
+ let matrix=[r.input];for(let j=0;j<t.fill.length;j+=n)matrix.push(t.fill.slice(j,j+n));
+ let left=d.ops.filter(op=>!a.hits[op]||a.hits[op]>k+1);
+ return "<div><b>Try "+(k+1)+" · "+t.action+"</b><pre>"+matrix.map(row=>row.map(x=>String(x).padStart(8)).join(" ")).join("\n")+"</pre>Still hidden · "+(left.join(", ")||"none")+"</div>"
+ }).join("")
+}
+function render(){
+ const g=d.groups[group],arms=g.arms,total=g.cases,s=arms.adaptive.curve[limit-1],b=arms.varied.curve[limit-1];
+ for(let [id,value] of [["datasets",group],["limits",String(limit)]])for(let btn of el(id).querySelectorAll("button"))btn.setAttribute("aria-pressed",btn.dataset.value===value);
+ el("stats").innerHTML=[["Adaptive",pct(s/total),s+" of "+total+" cases"],["No feedback",pct(arms.open_loop.curve[limit-1]/total),g.n+" distinct inputs"],["Variable-density random",pct(b/total),num(b)+" cases on average"]].map(([label,x,n])=>"<div><span>"+label+"</span><strong>"+x+"</strong><small>"+n+"</small></div>").join("");
+ el("scores").innerHTML=entries.map(([k,label])=>{
+ let x=arms[k].curve[limit-1],span=arms[k].span;
+ return "<tr><td>"+label+"</td><td class='bar'><i style='width:"+pct(x/total)+"'></i></td><td>"+num(x)+"</td><td>"+pct(x/total)+"</td><td>"+(["uniform","balanced","varied"].includes(k)?span.join("–"):"—")+"</td></tr>"}).join("");
+ el("interval").textContent="At four attempts, adaptive minus variable-density random was "+g.pp.toFixed(2)+" percentage points. The descriptive 95% interval was "+g.interval.map(x=>x.toFixed(2)).join(" to ")+" points, resampling whole inputs.";
+ el("changed").textContent="Feedback changed the fill for "+g.changed.length+" of "+g.n+" inputs. The first successful attempt changed for "+g.different_hits+" of "+total+" cases.";
+ el("example").innerHTML=d.rows.map((r,i)=>({r,i,changed:g.changed.includes(r.key)})).filter(o=>o.r.dataset===group).sort((a,b)=>b.changed-a.changed).map(o=>"<option value='"+o.i+"'>"+(o.changed?"Changed · ":"")+o.r.input.join(", ")+"</option>").join("");
+ showExample();
+ el("opcaption").textContent="Solved out of "+g.n+" inputs. The last two columns use one attempt.";
+ el("opTable").innerHTML="<thead><tr>"+["Operation","Adaptive","No feedback","Rules","Variable","50%","20%","Qwen","Repeat","Zero"].map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+d.ops.map(op=>"<tr><td>"+op+"</td>"+entries.map(([k])=>"<td>"+num(arms[k].ops[op])+"</td>").join("")+"</tr>").join("")+"</tbody>";
+}
+el("example").onchange=showExample;
+for(let id of ["datasets","limits"])el(id).onclick=e=>{if(!e.target.dataset.value)return;if(id==="datasets")group=e.target.dataset.value;else limit=Number(e.target.dataset.value);render()};
+el("foot").textContent=d.checks.toLocaleString()+" matrix–operation comparisons verified independently. One constrained Qwen 0.5B run took "+d.generation_seconds.toFixed(1)+" seconds of generation. The ten random seeds use the same inputs.";
+render()
+</script></html>
