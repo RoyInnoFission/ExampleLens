@@ -1,5 +1,22 @@
 # ExampleLens
 
+**[ExampleLens 9.0](v9/)** ranks regression tests under a limited execution budget and estimates expected results from peer observations. It runs locally with two included LightGBM models.
+
+### Run version 9.0
+
+From the repository root, use Python 3.12 in a fresh virtual environment.
+
+~~~sh
+python -m pip install -r v9/requirements.txt
+python -B v9/examplelens9.py v9/issue.json
+python -B v9/examplelens9.py v9/observations.json
+python -B -m unittest discover -s v9
+~~~
+
+See the [input formats and limitations](v9/README.md). The first example recommends tests to run. The second shows how the tool handles agreement, uncertainty and abstention.
+
+## Earlier experiments
+
 **How small a change to a passing input will expose a difference?** ExampleLens edits numeric examples, executes both versions of a function and records the first input that distinguishes them. It can compare two API options or test a historical fix against its parent revision.
 
 [Run a case](#run-a-case) · [Experiment guide](EXPERIMENTS.md) · [Commit pairs](v3/commits.csv) · [Results by method](v3/methods.csv) · [Individual cases](v3/eligible.csv)

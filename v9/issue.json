@@ -1,0 +1,5 @@
+{
+ "query":"In the delimited text importer an empty quoted field followed by a comma disappears in the second record.",
+ "budget":4,
+ "candidates":["test_reader_headers", "test_decimal_roundtrip", "test_reader_quoted_empty_field", "test_crlf", "test_parse_comma_delimiter", "test_empty_line", "test_read_two_records", "test_quoted_escapes", "test_export_header", "test_date_column", "test_tabs", "test_parse_encoding"]
+}
