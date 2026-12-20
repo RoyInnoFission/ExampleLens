@@ -1,0 +1,16 @@
+task,method,n,patterns,in_space,clean,clean_errors,worst,always,ever_wrong
+business,el11,320,386,0,0,0,0,0,0
+business,nearest_rule,320,386,0,24,296,0,0,320
+business,tied_nearest,320,386,0,24,296,0,0,296
+business,fit_union,320,386,0,0,0,0,0,0
+business,single_view,320,386,0,0,0,0,0,0
+decade,el11,320,387,0,0,0,0,0,0
+decade,nearest_rule,320,387,0,0,320,0,0,320
+decade,tied_nearest,320,387,0,0,1,0,0,320
+decade,fit_union,320,387,0,0,0,0,0,0
+decade,single_view,320,387,0,0,0,0,0,0
+unrepresented exception,el11,320,380,0,103,187,102,98,200
+unrepresented exception,nearest_rule,320,380,0,114,206,111,102,218
+unrepresented exception,tied_nearest,320,380,0,113,200,104,98,216
+unrepresented exception,fit_union,320,380,0,113,200,0,0,216
+unrepresented exception,single_view,320,380,0,103,187,102,98,200

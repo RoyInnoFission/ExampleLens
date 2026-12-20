@@ -1,0 +1,10 @@
+version,url,sha256,rows,surrogates,training,conflicting,distinct
+10.0.0,https://www.unicode.org/Public/10.0.0/ucd/auxiliary/GraphemeBreakTest.txt,718d174957712410bfad782b10d557e1047574d7ef1642d6bb122f8ca5662c82,822,78,0,0,739
+11.0.0,https://www.unicode.org/Public/11.0.0/ucd/auxiliary/GraphemeBreakTest.txt,4b26c6077d85fe2eabd16b433bf957d95dc5459a8f2626075cf8d611d6f833cb,672,70,0,0,601
+12.0.0,https://www.unicode.org/Public/12.0.0/ucd/auxiliary/GraphemeBreakTest.txt,a6541b2d71764a8bf3f89a134a39b99515eefc858717862993bd15741f2bb03d,602,0,0,0,601
+13.0.0,https://www.unicode.org/Public/13.0.0/ucd/auxiliary/GraphemeBreakTest.txt,32dfb37d21db530529a6ec3dc13d96f21f8e7c7faf7ff3db8a9760cd76cec81d,602,0,0,0,601
+14.0.0,https://www.unicode.org/Public/14.0.0/ucd/auxiliary/GraphemeBreakTest.txt,ddc7d4d1f3838573b94fc5d83ff7217e63c47b22ae1cd40c5fe1a54efc15589b,602,0,0,0,601
+15.0.0,https://www.unicode.org/Public/15.0.0/ucd/auxiliary/GraphemeBreakTest.txt,0d2080d0def294a4b7660801cc03ddfe5866ff300c789c2cc1b50fd7802b2d97,602,0,0,0,601
+15.1.0,https://www.unicode.org/Public/15.1.0/ucd/auxiliary/GraphemeBreakTest.txt,ed9c5e92fd0911ccbeeb63c97cb19c519ea272ff1112ce843abd991582dd848f,1187,0,0,0,1185
+16.0.0,https://www.unicode.org/Public/16.0.0/ucd/auxiliary/GraphemeBreakTest.txt,ee2b9354d270ac061b29f09662cafea06341d77e704b8cc6bd72aaeeda363cb5,1093,0,0,0,1091
+17.0.0,https://www.unicode.org/Public/17.0.0/ucd/auxiliary/GraphemeBreakTest.txt,e2d134d2c52919bace503ebb6a551c1855fe1a1faec18478c78fff254a1793ec,766,0,0,0,764

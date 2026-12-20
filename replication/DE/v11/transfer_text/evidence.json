@@ -1,0 +1,62 @@
+[
+  {
+    "pkg": "unicode-segmenter",
+    "before": "0.1.5",
+    "after": "0.1.6",
+    "subset": "official",
+    "description": "extended characters",
+    "classification": "repair",
+    "upstream": "https://github.com/cometkim/unicode-segmenter/commit/18c7f449ce61aed5924a264be34980095a64f944",
+    "patch": "https://github.com/cometkim/unicode-segmenter/commit/18c7f449ce61aed5924a264be34980095a64f944"
+  },
+  {
+    "pkg": "unicode-segmenter",
+    "before": "0.2.0",
+    "after": "0.3.0",
+    "subset": "official",
+    "description": "joiner edge cases",
+    "classification": "repair",
+    "upstream": "https://github.com/cometkim/unicode-segmenter/commit/3db955ba3a1eca0bbcd031db06fc2d4c657b6a37",
+    "patch": "https://github.com/cometkim/unicode-segmenter/commit/3db955ba3a1eca0bbcd031db06fc2d4c657b6a37"
+  },
+  {
+    "pkg": "unicode-segmenter",
+    "before": "0.3.1",
+    "after": "0.3.2",
+    "subset": "official",
+    "description": "extended pictographic sequence",
+    "classification": "repair",
+    "upstream": "https://github.com/cometkim/unicode-segmenter/commit/e0b910d11d42971ca07b731826b0f70299160210",
+    "patch": "https://github.com/cometkim/unicode-segmenter/commit/e0b910d11d42971ca07b731826b0f70299160210"
+  },
+  {
+    "pkg": "unicode-segmenter",
+    "before": "0.5.0",
+    "after": "0.6.0",
+    "subset": "official",
+    "description": "implementation of previously missing GB9c",
+    "classification": "rule addition",
+    "upstream": "https://github.com/cometkim/unicode-segmenter/commit/04455e07cec99cfdbee657a924a0604750e45596",
+    "patch": "https://github.com/cometkim/unicode-segmenter/commit/04455e07cec99cfdbee657a924a0604750e45596"
+  },
+  {
+    "pkg": "graphemeu",
+    "before": "0.7.1",
+    "after": "0.7.2",
+    "subset": "wrapped",
+    "description": "transition after break",
+    "classification": "repair",
+    "upstream": "https://github.com/timendum/grapheme/issues/2",
+    "patch": "https://github.com/timendum/grapheme/commit/aef0f04cab975a4ec63918a78587996bfd88b7b4"
+  },
+  {
+    "pkg": "graphemeu",
+    "before": "0.8.0",
+    "after": "0.8.1",
+    "subset": "emoji",
+    "description": "multiple emoji modifiers",
+    "classification": "repair",
+    "upstream": "https://github.com/timendum/grapheme/issues/4",
+    "patch": "https://github.com/timendum/grapheme/commit/eecbb6528f38e96ae0a9967bcbac275b942f5a80"
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "M1",
+    "pkg": "moment",
+    "before": "2.18.1",
+    "after": "2.19.0",
+    "ops": [
+      "addMonths",
+      "addYears"
+    ],
+    "url": "https://github.com/moment/moment/pull/3875",
+    "note": "Month length for overflow to a non-leap century. The patch replaces Date.UTC in daysInMonth."
+  },
+  {
+    "id": "M2",
+    "pkg": "moment",
+    "before": "2.18.1",
+    "after": "2.19.0",
+    "ops": [
+      "setYear"
+    ],
+    "leapday": true,
+    "url": "https://github.com/moment/moment/pull/4199",
+    "note": "Leap day year setter. This path also calls daysInMonth, so M1 and M2 can share a dependency."
+  },
+  {
+    "id": "M3",
+    "pkg": "moment",
+    "before": "2.19.1",
+    "after": "2.19.2",
+    "ops": [
+      "setYear"
+    ],
+    "url": "https://github.com/moment/moment/pull/4255",
+    "note": "The year setter changed ordinary days of leap years to month ends. Follow-up to the previous setter change."
+  },
+  {
+    "id": "F1",
+    "pkg": "date-fns",
+    "before": "1.11.1",
+    "after": "1.11.2",
+    "ops": [
+      "addMonths",
+      "addYears",
+      "dayOfYear",
+      "endIsoYear",
+      "isoWeek",
+      "isoYear",
+      "startIsoYear",
+      "startYear",
+      "weeksOfIsoYear"
+    ],
+    "years": "low",
+    "url": "https://github.com/date-fns/date-fns/pull/263",
+    "note": "Incorrect handling before year 100. Restricted to inputs with a year below 100."
+  },
+  {
+    "id": "D1",
+    "pkg": "dayjs",
+    "before": "1.8.11",
+    "after": "1.8.12",
+    "ops": [
+      "setMonth",
+      "setYear"
+    ],
+    "url": "https://github.com/iamkun/dayjs/commit/d058f4a339cac60852ad4965dbdaea7e75e0fb03",
+    "note": "Clamp the day when setting month or year. Only the two named setters are counted."
+  }
+ ,{
+    "id": "L1",
+    "pkg": "luxon",
+    "before": "1.1.0",
+    "after": "1.2.0",
+    "ops": [
+      "startQuarter",
+      "endQuarter"
+    ],
+    "url": "https://github.com/moment/luxon/commit/409cbacd887064a29dde068f9430e9d68945ffcb",
+    "note": "The quarter boundary used floor on a one-based month."
+  },
+  {
+    "id": "L2",
+    "pkg": "luxon",
+    "before": "1.11.0",
+    "after": "1.11.1",
+    "ops": [
+      "addDays",
+      "addMonths",
+      "addQuarters",
+      "addWeeks"
+    ],
+    "years": "low",
+    "url": "https://github.com/moment/luxon/commit/c16d7d14f6678886f50e3bb457c0b6e07f91470f",
+    "note": "Correct low-year rollover during addition. Only the addition methods are counted."
+  },
+  {
+    "id": "L3",
+    "pkg": "luxon",
+    "before": "2.3.1",
+    "after": "2.3.2",
+    "ops": [
+      "isoDay",
+      "isoWeek",
+      "isoYear",
+      "startIso",
+      "endIso",
+      "weeksOfIsoYear"
+    ],
+    "years": "low",
+    "url": "https://github.com/moment/luxon/commit/9012b646a6c3bc19201fdfa6830385abfc2a0a87",
+    "note": "ISO weekday computation for years 0–99. Only inputs below year 100 are counted."
+  }
+]

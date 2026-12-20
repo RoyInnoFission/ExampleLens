@@ -1,5 +1,32 @@
 # ExampleLens
 
+ExampleLens selects examples for a partial test oracle. Given a finite family of possible behaviours, the oracle predicts a test result only if all behaviours consistent with the labels agree. The selection algorithm maximizes the number of predictions protected against one incorrect answer.
+
+## Reproduce the 11.0–12.0 studies
+
+Use Python 3.12.10 in an isolated environment. Run from the repository root. These offline checks need no target installations or registry access.
+
+~~~sh
+python -m pip install numpy==2.2.6 pandas==2.2.3
+python -B replication/ABC/v11/verify_release.py
+python -B replication/DE/v11/transfer_text/verify_text.py
+python -B replication/UFG/v12/verify12.py --full
+~~~
+
+| Version | Study | Where to start |
+| --- | --- | --- |
+| 11.0 | Calendar, statistics and rounding | [Oracle and offline replay](replication/ABC/v11/README.md) · [Overlap audit](replication/ABC/v11/STATUS.md) |
+| 11.1 | Text boundaries, context and emoji | [Text checks](replication/DE/v11/transfer_text/README.md) |
+| 12.0 | Independent Unicode segmentation, library contracts and JSON edits | [Protocols and replay](replication/UFG/v12/README.md) · [Source evidence](replication/UFG/v12/evidence.csv) · [Robustness](replication/UFG/v12/repair-robustness.csv) |
+
+The directories are separate reproducible snapshots. Keep each snapshot's imported modules in place. See [the package index](replication/README.txt) and [checksums](replication/SHA256SUMS.txt).
+
+### Interpreting the results
+
+With one possible label error, exact selection protected 4,959 of 7,335 rounding positions. Pair separation protected 4,577, but did better on the observed rounding regression. In the new library and JSON studies the methods tied on all 936 repair-related occurrences. The 74 additional successes over taking the first eight labels came from one arithmetic change. The 18 release transitions represent 15 provisional repair groups across eight projects. The studies do not estimate recall over all historical bugs.
+
+## Previous scheduler
+
 **[ExampleLens 9.0](v9/)** ranks regression tests under a limited execution budget and estimates expected results from peer observations. It runs locally with two included LightGBM models.
 
 ### Run version 9.0

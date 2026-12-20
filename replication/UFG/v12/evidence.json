@@ -1,0 +1,66 @@
+[
+  {
+    "pkg": "earcut",
+    "before": "1.0.3",
+    "after": "1.0.4",
+    "group": "hole-bridge",
+    "note": "Updated visibility and intersection checks for hole bridges.",
+    "link": "https://github.com/mapbox/earcut/commit/53ff6d8fd6ed6f1b09251a203b5f2ccabad3570e"
+  },
+  {
+    "pkg": "earcut",
+    "before": "1.0.4",
+    "after": "1.0.5",
+    "group": "hole-bridge",
+    "note": "Further correction to the treatment of touching segments when choosing a bridge. Grouped with 1.0.4 in the conservative analysis.",
+    "link": "https://github.com/mapbox/earcut/commit/6d769aad23be69482d2bf956876c6a84fd461df2"
+  },
+  {
+    "pkg": "earcut",
+    "before": "2.0.2",
+    "after": "2.0.3",
+    "group": "issue-34",
+    "note": "A previously published geometry fixture and its reversed ring order regain the correct area.",
+    "link": "https://github.com/mapbox/earcut/commit/53138480879d93a083d27a904ead2129ef46e82e"
+  },
+  {
+    "pkg": "diff",
+    "before": "1.3.0",
+    "after": "1.3.1",
+    "group": "empty-lines",
+    "note": "Incorrect handling of empty lines in line differencing.",
+    "link": "https://github.com/kpdecker/jsdiff/pull/52"
+  },
+  {
+    "pkg": "diff",
+    "before": "3.2.0",
+    "after": "3.3.0",
+    "group": "hunk-offset",
+    "note": "Application uses the old hunk coordinate plus accumulated line offset. Witnesses include conversion to the empty string.",
+    "link": "https://github.com/kpdecker/jsdiff/commit/d8a363516ec35462998b407adcd710c0a2d21365"
+  },
+  {
+    "pkg": "js-yaml",
+    "before": "3.3.1",
+    "after": "3.4.0",
+    "group": "leading-line",
+    "note": "Leading breaks lost in scalar content.",
+    "link": "https://github.com/nodeca/js-yaml/blob/da3d1fa05a1e8087ecad25d53f91a8419cf041d1/CHANGELOG.md"
+  },
+  {
+    "pkg": "js-yaml",
+    "before": "3.5.5",
+    "after": "3.6.0",
+    "group": "block-line",
+    "note": "Trailing and repeated line breaks mishandled in block scalars. The release also introduces mismatches.",
+    "link": "https://github.com/nodeca/js-yaml/blob/87e4cdc21deec3dda9b811366fb3a3af16c08f0d/CHANGELOG.md"
+  },
+  {
+    "pkg": "fraction.js",
+    "before": "5.0.5",
+    "after": "5.0.6",
+    "group": "negative-powers",
+    "note": "Parsing a negative integer exponent assigned the parameter to the sign variable as well as the numerator. Corrected sign handling restores reciprocals.",
+    "link": "https://github.com/rawify/Fraction.js/commit/acabc396917cb4752b7df6dbe272b3fc149e35a9"
+  }
+]

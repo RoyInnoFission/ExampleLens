@@ -1,0 +1,16 @@
+task,method,transcripts,occurrences,unique_inputs,robust,nearest_tie_exposure
+mesh,exact,57,20,18,20,0
+mesh,pair,57,20,18,20,0
+mesh,first,57,20,18,20,0
+patch,exact,65,105,105,105,0
+patch,pair,65,105,105,105,0
+patch,first,65,105,105,105,0
+yaml,exact,73,34,34,34,0
+yaml,pair,73,34,34,34,0
+yaml,first,73,34,34,34,0
+math-pow,exact,66,222,222,222,0
+math-pow,pair,66,222,222,222,0
+math-pow,first,62,222,222,148,74
+record,exact,65,555,459,555,0
+record,pair,65,555,459,555,0
+record,first,65,555,459,555,0

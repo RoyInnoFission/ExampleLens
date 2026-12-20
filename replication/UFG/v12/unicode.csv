@@ -1,0 +1,12 @@
+sample,edition,total,correct,errors
+18-full,18.0.0,853,853,0
+18-input-new,18.0.0,87,87,0
+retrospective,10.0.0,1478,1478,0
+retrospective,11.0.0,1202,1202,0
+retrospective,12.0.0,1202,1202,0
+retrospective,13.0.0,1202,1202,0
+retrospective,14.0.0,1202,1202,0
+retrospective,15.0.0,1202,1202,0
+retrospective,15.1.0,2370,2370,0
+retrospective,16.0.0,2182,2182,0
+retrospective,17.0.0,1528,1528,0
